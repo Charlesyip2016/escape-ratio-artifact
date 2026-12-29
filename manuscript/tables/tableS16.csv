@@ -1,0 +1,5 @@
+antibody,annotated region,region sites,baseline,"recall, positions","recall, counts","recall, published","replicate, variants k=25","replicate, positions k=10","replicate, counts k=10","replicate, published k=10"
+Nirsevimab-IgG,region_0,67,0.1332,0.15,0.1,0.70,0.00,5.03,10.06,15.09
+Palivizumab-IgG,region_II,23,0.0483,0.05,0.1,0.60,6.08,0.00,19.04,30.18
+RSM01-IgG,region_0,65,0.1413,0.00,0.2,0.55,0.00,0.00,9.20,25.15
+Suptavumab-IgG,region_V,70,0.1397,0.05,0.1,0.30,0.00,10.02,10.02,15.09

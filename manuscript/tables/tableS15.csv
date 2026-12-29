@@ -1,0 +1,73 @@
+block,universe,file pair,ranking or rule,list length,antibodies,median overlap,with any overlap,"expected overlap, median (top 25)",pooled multiple of expected
+list length,own,first concentration file,ratio,10,10,0.0,0,--,0.0
+list length,own,first concentration file,numerator,10,10,0.0,3,--,31.2
+list length,own,first concentration file,fitted,10,10,0.0,1,--,15.6
+list length,own,first concentration file,ratio,25,10,0.0,0,0.074,0.0
+list length,own,first concentration file,numerator,25,10,2.0,6,0.074,16.5
+list length,own,first concentration file,fitted,25,10,0.0,3,0.074,16.5
+list length,own,first concentration file,ratio,50,10,0.0,3,--,1.0
+list length,own,first concentration file,numerator,50,10,3.0,10,--,11.1
+list length,own,first concentration file,fitted,50,10,1.5,6,--,8.3
+list length,own,first concentration file,ratio,100,10,1.0,9,--,1.0
+list length,own,first concentration file,numerator,100,10,8.5,10,--,7.1
+list length,own,first concentration file,fitted,100,10,3.0,9,--,4.7
+rule for the ratio,own,first concentration file,as published,25,10,0.0,0,0.074,0.0
+rule for the ratio,own,first concentration file,without the publication filter,25,10,0.0,0,0.022,0.0
+rule for the ratio,own,first concentration file,denominator at or above its median,25,10,0.0,3,0.118,5.6
+rule for the ratio,own,first concentration file,denominator at or above its 75th percentile,25,10,0.0,4,0.175,9.4
+rule for the ratio,own,first concentration file,top 100,25,10,1.0,9,1.188,1.0
+rule for the ratio,own,first concentration file,"pseudocount, zero counts included",25,10,0.0,2,0.072,2.7
+list length,shared,first concentration file,ratio,10,10,0.0,1,--,4.5
+list length,shared,first concentration file,numerator,10,10,0.0,3,--,18.1
+list length,shared,first concentration file,fitted,10,10,0.0,1,--,18.1
+list length,shared,first concentration file,ratio,25,10,0.0,2,0.119,1.4
+list length,shared,first concentration file,numerator,25,10,2.0,6,0.119,12.3
+list length,shared,first concentration file,fitted,25,10,0.0,4,0.119,13.8
+list length,shared,first concentration file,ratio,50,10,1.0,6,--,1.4
+list length,shared,first concentration file,numerator,50,10,4.0,10,--,7.1
+list length,shared,first concentration file,fitted,50,10,2.0,8,--,8.1
+list length,shared,first concentration file,ratio,100,10,3.5,10,--,2.1
+list length,shared,first concentration file,numerator,100,10,9.0,10,--,4.6
+list length,shared,first concentration file,fitted,100,10,7.5,10,--,4.3
+rule for the ratio,shared,first concentration file,as published,25,10,0.0,2,0.119,1.4
+rule for the ratio,shared,first concentration file,without the publication filter,25,10,0.0,2,0.118,1.5
+rule for the ratio,shared,first concentration file,denominator at or above its median,25,10,1.0,7,0.296,5.8
+rule for the ratio,shared,first concentration file,denominator at or above its 75th percentile,25,10,2.5,8,0.81,4.2
+rule for the ratio,shared,first concentration file,top 100,25,10,3.5,10,1.904,2.1
+rule for the ratio,shared,first concentration file,"pseudocount, zero counts included",25,10,0.0,2,0.083,2.3
+list length,own,matched on depletion,ratio,10,10,0.0,0,--,0.0
+list length,own,matched on depletion,numerator,10,10,0.0,2,--,46.5
+list length,own,matched on depletion,fitted,10,10,0.0,2,--,23.3
+list length,own,matched on depletion,ratio,25,10,0.0,0,0.075,0.0
+list length,own,matched on depletion,numerator,25,10,1.0,6,0.075,29.2
+list length,own,matched on depletion,fitted,25,10,0.0,4,0.075,17.7
+list length,own,matched on depletion,ratio,50,10,0.0,4,--,1.3
+list length,own,matched on depletion,numerator,50,10,3.0,9,--,20.0
+list length,own,matched on depletion,fitted,50,10,1.0,7,--,9.5
+list length,own,matched on depletion,ratio,100,10,2.0,10,--,2.0
+list length,own,matched on depletion,numerator,100,10,7.5,10,--,8.5
+list length,own,matched on depletion,fitted,100,10,2.5,9,--,5.8
+rule for the ratio,own,matched on depletion,as published,25,10,0.0,0,0.075,0.0
+rule for the ratio,own,matched on depletion,without the publication filter,25,10,0.0,0,0.027,0.0
+rule for the ratio,own,matched on depletion,denominator at or above its median,25,10,0.0,4,0.121,22.1
+rule for the ratio,own,matched on depletion,denominator at or above its 75th percentile,25,10,0.0,4,0.176,14.8
+rule for the ratio,own,matched on depletion,top 100,25,10,2.0,10,1.199,2.0
+rule for the ratio,own,matched on depletion,"pseudocount, zero counts included",25,10,0.0,0,0.072,0.0
+list length,shared,matched on depletion,ratio,10,10,0.0,1,--,1.9
+list length,shared,matched on depletion,numerator,10,10,0.0,4,--,16.9
+list length,shared,matched on depletion,fitted,10,10,0.0,3,--,11.3
+list length,shared,matched on depletion,ratio,25,10,0.0,4,0.202,1.8
+list length,shared,matched on depletion,numerator,25,10,2.0,7,0.202,8.4
+list length,shared,matched on depletion,fitted,25,10,0.5,5,0.202,6.9
+list length,shared,matched on depletion,ratio,50,10,2.5,10,--,2.6
+list length,shared,matched on depletion,numerator,50,10,3.5,10,--,6.0
+list length,shared,matched on depletion,fitted,50,10,3.5,9,--,5.2
+list length,shared,matched on depletion,ratio,100,10,11.0,10,--,2.4
+list length,shared,matched on depletion,numerator,100,10,9.0,10,--,3.1
+list length,shared,matched on depletion,fitted,100,10,9.0,10,--,3.0
+rule for the ratio,shared,matched on depletion,as published,25,10,0.0,4,0.202,1.8
+rule for the ratio,shared,matched on depletion,without the publication filter,25,10,0.0,4,0.201,1.8
+rule for the ratio,shared,matched on depletion,denominator at or above its median,25,10,3.0,9,0.482,8.3
+rule for the ratio,shared,matched on depletion,denominator at or above its 75th percentile,25,10,4.0,10,1.389,3.3
+rule for the ratio,shared,matched on depletion,top 100,25,10,11.0,10,3.226,2.4
+rule for the ratio,shared,matched on depletion,"pseudocount, zero counts included",25,10,0.0,0,0.083,0.0

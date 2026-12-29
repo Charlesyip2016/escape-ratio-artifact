@@ -1,0 +1,39 @@
+================================================================================================
+The replicate test at the level its design supports
+================================================================================================
+
+66 conditions measured, 0 excluded for numerator agreement < 0.05, 66 analysed across 19 datasets
+conditions per dataset: 1 to 6 (median 4)
+
+pooled over all 66 conditions: Spearman(R2, delta_rho) = -0.770  (p = 4.2e-14)
+pooled over all 66 conditions: Spearman(R2, kept) = -0.777  (p = 1.8e-14)
+
+dataset level (n = 19, medians within each dataset): Spearman(R2, delta_rho) = -0.851  (asymptotic p = 0.0000, permutation p = 0.0000)
+dataset level (n = 19, medians within each dataset): Spearman(R2, kept) = -0.826  (asymptotic p = 0.0000, permutation p = 0.0000)
+
+within dataset (fixed effects, 19 intercepts): slope of delta_rho on R2 = -0.725 (SE 0.094, p = 7.5e-10)
+within dataset (fixed effects, 19 intercepts): slope of kept on R2 = -2.994 (SE 0.688, p = 7.5e-05)
+
+cluster bootstrap (10000 resamples of the 19 datasets), Spearman(R2, delta_rho): 95% CI -0.864 to -0.627
+cluster bootstrap (10000 resamples of the 19 datasets), Spearman(R2, kept): 95% CI -0.845 to -0.668
+cluster bootstrap, within-dataset slope of delta rho on R2: 95% CI -1.076 to -0.510
+
+partial correlation, delta_rho vs R2 with the numerator's agreement residualised out of both: rho = -0.276  (p = 2.5e-02)
+partial correlation, kept vs R2 with the numerator's agreement residualised out of both: rho = -0.138  (p = 2.7e-01)
+
+leave one dataset out, Spearman(R2, delta_rho): -0.816 to -0.747
+leave one dataset out, Spearman(R2, kept): -0.801 to -0.761
+
+by virus family, since one family supplies most of the conditions:
+  without Lassa        n=56 (10 removed)  pooled rho -0.782  (p = 1.1e-12)
+  without Nipah        n=61 ( 5 removed)  pooled rho -0.760  (p = 1.2e-12)
+  without RSV          n=60 ( 6 removed)  pooled rho -0.775  (p = 3.7e-13)
+  without SARS-CoV-2   n=31 (35 removed)  pooled rho -0.791  (p = 1.2e-07)
+  without influenza    n=56 (10 removed)  pooled rho -0.742  (p = 5.9e-11)
+
+  without SARS-CoV-2 altogether: 31 conditions in 8 datasets, pooled rho -0.791 (p = 1.2e-07), within-dataset slope -1.020 (p = 1.5e-07)
+
+  The trend is not an artefact of any one dataset, and it is not a
+  between-dataset effect: it survives the fixed-effects model, which
+  uses only variation within datasets, and the cluster bootstrap, which
+  resamples the 19 datasets rather than the 66 conditions.

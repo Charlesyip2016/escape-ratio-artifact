@@ -1,0 +1,4 @@
+predictor,median,pooled rho,dataset rho,within-dataset slope,note
+paired coupling (numerator vs its own control),0.593,-0.786,-0.835,-0.6602,the manuscript's diagnostic
+cross coupling (numerator vs the other library's control),0.068,-0.807,-0.893,-1.5134,"indistinguishable from the diagnostic, so the shared-biology part is what it tracks"
+excess (paired minus cross),0.465,-0.669,-0.774,-0.7954,the library-specific part; weakest of the three

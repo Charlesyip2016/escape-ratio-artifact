@@ -1,0 +1,18 @@
+antibody,mutations,raw ratio,fitted escape,numerator
+Clesrovimab-IgG,6749,0.008,-0.008,0.435
+hSerum_1_hSera,4740,0.060,0.054,0.388
+Nirsevimab-IgG,6227,0.016,0.057,0.525
+hSerum_3_hSera,5809,0.081,0.068,0.442
+Clesrovimab-Fab,4291,-0.028,0.073,0.397
+hSerum_5_hSera,5163,0.119,0.076,0.411
+1A2-Fab,4396,0.003,0.092,0.427
+Palivizumab-IgG,3800,0.257,0.102,0.349
+RSM01-IgG,3785,0.248,0.111,0.292
+hSerum_2_hSera,5349,0.092,0.114,0.417
+Palivizumab-Fab,6405,0.018,0.115,0.437
+Suptavumab-Fab,3200,0.112,0.115,0.301
+1B6-Fab,2400,0.358,0.118,0.326
+Suptavumab-IgG,5879,0.114,0.133,0.487
+hSerum_4_hSera,2330,0.108,0.137,0.218
+Nirsevimab-Fab,5302,0.043,0.151,0.417
+RSM01-Fab,5882,0.050,0.194,0.424

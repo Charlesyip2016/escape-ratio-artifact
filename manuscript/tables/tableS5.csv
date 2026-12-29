@@ -1,0 +1,23 @@
+repository,libraries,conditions in two libraries
+RSV_Long_F_DMS,"LibA, LibB",17
+Tufted-duck-MHCII-DMS,"Lib1, Lib2",1
+Flu-H5N1-American-Wigeon-2021-HA-tufted-duck-MHCII-DMS,"Lib1, Lib2",2
+LASV_Josiah_GP_DMS,"LibA, LibB",27
+Nipah_Malaysia_RBP_Minibinder_DMS,"LibA, LibB",2
+Flu_H5N1_American-Wigeon_2021_HA_DMS_cattle_Penn_sera,"Lib1, Lib2",6
+Nipah_Malaysia_F_DMS,"LibA, LibB",3
+SARS-CoV-2_XBB.1.5_spike_DMS_NIH_Penn_mAbs,"Lib1, Lib2",5
+SARS-CoV-2_KP.3.1.1_spike_DMS,"Lib1, Lib2",26
+Flu_H5_American-Wigeon_South-Carolina_2021-H5N1_DMS,"Lib1, Lib2",46
+SARS-CoV-2_XBB.1.5_RBD_DMS_mAbs_Klein_Gruell,"Lib1, Lib2",2
+SARS-CoV-2_XBB.1.5_spike_DMS_mAbs,"Lib1, Lib2",3
+SARS-CoV-2_XBB.1.5_spike_DMS_VRC_A43-10.4,"Lib1, Lib2",1
+SARS-CoV-2_XBB.1.5_spike_DMS_VRC_mAbs,"Lib1, Lib2",4
+SARS-CoV-2_XBB.1.5_RBD_DMS,"Lib1, Lib2",17
+LASV_Josiah_GP_DMS_Scripps_mABs,"LibA, LibB",4
+SARS-CoV-2_XBB.1.5_spike_DMS,"Lib1, Lib2",40
+Nipah_Malaysia_RBP_DMS_mAb_8G3,"LibA, LibB",1
+SARS-CoV-2_XBB.1.5_spike_DMS_infant_sera,"Lib1, Lib2",14
+SARS-CoV-2_XBB.1.5_RBD_DMS_mAB-52,"Lib1, Lib2",1
+SARS-CoV-2_XBB.1.5_spike_DMS_Barnes_mAbs,"Lib1, Lib2",2
+SARS-CoV-2_XBB.1.5_RBD_DMS_SC27,"Lib1, Lib2",1

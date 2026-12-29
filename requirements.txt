@@ -1,0 +1,6 @@
+# The analysis scripts.  Versions are those the results were produced with.
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+biopython>=1.81
+matplotlib>=3.8

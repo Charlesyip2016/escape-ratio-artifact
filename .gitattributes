@@ -1,0 +1,17 @@
+# Normalise line endings on commit so the repository does not churn when it is
+# edited on a different platform.  The data files are exempt: rewriting bytes in
+# a checksummed input would change it.
+* text=auto
+
+*.py    text
+*.md    text
+*.js    text
+*.json  text
+*.csv   text
+*.cff   text
+
+*.csv.gz binary
+*.pdb    -text
+*.phy    -text
+*.png    binary
+*.pdf    binary

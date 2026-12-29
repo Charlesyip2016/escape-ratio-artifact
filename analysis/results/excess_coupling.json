@@ -1,0 +1,792 @@
+{
+  "n_conditions": 66,
+  "n_datasets": 19,
+  "excluded": [],
+  "median_paired": 0.593,
+  "median_cross": 0.068,
+  "median_excess": 0.465,
+  "excess_share_of_paired": {
+    "median": 0.826,
+    "q1": 0.687,
+    "q3": 0.901
+  },
+  "paired_gt_cross": {
+    "n": 66,
+    "of": 66,
+    "wilcoxon_p": 1.6407357234044689e-12
+  },
+  "predictors": {
+    "paired coupling": {
+      "rho": -0.786,
+      "p": 5.449067767527061e-15
+    },
+    "cross coupling": {
+      "rho": -0.807,
+      "p": 2.907468506360144e-16
+    },
+    "excess coupling": {
+      "rho": -0.669,
+      "p": 7.946398853403097e-10
+    }
+  },
+  "detail": {
+    "paired coupling": {
+      "dataset_level_rho": -0.835,
+      "dataset_level_perm_p": 0.00014999250037498125,
+      "within_dataset_slope": -0.6602,
+      "within_dataset_p": 9.77301351240079e-10
+    },
+    "cross coupling": {
+      "dataset_level_rho": -0.893,
+      "dataset_level_perm_p": 4.999750012499375e-05,
+      "within_dataset_slope": -1.5134,
+      "within_dataset_p": 4.6707761935566114e-11
+    },
+    "excess coupling": {
+      "dataset_level_rho": -0.774,
+      "dataset_level_perm_p": 0.0002999850007499625,
+      "within_dataset_slope": -0.7954,
+      "within_dataset_p": 8.641892391931864e-06
+    }
+  },
+  "bootstrap_paired_minus_cross": {
+    "median": -0.021,
+    "ci_low": -0.086,
+    "ci_high": 0.042,
+    "n_bootstrap": 10000
+  },
+  "bootstrap_excess_minus_paired": {
+    "median": -0.108,
+    "ci_low": -0.293,
+    "ci_high": -0.016,
+    "n_bootstrap": 10000
+  },
+  "conditions": [
+    {
+      "dataset": "Flu H5 American-Wigeon South-C",
+      "condition": "230613-sera-1-05",
+      "n_shared": 5297,
+      "paired": 0.878,
+      "cross": 0.322,
+      "excess": 0.555,
+      "rho_numerator": 0.494,
+      "rho_ratio": 0.391,
+      "delta_rho": -0.103
+    },
+    {
+      "dataset": "Flu H5 American-Wigeon South-C",
+      "condition": "230822-ferret-sera-10",
+      "n_shared": 6235,
+      "paired": 0.955,
+      "cross": 0.523,
+      "excess": 0.433,
+      "rho_numerator": 0.654,
+      "rho_ratio": 0.185,
+      "delta_rho": -0.47
+    },
+    {
+      "dataset": "Flu H5 American-Wigeon South-C",
+      "condition": "241216-mAb12D03",
+      "n_shared": 2004,
+      "paired": 0.203,
+      "cross": 0.012,
+      "excess": 0.19,
+      "rho_numerator": 0.291,
+      "rho_ratio": 0.323,
+      "delta_rho": 0.032
+    },
+    {
+      "dataset": "Flu H5 American-Wigeon South-C",
+      "condition": "250301-mouse_15_H5",
+      "n_shared": 6454,
+      "paired": 0.931,
+      "cross": 0.458,
+      "excess": 0.474,
+      "rho_numerator": 0.655,
+      "rho_ratio": 0.107,
+      "delta_rho": -0.549
+    },
+    {
+      "dataset": "Flu H5 American-Wigeon South-C",
+      "condition": "250331-mAb232",
+      "n_shared": 2756,
+      "paired": 0.34,
+      "cross": 0.063,
+      "excess": 0.277,
+      "rho_numerator": 0.128,
+      "rho_ratio": 0.309,
+      "delta_rho": 0.181
+    },
+    {
+      "dataset": "Flu H5 American-Wigeon South-C",
+      "condition": "250504-mucus-ALI_29",
+      "n_shared": 5477,
+      "paired": 0.906,
+      "cross": 0.382,
+      "excess": 0.524,
+      "rho_numerator": 0.527,
+      "rho_ratio": 0.162,
+      "delta_rho": -0.365
+    },
+    {
+      "dataset": "SARS-CoV-2 XBB.1.5 spike",
+      "condition": "230720-sera-500C_0.043_highACE2",
+      "n_shared": 2361,
+      "paired": 0.061,
+      "cross": 0.0,
+      "excess": 0.061,
+      "rho_numerator": 0.09,
+      "rho_ratio": 0.171,
+      "delta_rho": 0.081
+    },
+    {
+      "dataset": "SARS-CoV-2 XBB.1.5 spike",
+      "condition": "230805-sera-500C_0.002_mediumACE2",
+      "n_shared": 4579,
+      "paired": 0.895,
+      "cross": 0.193,
+      "excess": 0.702,
+      "rho_numerator": 0.422,
+      "rho_ratio": 0.072,
+      "delta_rho": -0.35
+    },
+    {
+      "dataset": "SARS-CoV-2 XBB.1.5 spike",
+      "condition": "230805-sera-503C_0.034_mediumACE2",
+      "n_shared": 4259,
+      "paired": 0.789,
+      "cross": 0.132,
+      "excess": 0.657,
+      "rho_numerator": 0.378,
+      "rho_ratio": 0.288,
+      "delta_rho": -0.09
+    },
+    {
+      "dataset": "SARS-CoV-2 XBB.1.5 spike",
+      "condition": "230815-sera-343C_0.009_mediumACE2",
+      "n_shared": 4191,
+      "paired": 0.84,
+      "cross": 0.121,
+      "excess": 0.72,
+      "rho_numerator": 0.359,
+      "rho_ratio": 0.024,
+      "delta_rho": -0.335
+    },
+    {
+      "dataset": "LASV Josiah GP",
+      "condition": "220706-377H-1.25",
+      "n_shared": 1870,
+      "paired": 0.076,
+      "cross": 0.002,
+      "excess": 0.074,
+      "rho_numerator": 0.12,
+      "rho_ratio": 0.231,
+      "delta_rho": 0.111
+    },
+    {
+      "dataset": "LASV Josiah GP",
+      "condition": "220706-89F-80",
+      "n_shared": 1966,
+      "paired": 0.141,
+      "cross": 0.017,
+      "excess": 0.124,
+      "rho_numerator": 0.22,
+      "rho_ratio": 0.258,
+      "delta_rho": 0.039
+    },
+    {
+      "dataset": "LASV Josiah GP",
+      "condition": "220728-2510C-2",
+      "n_shared": 1875,
+      "paired": 0.1,
+      "cross": 0.006,
+      "excess": 0.095,
+      "rho_numerator": 0.08,
+      "rho_ratio": 0.28,
+      "delta_rho": 0.2
+    },
+    {
+      "dataset": "LASV Josiah GP",
+      "condition": "220823-372D-2.75",
+      "n_shared": 2793,
+      "paired": 0.21,
+      "cross": 0.018,
+      "excess": 0.192,
+      "rho_numerator": 0.105,
+      "rho_ratio": 0.178,
+      "delta_rho": 0.073
+    },
+    {
+      "dataset": "LASV Josiah GP",
+      "condition": "230819-121F-0.156",
+      "n_shared": 2634,
+      "paired": 0.581,
+      "cross": 0.144,
+      "excess": 0.437,
+      "rho_numerator": 0.41,
+      "rho_ratio": 0.083,
+      "delta_rho": -0.327
+    },
+    {
+      "dataset": "LASV Josiah GP",
+      "condition": "230819-372D-2.75",
+      "n_shared": 2318,
+      "paired": 0.073,
+      "cross": 0.0,
+      "excess": 0.072,
+      "rho_numerator": 0.116,
+      "rho_ratio": 0.297,
+      "delta_rho": 0.18
+    },
+    {
+      "dataset": "SARS-CoV-2 KP.3.1.1 spike",
+      "condition": "250518-sera-183C_SR",
+      "n_shared": 5749,
+      "paired": 0.968,
+      "cross": 0.327,
+      "excess": 0.641,
+      "rho_numerator": 0.429,
+      "rho_ratio": 0.098,
+      "delta_rho": -0.331
+    },
+    {
+      "dataset": "SARS-CoV-2 KP.3.1.1 spike",
+      "condition": "250529-087C_SR",
+      "n_shared": 5319,
+      "paired": 0.907,
+      "cross": 0.159,
+      "excess": 0.748,
+      "rho_numerator": 0.36,
+      "rho_ratio": 0.489,
+      "delta_rho": 0.13
+    },
+    {
+      "dataset": "SARS-CoV-2 KP.3.1.1 spike",
+      "condition": "250531-527C_CS",
+      "n_shared": 5620,
+      "paired": 0.972,
+      "cross": 0.293,
+      "excess": 0.679,
+      "rho_numerator": 0.406,
+      "rho_ratio": 0.065,
+      "delta_rho": -0.341
+    },
+    {
+      "dataset": "SARS-CoV-2 KP.3.1.1 spike",
+      "condition": "250625-507C_CS",
+      "n_shared": 4855,
+      "paired": 0.836,
+      "cross": 0.072,
+      "excess": 0.764,
+      "rho_numerator": 0.248,
+      "rho_ratio": 0.171,
+      "delta_rho": -0.077
+    },
+    {
+      "dataset": "RSV Long F",
+      "condition": "RSV-F--1A2-Fab",
+      "n_shared": 4415,
+      "paired": 0.726,
+      "cross": 0.159,
+      "excess": 0.567,
+      "rho_numerator": 0.429,
+      "rho_ratio": 0.005,
+      "delta_rho": -0.425
+    },
+    {
+      "dataset": "RSV Long F",
+      "condition": "RSV-F--ClesFab",
+      "n_shared": 4150,
+      "paired": 0.798,
+      "cross": 0.143,
+      "excess": 0.655,
+      "rho_numerator": 0.386,
+      "rho_ratio": -0.009,
+      "delta_rho": -0.395
+    },
+    {
+      "dataset": "RSV Long F",
+      "condition": "RSV-F--Pal",
+      "n_shared": 2397,
+      "paired": 0.318,
+      "cross": 0.058,
+      "excess": 0.26,
+      "rho_numerator": 0.052,
+      "rho_ratio": 0.379,
+      "delta_rho": 0.327
+    },
+    {
+      "dataset": "RSV Long F",
+      "condition": "RSV-F--SuptFab",
+      "n_shared": 2378,
+      "paired": 0.574,
+      "cross": 0.056,
+      "excess": 0.518,
+      "rho_numerator": 0.266,
+      "rho_ratio": 0.178,
+      "delta_rho": -0.088
+    },
+    {
+      "dataset": "RSV Long F",
+      "condition": "RSV-F--hSerum_2",
+      "n_shared": 5366,
+      "paired": 0.814,
+      "cross": 0.171,
+      "excess": 0.643,
+      "rho_numerator": 0.418,
+      "rho_ratio": 0.096,
+      "delta_rho": -0.322
+    },
+    {
+      "dataset": "RSV Long F",
+      "condition": "RSV-F--hSerum_5",
+      "n_shared": 3859,
+      "paired": 0.548,
+      "cross": 0.092,
+      "excess": 0.456,
+      "rho_numerator": 0.261,
+      "rho_ratio": 0.306,
+      "delta_rho": 0.045
+    },
+    {
+      "dataset": "SARS-CoV-2 XBB.1.5 RBD",
+      "condition": "230815-sera-343C_0.052_mediumACE2",
+      "n_shared": 1838,
+      "paired": 0.272,
+      "cross": 0.044,
+      "excess": 0.228,
+      "rho_numerator": 0.408,
+      "rho_ratio": 0.509,
+      "delta_rho": 0.102
+    },
+    {
+      "dataset": "SARS-CoV-2 XBB.1.5 RBD",
+      "condition": "230815-sera-493C_0.091_mediumACE2",
+      "n_shared": 962,
+      "paired": 0.042,
+      "cross": 0.0,
+      "excess": 0.042,
+      "rho_numerator": 0.176,
+      "rho_ratio": 0.279,
+      "delta_rho": 0.103
+    },
+    {
+      "dataset": "SARS-CoV-2 XBB.1.5 RBD",
+      "condition": "230815-sera-498C_0.197_mediumACE2",
+      "n_shared": 562,
+      "paired": 0.017,
+      "cross": 0.004,
+      "excess": 0.013,
+      "rho_numerator": 0.05,
+      "rho_ratio": 0.116,
+      "delta_rho": 0.066
+    },
+    {
+      "dataset": "SARS-CoV-2 XBB.1.5 RBD",
+      "condition": "230815-sera-503C_0.136_mediumACE2",
+      "n_shared": 950,
+      "paired": 0.023,
+      "cross": 0.002,
+      "excess": 0.022,
+      "rho_numerator": 0.2,
+      "rho_ratio": 0.282,
+      "delta_rho": 0.082
+    },
+    {
+      "dataset": "SARS-CoV-2 XBB.1.5 spike infan",
+      "condition": "240801-infant-1-born2022_exposure1",
+      "n_shared": 4924,
+      "paired": 0.943,
+      "cross": 0.364,
+      "excess": 0.579,
+      "rho_numerator": 0.552,
+      "rho_ratio": 0.054,
+      "delta_rho": -0.498
+    },
+    {
+      "dataset": "SARS-CoV-2 XBB.1.5 spike infan",
+      "condition": "240801-infant-3-born2022_exposure1",
+      "n_shared": 4889,
+      "paired": 0.936,
+      "cross": 0.338,
+      "excess": 0.598,
+      "rho_numerator": 0.536,
+      "rho_ratio": 0.091,
+      "delta_rho": -0.445
+    },
+    {
+      "dataset": "SARS-CoV-2 XBB.1.5 spike infan",
+      "condition": "240903-infant-5-born2022_exposure2",
+      "n_shared": 4967,
+      "paired": 0.967,
+      "cross": 0.39,
+      "excess": 0.577,
+      "rho_numerator": 0.538,
+      "rho_ratio": 0.259,
+      "delta_rho": -0.279
+    },
+    {
+      "dataset": "SARS-CoV-2 XBB.1.5 spike infan",
+      "condition": "240903-infant-6-born2023_exposure2",
+      "n_shared": 4959,
+      "paired": 0.965,
+      "cross": 0.394,
+      "excess": 0.571,
+      "rho_numerator": 0.541,
+      "rho_ratio": 0.293,
+      "delta_rho": -0.248
+    },
+    {
+      "dataset": "SARS-CoV-2 XBB.1.5 spike infan",
+      "condition": "241004-child-3-born2021",
+      "n_shared": 5010,
+      "paired": 0.963,
+      "cross": 0.374,
+      "excess": 0.59,
+      "rho_numerator": 0.536,
+      "rho_ratio": 0.133,
+      "delta_rho": -0.403
+    },
+    {
+      "dataset": "Flu H5N1 American-Wigeon 2021 ",
+      "condition": "250625-cattle-1100",
+      "n_shared": 5198,
+      "paired": 0.889,
+      "cross": 0.297,
+      "excess": 0.591,
+      "rho_numerator": 0.492,
+      "rho_ratio": 0.231,
+      "delta_rho": -0.261
+    },
+    {
+      "dataset": "Flu H5N1 American-Wigeon 2021 ",
+      "condition": "250625-cattle-1188",
+      "n_shared": 6181,
+      "paired": 0.937,
+      "cross": 0.433,
+      "excess": 0.504,
+      "rho_numerator": 0.626,
+      "rho_ratio": 0.148,
+      "delta_rho": -0.478
+    },
+    {
+      "dataset": "Flu H5N1 American-Wigeon 2021 ",
+      "condition": "250625-cattle-247",
+      "n_shared": 4472,
+      "paired": 0.784,
+      "cross": 0.193,
+      "excess": 0.591,
+      "rho_numerator": 0.43,
+      "rho_ratio": 0.42,
+      "delta_rho": -0.01
+    },
+    {
+      "dataset": "Flu H5N1 American-Wigeon 2021 ",
+      "condition": "250625-cattle-395",
+      "n_shared": 5290,
+      "paired": 0.882,
+      "cross": 0.323,
+      "excess": 0.558,
+      "rho_numerator": 0.517,
+      "rho_ratio": 0.287,
+      "delta_rho": -0.23
+    },
+    {
+      "dataset": "SARS-CoV-2 XBB.1.5 spike NIH P",
+      "condition": "250404-B09",
+      "n_shared": 4792,
+      "paired": 0.894,
+      "cross": 0.283,
+      "excess": 0.612,
+      "rho_numerator": 0.491,
+      "rho_ratio": 0.332,
+      "delta_rho": -0.158
+    },
+    {
+      "dataset": "SARS-CoV-2 XBB.1.5 spike NIH P",
+      "condition": "250404-B12",
+      "n_shared": 4804,
+      "paired": 0.913,
+      "cross": 0.279,
+      "excess": 0.635,
+      "rho_numerator": 0.49,
+      "rho_ratio": 0.346,
+      "delta_rho": -0.144
+    },
+    {
+      "dataset": "SARS-CoV-2 XBB.1.5 spike NIH P",
+      "condition": "250404-C09",
+      "n_shared": 4726,
+      "paired": 0.9,
+      "cross": 0.267,
+      "excess": 0.633,
+      "rho_numerator": 0.5,
+      "rho_ratio": 0.394,
+      "delta_rho": -0.107
+    },
+    {
+      "dataset": "SARS-CoV-2 XBB.1.5 spike NIH P",
+      "condition": "250404-C12",
+      "n_shared": 3071,
+      "paired": 0.399,
+      "cross": 0.041,
+      "excess": 0.358,
+      "rho_numerator": 0.335,
+      "rho_ratio": 0.408,
+      "delta_rho": 0.073
+    },
+    {
+      "dataset": "SARS-CoV-2 XBB.1.5 spike NIH P",
+      "condition": "250404-D09",
+      "n_shared": 1965,
+      "paired": 0.367,
+      "cross": 0.054,
+      "excess": 0.313,
+      "rho_numerator": 0.186,
+      "rho_ratio": 0.283,
+      "delta_rho": 0.096
+    },
+    {
+      "dataset": "SARS-CoV-2 XBB.1.5 spike VRC m",
+      "condition": "240216-A18-448.1",
+      "n_shared": 2576,
+      "paired": 0.046,
+      "cross": 0.002,
+      "excess": 0.045,
+      "rho_numerator": 0.108,
+      "rho_ratio": 0.133,
+      "delta_rho": 0.026
+    },
+    {
+      "dataset": "SARS-CoV-2 XBB.1.5 spike VRC m",
+      "condition": "240216-A43-10.4",
+      "n_shared": 2676,
+      "paired": 0.082,
+      "cross": 0.001,
+      "excess": 0.082,
+      "rho_numerator": 0.133,
+      "rho_ratio": 0.186,
+      "delta_rho": 0.053
+    },
+    {
+      "dataset": "SARS-CoV-2 XBB.1.5 spike VRC m",
+      "condition": "240216-F768-104_B2",
+      "n_shared": 4285,
+      "paired": 0.618,
+      "cross": 0.133,
+      "excess": 0.485,
+      "rho_numerator": 0.367,
+      "rho_ratio": 0.309,
+      "delta_rho": -0.058
+    },
+    {
+      "dataset": "SARS-CoV-2 XBB.1.5 spike VRC m",
+      "condition": "240216-F769-E12",
+      "n_shared": 3492,
+      "paired": 0.272,
+      "cross": 0.035,
+      "excess": 0.237,
+      "rho_numerator": 0.339,
+      "rho_ratio": 0.378,
+      "delta_rho": 0.039
+    },
+    {
+      "dataset": "LASV Josiah GP Scripps mABs",
+      "condition": "240720-S43720-1",
+      "n_shared": 2741,
+      "paired": 0.372,
+      "cross": 0.045,
+      "excess": 0.326,
+      "rho_numerator": 0.303,
+      "rho_ratio": 0.383,
+      "delta_rho": 0.08
+    },
+    {
+      "dataset": "LASV Josiah GP Scripps mABs",
+      "condition": "240720-S43720-16",
+      "n_shared": 2790,
+      "paired": 0.369,
+      "cross": 0.041,
+      "excess": 0.328,
+      "rho_numerator": 0.287,
+      "rho_ratio": 0.507,
+      "delta_rho": 0.22
+    },
+    {
+      "dataset": "LASV Josiah GP Scripps mABs",
+      "condition": "240720-S43720-4",
+      "n_shared": 2759,
+      "paired": 0.364,
+      "cross": 0.036,
+      "excess": 0.328,
+      "rho_numerator": 0.275,
+      "rho_ratio": 0.51,
+      "delta_rho": 0.235
+    },
+    {
+      "dataset": "LASV Josiah GP Scripps mABs",
+      "condition": "240720-S43720-8",
+      "n_shared": 2669,
+      "paired": 0.329,
+      "cross": 0.032,
+      "excess": 0.297,
+      "rho_numerator": 0.248,
+      "rho_ratio": 0.388,
+      "delta_rho": 0.139
+    },
+    {
+      "dataset": "Nipah Malaysia F",
+      "condition": "250415-NipahF-CHO-bEFNB3-12B2",
+      "n_shared": 4598,
+      "paired": 0.457,
+      "cross": 0.111,
+      "excess": 0.346,
+      "rho_numerator": 0.271,
+      "rho_ratio": 0.299,
+      "delta_rho": 0.029
+    },
+    {
+      "dataset": "Nipah Malaysia F",
+      "condition": "250429-NipahF-CHO-bEFNB3-1F2",
+      "n_shared": 7647,
+      "paired": 0.879,
+      "cross": 0.347,
+      "excess": 0.533,
+      "rho_numerator": 0.642,
+      "rho_ratio": 0.205,
+      "delta_rho": -0.437
+    },
+    {
+      "dataset": "Nipah Malaysia F",
+      "condition": "250605-NipahF-CHO-bEFNB3-1F2",
+      "n_shared": 6608,
+      "paired": 0.768,
+      "cross": 0.29,
+      "excess": 0.478,
+      "rho_numerator": 0.594,
+      "rho_ratio": 0.303,
+      "delta_rho": -0.291
+    },
+    {
+      "dataset": "SARS-CoV-2 XBB.1.5 spike mAbs",
+      "condition": "230815-mAb-2E7_12.96_mediumACE2",
+      "n_shared": 3494,
+      "paired": 0.605,
+      "cross": 0.06,
+      "excess": 0.545,
+      "rho_numerator": 0.281,
+      "rho_ratio": 0.224,
+      "delta_rho": -0.057
+    },
+    {
+      "dataset": "SARS-CoV-2 XBB.1.5 spike mAbs",
+      "condition": "230815-mAb-2E7_3.24_mediumACE2",
+      "n_shared": 3576,
+      "paired": 0.614,
+      "cross": 0.053,
+      "excess": 0.561,
+      "rho_numerator": 0.272,
+      "rho_ratio": 0.231,
+      "delta_rho": -0.042
+    },
+    {
+      "dataset": "SARS-CoV-2 XBB.1.5 spike mAbs",
+      "condition": "230815-mAb-2E7_51.84_mediumACE2",
+      "n_shared": 3601,
+      "paired": 0.622,
+      "cross": 0.064,
+      "excess": 0.558,
+      "rho_numerator": 0.307,
+      "rho_ratio": 0.221,
+      "delta_rho": -0.086
+    },
+    {
+      "dataset": "Nipah Malaysia RBP Minibinder",
+      "condition": "240723-CHO-C6-sol23-monomer",
+      "n_shared": 5135,
+      "paired": 0.233,
+      "cross": 0.017,
+      "excess": 0.216,
+      "rho_numerator": 0.181,
+      "rho_ratio": 0.132,
+      "delta_rho": -0.049
+    },
+    {
+      "dataset": "SARS-CoV-2 XBB.1.5 RBD mAbs Kl",
+      "condition": "230705-antibody_A5",
+      "n_shared": 1943,
+      "paired": 0.326,
+      "cross": 0.056,
+      "excess": 0.27,
+      "rho_numerator": 0.222,
+      "rho_ratio": 0.284,
+      "delta_rho": 0.063
+    },
+    {
+      "dataset": "SARS-CoV-2 XBB.1.5 RBD mAbs Kl",
+      "condition": "230705-antibody_E8",
+      "n_shared": 1825,
+      "paired": 0.191,
+      "cross": 0.027,
+      "excess": 0.165,
+      "rho_numerator": 0.229,
+      "rho_ratio": 0.329,
+      "delta_rho": 0.1
+    },
+    {
+      "dataset": "SARS-CoV-2 XBB.1.5 spike Barne",
+      "condition": "240109-cocktailC952C1596",
+      "n_shared": 4325,
+      "paired": 0.616,
+      "cross": 0.129,
+      "excess": 0.487,
+      "rho_numerator": 0.354,
+      "rho_ratio": 0.254,
+      "delta_rho": -0.1
+    },
+    {
+      "dataset": "SARS-CoV-2 XBB.1.5 spike Barne",
+      "condition": "240109-mAb-CoV-biRN-10",
+      "n_shared": 3725,
+      "paired": 0.245,
+      "cross": 0.033,
+      "excess": 0.212,
+      "rho_numerator": 0.327,
+      "rho_ratio": 0.345,
+      "delta_rho": 0.017
+    },
+    {
+      "dataset": "Nipah Malaysia RBP mAb 8G3",
+      "condition": "240514-CHO-C6-8G3",
+      "n_shared": 5792,
+      "paired": 0.378,
+      "cross": 0.047,
+      "excess": 0.331,
+      "rho_numerator": 0.24,
+      "rho_ratio": 0.205,
+      "delta_rho": -0.036
+    },
+    {
+      "dataset": "SARS-CoV-2 XBB.1.5 RBD mAB-52",
+      "condition": "240216-antibody_52",
+      "n_shared": 1013,
+      "paired": 0.006,
+      "cross": 0.003,
+      "excess": 0.003,
+      "rho_numerator": 0.35,
+      "rho_ratio": 0.402,
+      "delta_rho": 0.053
+    },
+    {
+      "dataset": "SARS-CoV-2 XBB.1.5 RBD SC27",
+      "condition": "230616-antibody_SC27",
+      "n_shared": 2065,
+      "paired": 0.07,
+      "cross": 0.003,
+      "excess": 0.067,
+      "rho_numerator": 0.217,
+      "rho_ratio": 0.344,
+      "delta_rho": 0.127
+    }
+  ]
+}

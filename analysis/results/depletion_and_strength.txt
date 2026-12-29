@@ -1,0 +1,43 @@
+================================================================================================
+Does the pairing, or the selection strength, carry the replicate-test trend?
+================================================================================================
+
+66 primary conditions across 19 repositories; depletion gap median 0.055, at most 0.377; 9 above 0.15 and 2 above 0.25
+the trend as committed: pooled rho -0.770 (p = 4.2e-14); repository level rho -0.851; within-repository slope -0.725 (SE 0.094, p = 7.5e-10)
+reproduces 08: True (pooled rho -0.77 against -0.77; dataset-level rho -0.851 against -0.851; within-dataset slope -0.7247 against -0.7247)
+
+1. the mismatch in depletion between the two paired files
+   gap against r2             Spearman -0.079  (p = 5.3e-01)
+   gap against delta_rho      Spearman +0.110  (p = 3.8e-01)
+   gap against numerator_rho  Spearman -0.113  (p = 3.6e-01)
+
+   all          n = 66 in 19 repositories: pooled rho -0.770 (p = 4.2e-14); repository level rho -0.851 (permutation p = 5.0e-05, 0 of 20000 draws); within-repository slope -0.725 (SE 0.094, p = 7.5e-10)
+   gap_le_0.15  n = 57 in 17 repositories: pooled rho -0.759 (p = 8.1e-12); repository level rho -0.843 (permutation p = 1.5e-04, 2 of 20000 draws); within-repository slope -0.667 (SE 0.105, p = 1.6e-07)
+   gap_le_0.10  n = 50 in 17 repositories: pooled rho -0.751 (p = 3.3e-10); repository level rho -0.855 (permutation p = 5.0e-05, 0 of 20000 draws); within-repository slope -0.704 (SE 0.126, p = 3.5e-06)
+   within repository, R^2 and the gap together: slope on R^2 -0.734 (p = 2.7e-09), on the gap -0.081 (p = 0.77)
+
+2. is R^2 a stand-in for how strongly the library was selected?
+   depletion level against r2             Spearman -0.778  (p = 1.5e-14)
+   depletion level against delta_rho      Spearman +0.590  (p = 1.8e-07)
+   depletion level against numerator_rho  Spearman -0.714  (p = 1.8e-11)
+   depletion level against ratio_rho      Spearman +0.167  (p = 1.8e-01)
+   |rho| against delta rho: R^2 0.770, depletion level 0.590
+   delta_rho_vs_r2_given_level    Spearman -0.581  (p = 3.2e-07)
+   delta_rho_vs_level_given_r2    Spearman -0.012  (p = 9.2e-01)
+   rank regression of delta_rho      on rank(R^2) and rank(level): slopes -0.788 and -0.023, in units of the response's rank
+   rank regression of numerator_rho  on rank(R^2) and rank(level): slopes +0.721 and -0.153, in units of the response's rank
+   rank regression of ratio_rho      on rank(R^2) and rank(level): slopes -0.322 and -0.083, in units of the response's rank
+   within repository, delta_rho      on R^2 and the level together: -0.484 (p = 7.8e-02) and +0.381 (p = 0.34)
+   within repository, numerator_rho  on R^2 and the level together: +0.231 (p = 1.0e-01) and -0.517 (p = 0.02)
+   within repository, ratio_rho      on R^2 and the level together: -0.253 (p = 2.9e-01) and -0.137 (p = 0.70)
+   within repositories, R^2 against the level: correlation -0.937, which is why the two cannot be separated there
+
+  VERDICT
+  - the depletion mismatch between the paired files does not carry the trend:
+    it is unrelated to R^2 and to the outcome, and the trend holds on the
+    pairs that are closely matched.
+  - R^2 is not a stand-in for selection strength: it tracks the cost more
+    closely than the library's depletion does, depletion adds nothing once
+    R^2 is allowed for, and R^2 still tracks the cost once depletion is.
+  Within a repository the two predictors are too alike to separate; the
+  second statement rests on the conditions as a whole.

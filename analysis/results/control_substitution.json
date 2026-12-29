@@ -1,0 +1,37 @@
+{
+  "n_substitutions": 12756,
+  "algebra_max_error": 1.7763568394002505e-15,
+  "arms": [
+    {
+      "estimator": "ratio                    log A - log P",
+      "replicate_rho": 0.333,
+      "confound_rho": 0.225,
+      "n_exposed": 267
+    },
+    {
+      "estimator": "ratio + real d           = log A - log F",
+      "replicate_rho": 0.786,
+      "confound_rho": 0.16,
+      "n_exposed": 267
+    },
+    {
+      "estimator": "ratio + d shuffled",
+      "replicate_rho": 0.755,
+      "confound_rho": 0.206,
+      "n_exposed": 267
+    },
+    {
+      "estimator": "ratio + gaussian, matched variance",
+      "replicate_rho": 0.762,
+      "confound_rho": 0.248,
+      "n_exposed": 267
+    }
+  ],
+  "added_term_correlations": {
+    "log_P": 0.554,
+    "log_fitness_cmv": -0.073,
+    "log_fitness_rep": 0.296,
+    "escape_signal": 0.038
+  },
+  "conclusion": "an independent control is not a better denominator: the estimator is the ratio plus a term common to both replicates, and a random vector of matched variance reproduces most of the apparent gain"
+}

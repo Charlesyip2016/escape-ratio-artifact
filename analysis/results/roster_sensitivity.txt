@@ -1,0 +1,96 @@
+================================================================================================
+The replicate-test trend under four ways of counting the roster
+================================================================================================
+selection types read from: pinned trees
+conditions that are not antibody or serum selections, of the 77: 10
+    230613-antibody-dimeric-ACE2     ACE2_binding
+    230614-monomeric_ACE2            ACE2_binding
+    230822-pH                        stability
+    231002-pH                        stability
+    250301-monomeric_ACE2            ACE2_binding
+    250517-monomeric_ACE2            ACE2_binding
+    251218-duck_MHCII                MHCII_binding
+    260107-duck_MHCII                MHCII_binding
+    260529-H5                        HA_binding
+second copies of selections published under two repositories:
+    SARS-CoV-2 XBB.1.5 spike infan / 230614-monomeric_ACE2
+    SARS-CoV-2 XBB.1.5 spike VRC A / 240216-A43-10.4
+9 library pairs over 22 repositories:
+    Influenza H5 American Wigeon 3 repository label(s)
+    SARS-CoV-2 XBB.1.5 spike     7 repository label(s)
+    LASV Josiah GP               2 repository label(s)
+    SARS-CoV-2 KP.3.1.1 spike    1 repository label(s)
+    RSV Long F                   1 repository label(s)
+    SARS-CoV-2 XBB.1.5 RBD       4 repository label(s)
+    Nipah Malaysia F             1 repository label(s)
+    Nipah Malaysia RBP           2 repository label(s)
+    Tufted-duck MHC-II           1 repository label(s)
+library identity: barcode sets held for 22 of 22 repositories
+    Influenza H5 American Wigeon Jaccard 1.000 to 1.000 over 3 of 3 repository pairs
+    LASV Josiah GP               Jaccard 1.000 to 1.000 over 1 of 1 repository pairs
+    Nipah Malaysia F             one repository; nothing to compare
+    Nipah Malaysia RBP           Jaccard 0.908 to 0.908 over 1 of 1 repository pairs
+    RSV Long F                   one repository; nothing to compare
+    SARS-CoV-2 KP.3.1.1 spike    one repository; nothing to compare
+    SARS-CoV-2 XBB.1.5 RBD       Jaccard 1.000 to 1.000 over 6 of 6 repository pairs
+    SARS-CoV-2 XBB.1.5 spike     Jaccard 1.000 to 1.000 over 21 of 21 repository pairs
+    Tufted-duck MHC-II           one repository; nothing to compare
+    highest Jaccard between two repositories placed in different pairs: 0.000 (SARS-CoV-2_XBB.1.5_spike_DMS ~ Tufted-duck-MHCII-DMS)
+    the typed grouping is supported by the barcode sets
+
+--- as previously analysed: all selection types: the previous 77-condition roster ---
+    77 conditions
+    grouped by repository (22):
+        pooled rho -0.729 (p = 5.8e-14); group level rho -0.820 (permutation p = 5.0e-05)
+        within-group slope -0.625 (SE 0.072, p = 7.7e-12); cluster bootstrap rho 95% CI -0.850 to -0.588
+        leave one group out -0.779 to -0.700; median split at R2 0.402: low half ratio 0.281 vs numerator 0.221, high half ratio 0.231 vs numerator 0.492; partial rho -0.341 (p = 2.4e-03)
+        the ratio of the two agreements instead of their difference: pooled rho -0.771, group level -0.791 (permutation p = 5.0e-05)
+    grouped by library pair (9):
+        pooled rho -0.729 (p = 5.8e-14); group level rho -0.650 (permutation p = 6.8e-02)
+        within-group slope -0.579 (SE 0.068, p = 2.7e-12); cluster bootstrap rho 95% CI -0.844 to -0.519
+        leave one group out -0.779 to -0.680; median split at R2 0.402: low half ratio 0.281 vs numerator 0.221, high half ratio 0.231 vs numerator 0.492; partial rho -0.341 (p = 2.4e-03)
+        the ratio of the two agreements instead of their difference: pooled rho -0.771, group level -0.567 (permutation p = 0.124)
+
+--- de-duplicated: all selection types: both duplicate copies removed ---
+    75 conditions
+    grouped by repository (21):
+        pooled rho -0.736 (p = 5.5e-14); group level rho -0.818 (permutation p = 5.0e-05)
+        within-group slope -0.651 (SE 0.079, p = 5.3e-11); cluster bootstrap rho 95% CI -0.856 to -0.596
+        leave one group out -0.787 to -0.705; median split at R2 0.408: low half ratio 0.283 vs numerator 0.229, high half ratio 0.218 vs numerator 0.493; partial rho -0.350 (p = 2.1e-03)
+        the ratio of the two agreements instead of their difference: pooled rho -0.769, group level -0.779 (permutation p = 1.0e-04)
+    grouped by library pair (9):
+        pooled rho -0.736 (p = 5.5e-14); group level rho -0.650 (permutation p = 6.8e-02)
+        within-group slope -0.596 (SE 0.071, p = 7.1e-12); cluster bootstrap rho 95% CI -0.848 to -0.519
+        leave one group out -0.787 to -0.680; median split at R2 0.408: low half ratio 0.283 vs numerator 0.229, high half ratio 0.218 vs numerator 0.493; partial rho -0.350 (p = 2.1e-03)
+        the ratio of the two agreements instead of their difference: pooled rho -0.769, group level -0.583 (permutation p = 0.111)
+
+--- antibody/serum: duplicate retained: antibody and serum selections before de-duplication ---
+    67 conditions
+    grouped by repository (20):
+        pooled rho -0.767 (p = 3.9e-14); group level rho -0.845 (permutation p = 5.0e-05)
+        within-group slope -0.725 (SE 0.094, p = 7.5e-10); cluster bootstrap rho 95% CI -0.863 to -0.620
+        leave one group out -0.811 to -0.742; median split at R2 0.397: low half ratio 0.283 vs numerator 0.220, high half ratio 0.213 vs numerator 0.460; partial rho -0.271 (p = 2.6e-02)
+        the ratio of the two agreements instead of their difference: pooled rho -0.778, group level -0.830 (permutation p = 1.0e-04)
+    grouped by library pair (8):
+        pooled rho -0.767 (p = 3.9e-14); group level rho -0.810 (permutation p = 2.4e-02)
+        within-group slope -0.563 (SE 0.070, p = 4.5e-11); cluster bootstrap rho 95% CI -0.868 to -0.509
+        leave one group out -0.811 to -0.711; median split at R2 0.397: low half ratio 0.283 vs numerator 0.220, high half ratio 0.213 vs numerator 0.460; partial rho -0.271 (p = 2.6e-02)
+        the ratio of the two agreements instead of their difference: pooled rho -0.778, group level -0.810 (permutation p = 0.020)
+
+--- PRIMARY: de-duplicated antibody/serum: the selected primary roster ---
+    66 conditions
+    grouped by repository (19):
+        pooled rho -0.770 (p = 4.2e-14); group level rho -0.851 (permutation p = 5.0e-05)
+        within-group slope -0.725 (SE 0.094, p = 7.5e-10); cluster bootstrap rho 95% CI -0.864 to -0.627
+        leave one group out -0.816 to -0.747; median split at R2 0.399: low half ratio 0.283 vs numerator 0.222, high half ratio 0.205 vs numerator 0.490; partial rho -0.276 (p = 2.5e-02)
+        the ratio of the two agreements instead of their difference: pooled rho -0.777, group level -0.826 (permutation p = 5.0e-05)
+    grouped by library pair (8):
+        pooled rho -0.770 (p = 4.2e-14); group level rho -0.810 (permutation p = 2.4e-02)
+        within-group slope -0.576 (SE 0.072, p = 7.7e-11); cluster bootstrap rho 95% CI -0.869 to -0.509
+        leave one group out -0.816 to -0.711; median split at R2 0.399: low half ratio 0.283 vs numerator 0.222, high half ratio 0.205 vs numerator 0.490; partial rho -0.276 (p = 2.5e-02)
+        the ratio of the two agreements instead of their difference: pooled rho -0.777, group level -0.810 (permutation p = 0.020)
+
+  sign of the pooled, group-level and within-group statistic over 24 cells: negative in all
+  pooled over conditions: p < 0.05 in 8 of 8 cells
+  group level, permutation: p < 0.05 in 6 of 8 cells; not in: as previously analysed: all selection types, by library pair (p = 0.068); de-duplicated: all selection types, by library pair (p = 0.068)
+  within group: p < 0.05 in 8 of 8 cells

@@ -1,0 +1,95 @@
+====================================================================================================
+The published columns, against what the manuscript analyses
+====================================================================================================
+
+--- the fitted library value against the raw values of each of its concentration files: 73 comparisons over 20 libraries of 10 antibodies ---
+  Clesrovimab-IgG    LibA  RSV-F-LibA-250526-Cles-1             n  7,214  against log ratio +0.384  against log numerator +0.205  top 25 shared with the ratio  1, with the numerator  0
+  Clesrovimab-IgG    LibA  RSV-F-LibA-250526-Cles-2             n  6,755  against log ratio +0.240  against log numerator +0.169  top 25 shared with the ratio  3, with the numerator  0
+  Clesrovimab-IgG    LibA  RSV-F-LibA-250526-Cles-3             n  6,691  against log ratio +0.154  against log numerator +0.186  top 25 shared with the ratio  1, with the numerator  0
+  Clesrovimab-IgG    LibB  RSV-F-LibB-250709-Cles-1             n  7,699  against log ratio +0.097  against log numerator -0.159  top 25 shared with the ratio  0, with the numerator  0
+  Clesrovimab-IgG    LibB  RSV-F-LibB-250709-Cles-2             n  7,573  against log ratio +0.193  against log numerator -0.149  top 25 shared with the ratio  0, with the numerator  0
+  Clesrovimab-IgG    LibB  RSV-F-LibB-250709-Cles-3             n  7,231  against log ratio +0.532  against log numerator -0.063  top 25 shared with the ratio  0, with the numerator  0
+  Clesrovimab-IgG    LibB  RSV-F-LibB-250709-Cles-4             n  6,602  against log ratio +0.407  against log numerator +0.169  top 25 shared with the ratio  0, with the numerator  0
+  Nirsevimab-IgG     LibA  RSV-F-LibA-250402-Nir-7              n  6,754  against log ratio +0.217  against log numerator +0.234  top 25 shared with the ratio  0, with the numerator  0
+  Nirsevimab-IgG     LibA  RSV-F-LibA-250402-Nir-26             n  6,539  against log ratio +0.152  against log numerator +0.207  top 25 shared with the ratio  0, with the numerator  0
+  Nirsevimab-IgG     LibA  RSV-F-LibA-250402-Nir-104            n  6,533  against log ratio +0.510  against log numerator +0.240  top 25 shared with the ratio  0, with the numerator  0
+  Nirsevimab-IgG     LibA  RSV-F-LibA-250402-Nir-520            n  4,429  against log ratio -0.024  against log numerator +0.151  top 25 shared with the ratio  0, with the numerator  0
+  Nirsevimab-IgG     LibB  RSV-F-LibB-250402-Nir-7              n  7,278  against log ratio +0.169  against log numerator +0.169  top 25 shared with the ratio  0, with the numerator  0
+  Nirsevimab-IgG     LibB  RSV-F-LibB-250402-Nir-26             n  7,282  against log ratio +0.168  against log numerator +0.169  top 25 shared with the ratio  0, with the numerator  0
+  Nirsevimab-IgG     LibB  RSV-F-LibB-250402-Nir-104            n  7,239  against log ratio +0.352  against log numerator +0.198  top 25 shared with the ratio  0, with the numerator  0
+  Nirsevimab-IgG     LibB  RSV-F-LibB-250402-Nir-520            n  6,422  against log ratio +0.180  against log numerator +0.208  top 25 shared with the ratio  0, with the numerator  0
+  Palivizumab-IgG    LibA  RSV-F-LibA-250611-Pal-1              n  6,510  against log ratio +0.308  against log numerator +0.211  top 25 shared with the ratio  0, with the numerator  0
+  Palivizumab-IgG    LibA  RSV-F-LibA-250611-Pal-2              n  4,286  against log ratio -0.164  against log numerator +0.101  top 25 shared with the ratio  0, with the numerator  8
+  Palivizumab-IgG    LibA  RSV-F-LibA-250611-Pal-3              n  3,535  against log ratio -0.158  against log numerator +0.059  top 25 shared with the ratio  0, with the numerator  8
+  Palivizumab-IgG    LibA  RSV-F-LibA-250611-Pal-4              n  4,754  against log ratio -0.177  against log numerator +0.062  top 25 shared with the ratio  0, with the numerator  7
+  Palivizumab-IgG    LibB  RSV-F-LibB-250716-Pal-1              n  4,643  against log ratio +0.269  against log numerator +0.205  top 25 shared with the ratio  1, with the numerator  1
+  Palivizumab-IgG    LibB  RSV-F-LibB-250716-Pal-2              n  1,880  against log ratio -0.142  against log numerator +0.106  top 25 shared with the ratio  0, with the numerator  5
+  Palivizumab-IgG    LibB  RSV-F-LibB-250716-Pal-3              n  1,801  against log ratio -0.174  against log numerator +0.072  top 25 shared with the ratio  0, with the numerator  6
+  RSM01-IgG          LibA  RSV-F-LibA-250611-RSM01-1            n  7,377  against log ratio +0.459  against log numerator +0.243  top 25 shared with the ratio  1, with the numerator  1
+  RSM01-IgG          LibA  RSV-F-LibA-250611-RSM01-2            n  6,989  against log ratio +0.245  against log numerator +0.260  top 25 shared with the ratio  0, with the numerator  3
+  RSM01-IgG          LibA  RSV-F-LibA-250611-RSM01-3            n  5,217  against log ratio -0.020  against log numerator +0.167  top 25 shared with the ratio  0, with the numerator  4
+  RSM01-IgG          LibB  RSV-F-LibB-250725-RSM01-1            n  4,147  against log ratio +0.385  against log numerator +0.253  top 25 shared with the ratio  0, with the numerator  3
+  RSM01-IgG          LibB  RSV-F-LibB-250725-RSM01-2            n  1,956  against log ratio +0.149  against log numerator +0.192  top 25 shared with the ratio  0, with the numerator 12
+  RSM01-IgG          LibB  RSV-F-LibB-250725-RSM01-3            n  1,771  against log ratio -0.114  against log numerator +0.065  top 25 shared with the ratio  0, with the numerator  6
+  RSM01-IgG          LibB  RSV-F-LibB-250725-RSM01-4            n  1,850  against log ratio -0.107  against log numerator +0.067  top 25 shared with the ratio  0, with the numerator  6
+  Suptavumab-IgG     LibA  RSV-F-LibA-250611-Suptav-1           n  7,660  against log ratio +0.395  against log numerator +0.298  top 25 shared with the ratio  1, with the numerator  0
+  Suptavumab-IgG     LibA  RSV-F-LibA-250611-Suptav-2           n  7,604  against log ratio +0.285  against log numerator +0.292  top 25 shared with the ratio  1, with the numerator  0
+  Suptavumab-IgG     LibA  RSV-F-LibA-250611-Suptav-3           n  5,926  against log ratio +0.075  against log numerator +0.262  top 25 shared with the ratio  0, with the numerator  0
+  Suptavumab-IgG     LibB  RSV-F-LibB-250718-Suptav-1           n  6,481  against log ratio +0.331  against log numerator +0.307  top 25 shared with the ratio  0, with the numerator  0
+  Suptavumab-IgG     LibB  RSV-F-LibB-250718-Suptav-2           n  5,130  against log ratio +0.042  against log numerator +0.296  top 25 shared with the ratio  0, with the numerator  2
+  Suptavumab-IgG     LibB  RSV-F-LibB-250718-Suptav-3           n  3,456  against log ratio -0.111  against log numerator +0.260  top 25 shared with the ratio  0, with the numerator  7
+  Suptavumab-IgG     LibB  RSV-F-LibB-250718-Suptav-4           n  2,405  against log ratio -0.222  against log numerator +0.139  top 25 shared with the ratio  0, with the numerator  7
+  Suptavumab-IgG     LibB  RSV-F-LibB-250718-Suptav-5           n  2,196  against log ratio -0.210  against log numerator +0.105  top 25 shared with the ratio  1, with the numerator  7
+  hSerum_1_hSera     LibA  RSV-F-LibA-260406-hSerum_1-1         n  5,641  against log ratio +0.261  against log numerator +0.263  top 25 shared with the ratio  0, with the numerator  0
+  hSerum_1_hSera     LibA  RSV-F-LibA-260406-hSerum_1-2         n  3,113  against log ratio -0.142  against log numerator +0.211  top 25 shared with the ratio  0, with the numerator  0
+  hSerum_1_hSera     LibA  RSV-F-LibA-260406-hSerum_1-3         n  3,728  against log ratio -0.260  against log numerator +0.029  top 25 shared with the ratio  0, with the numerator  0
+  hSerum_1_hSera     LibA  RSV-F-LibA-260406-hSerum_1-4         n  3,380  against log ratio -0.253  against log numerator -0.007  top 25 shared with the ratio  0, with the numerator  0
+  hSerum_1_hSera     LibB  RSV-F-LibB-260406-hSerum_1-1         n  7,094  against log ratio +0.392  against log numerator +0.268  top 25 shared with the ratio  0, with the numerator  0
+  hSerum_1_hSera     LibB  RSV-F-LibB-260406-hSerum_1-2         n  5,911  against log ratio +0.012  against log numerator +0.216  top 25 shared with the ratio  1, with the numerator  0
+  hSerum_1_hSera     LibB  RSV-F-LibB-260406-hSerum_1-3         n  5,554  against log ratio -0.098  against log numerator +0.097  top 25 shared with the ratio  1, with the numerator  0
+  hSerum_1_hSera     LibB  RSV-F-LibB-260406-hSerum_1-4         n  5,700  against log ratio -0.137  against log numerator +0.085  top 25 shared with the ratio  1, with the numerator  0
+  hSerum_2_hSera     LibA  RSV-F-LibA-260422-hSerum_2-1         n  7,132  against log ratio +0.287  against log numerator +0.261  top 25 shared with the ratio  0, with the numerator  0
+  hSerum_2_hSera     LibA  RSV-F-LibA-260422-hSerum_2-2         n  6,984  against log ratio +0.284  against log numerator +0.256  top 25 shared with the ratio  0, with the numerator  0
+  hSerum_2_hSera     LibA  RSV-F-LibA-260422-hSerum_2-3         n  5,288  against log ratio -0.094  against log numerator +0.209  top 25 shared with the ratio  0, with the numerator  0
+  hSerum_2_hSera     LibA  RSV-F-LibA-260422-hSerum_2-4         n  3,616  against log ratio -0.183  against log numerator +0.085  top 25 shared with the ratio  0, with the numerator  0
+  hSerum_2_hSera     LibB  RSV-F-LibB-260422-hSerum_2-1         n  6,381  against log ratio +0.250  against log numerator +0.307  top 25 shared with the ratio  0, with the numerator  0
+  hSerum_2_hSera     LibB  RSV-F-LibB-260422-hSerum_2-2         n  6,052  against log ratio -0.090  against log numerator +0.302  top 25 shared with the ratio  1, with the numerator  0
+  hSerum_2_hSera     LibB  RSV-F-LibB-260422-hSerum_2-3         n  5,413  against log ratio -0.259  against log numerator +0.189  top 25 shared with the ratio  0, with the numerator  0
+  hSerum_2_hSera     LibB  RSV-F-LibB-260422-hSerum_2-4         n  4,262  against log ratio -0.281  against log numerator +0.070  top 25 shared with the ratio  0, with the numerator  0
+  hSerum_3_hSera     LibA  RSV-F-LibA-260422-hSerum_3-1         n  7,243  against log ratio +0.442  against log numerator +0.241  top 25 shared with the ratio  0, with the numerator  0
+  hSerum_3_hSera     LibA  RSV-F-LibA-260422-hSerum_3-2         n  6,042  against log ratio +0.072  against log numerator +0.180  top 25 shared with the ratio  0, with the numerator  0
+  hSerum_3_hSera     LibA  RSV-F-LibA-260422-hSerum_3-3         n  3,300  against log ratio -0.144  against log numerator +0.080  top 25 shared with the ratio  0, with the numerator  0
+  hSerum_3_hSera     LibB  RSV-F-LibB-260422-hSerum_3-1         n  6,946  against log ratio +0.445  against log numerator +0.254  top 25 shared with the ratio  0, with the numerator  0
+  hSerum_3_hSera     LibB  RSV-F-LibB-260422-hSerum_3-2         n  5,442  against log ratio -0.107  against log numerator +0.182  top 25 shared with the ratio  0, with the numerator  0
+  hSerum_3_hSera     LibB  RSV-F-LibB-260422-hSerum_3-3         n  4,737  against log ratio -0.199  against log numerator +0.049  top 25 shared with the ratio  0, with the numerator  0
+  hSerum_4_hSera     LibA  RSV-F-LibA-260429-hSerum_4-1         n  3,191  against log ratio +0.366  against log numerator +0.168  top 25 shared with the ratio  2, with the numerator  0
+  hSerum_4_hSera     LibA  RSV-F-LibA-260429-hSerum_4-2         n  1,404  against log ratio -0.057  against log numerator +0.162  top 25 shared with the ratio  0, with the numerator  0
+  hSerum_4_hSera     LibA  RSV-F-LibA-260429-hSerum_4-3         n    655  against log ratio -0.187  against log numerator +0.007  top 25 shared with the ratio  0, with the numerator  0
+  hSerum_4_hSera     LibB  RSV-F-LibB-260429-hSerum_4-1         n  4,114  against log ratio -0.102  against log numerator +0.411  top 25 shared with the ratio  0, with the numerator  1
+  hSerum_4_hSera     LibB  RSV-F-LibB-260429-hSerum_4-2         n  3,260  against log ratio -0.196  against log numerator +0.416  top 25 shared with the ratio  0, with the numerator  1
+  hSerum_4_hSera     LibB  RSV-F-LibB-260429-hSerum_4-3         n    879  against log ratio -0.371  against log numerator +0.085  top 25 shared with the ratio  0, with the numerator  0
+  hSerum_5_hSera     LibA  RSV-F-LibA-260422-hSerum_5-1         n  6,911  against log ratio +0.408  against log numerator +0.227  top 25 shared with the ratio  0, with the numerator  0
+  hSerum_5_hSera     LibA  RSV-F-LibA-260422-hSerum_5-2         n  5,628  against log ratio -0.017  against log numerator +0.198  top 25 shared with the ratio  2, with the numerator  0
+  hSerum_5_hSera     LibA  RSV-F-LibA-260422-hSerum_5-3         n  3,281  against log ratio -0.119  against log numerator +0.060  top 25 shared with the ratio  0, with the numerator  0
+  hSerum_5_hSera     LibA  RSV-F-LibA-260422-hSerum_5-4         n  3,570  against log ratio -0.138  against log numerator +0.049  top 25 shared with the ratio  1, with the numerator  0
+  hSerum_5_hSera     LibB  RSV-F-LibB-260422-hSerum_5-1         n  6,374  against log ratio +0.316  against log numerator +0.211  top 25 shared with the ratio  0, with the numerator  0
+  hSerum_5_hSera     LibB  RSV-F-LibB-260422-hSerum_5-2         n  5,774  against log ratio -0.138  against log numerator +0.184  top 25 shared with the ratio  1, with the numerator  0
+  hSerum_5_hSera     LibB  RSV-F-LibB-260422-hSerum_5-3         n  3,310  against log ratio -0.168  against log numerator +0.039  top 25 shared with the ratio  0, with the numerator  0
+  hSerum_5_hSera     LibB  RSV-F-LibB-260422-hSerum_5-4         n  4,199  against log ratio -0.186  against log numerator +0.029  top 25 shared with the ratio  1, with the numerator  0
+  against the log ratio: median +0.012, range -0.371 to +0.532; at least +0.9 in 0 of 73; negative in 36
+  against the log numerator: median +0.184, range -0.159 to +0.416
+  top 25 of the fitted value against the top 25 of the raw ratio in the same library: median 0/25, at most 3/25; against the raw numerator: median 0/25, at most 12/25
+
+--- what prob_escape holds: 73 RSV concentration files and 51 sweep files from 11 datasets ---
+  RSV F: 73 files, 73 with prob_escape_uncensored; 1,078,921 double-positive barcodes, of which 251,716 at the cap of 1 (per file: median 0.116, from 0.006 to 0.922)
+      prob_escape equals min(prob_escape_uncensored, 1) in every file with the column: True; the uncensored column is the count ratio times one constant in a share of at least 0.998 of barcodes
+      antibody reads and no control reads: 114,403 barcodes, assigned 1 in every file (True), uncensored column infinite (True)
+      control reads and no antibody reads: 1,410,149 barcodes, assigned 0 in every file (True); no reads in either arm: 1,212,671 barcodes, undefined in every file (True)
+  the sweep: 51 files, 51 with prob_escape_uncensored; 1,678,360 double-positive barcodes, of which 282,579 at the cap of 1 (per file: median 0.138, from 0.001 to 0.662)
+      prob_escape equals min(prob_escape_uncensored, 1) in every file with the column: True; the uncensored column is the count ratio times one constant in a share of at least 0.8819 of barcodes
+      antibody reads and no control reads: 120,762 barcodes, assigned 1 in every file (True), uncensored column infinite (True)
+      control reads and no antibody reads: 651,917 barcodes, assigned 0 in every file (True); no reads in either arm: 797,347 barcodes, undefined in every file (True)
+  the head the committed rule ranks -- the top 25 by raw count ratio, per RSV concentration file:
+      barcodes of those variants that sit at the cap: median 1.000, at least 0.560; all of them in 64 of 73 files
+      their control counts: median 20 per file, at most 102; every other double-positive barcode: at the cap in a median share of 0.115, control counts median 528
+

@@ -1,0 +1,6 @@
+treatment,rule,conditions,pooled rho,pooled p,dataset rho,permutation p,within-dataset slope,slope SE,"low half, median R2","low half, numerator rho","low half, ratio rho","low half, difference","low half, p","high half, numerator rho","high half, ratio rho","high half, difference","high half, p"
+default,the default rule: barcodes with both counts positive,66,-0.770,4.2e-14,-0.851,5.0e-05,-0.7247,0.0938,0.399,0.222,0.283,0.073,3.6e-04,0.490,0.205,-0.279,3.9e-08
+variant-positive,counts summed to the variant; variants with both sums positive,66,-0.804,4.1e-16,-0.882,5.0e-05,-0.7238,0.0908,0.388,0.222,0.316,0.109,1.3e-04,0.499,0.202,-0.286,1.2e-06
+pseudocount 1,every variant with a read in either arm; 1 added to each count,66,-0.747,6.2e-13,-0.825,5.0e-05,-0.6659,0.1036,0.359,0.263,0.185,-0.078,1.8e-02,0.567,0.198,-0.319,1.6e-06
+pseudocount 0.5,every variant with a read in either arm; 0.5 added to each count,66,-0.723,6.9e-12,-0.809,1.0e-04,-0.6682,0.1108,0.330,0.263,0.184,-0.084,6.3e-03,0.567,0.195,-0.310,1.0e-08
+well-counted,variants with at least ten counts in both arms,66,-0.816,6.6e-17,-0.846,1.0e-04,-0.6746,0.0822,0.490,0.246,0.468,0.248,2.1e-06,0.420,0.206,-0.165,4.4e-06

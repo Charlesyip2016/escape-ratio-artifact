@@ -1,0 +1,31 @@
+============================================================================================
+Would an independently measured control be a better denominator?
+============================================================================================
+
+substitutions with two arms, a paired control and both fitnesses: 12,756
+
+the candidate estimator is the ratio plus a term common to both
+replicates:  log A - log F  =  (log A - log P) + (log P - log F)
+  max |(ratio + d) - (log A - log F)| = 1.78e-15
+
+  estimator                               replicate rho   confound
+  ratio                    log A - log P          0.333      0.225
+  ratio + real d           = log A - log F          0.786      0.160
+  ratio + d shuffled                              0.755      0.206
+  ratio + gaussian, matched variance              0.762      0.248
+
+  Confound is measured against fitness_rep, which no estimator above
+  uses.  A random vector of the same variance reproduces most of the
+  apparent gain on both axes, so the gain is the shared addition, not
+  a better correction.
+
+what the added term consists of:
+  corr(log P - log F, log P                       ) = +0.554
+  corr(log P - log F, log fitness_cmv             ) = -0.073
+  corr(log P - log F, log fitness_rep             ) = +0.296
+  corr(log P - log F, escape signal, log A - log P) = +0.038
+
+  It is the difference of two estimates of the same quantity, so it is
+  mostly their measurement error: non-biological variance that is
+  identical in both replicates only because both were divided by the
+  same thing.

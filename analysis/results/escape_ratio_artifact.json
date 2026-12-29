@@ -1,0 +1,37 @@
+{
+  "n_substitutions": 13480,
+  "n_positions": 735,
+  "exponent_A_on_P": 1.0507,
+  "exponent_stderr": 0.0047,
+  "shared_variance": 0.7899,
+  "exponent_E_on_P": 0.0507,
+  "var_log_antibody": 3.5976,
+  "var_log_escape": 0.7782,
+  "variance_removed_pct": 78.4,
+  "disagreement_antibody": 1.13623,
+  "disagreement_escape": 1.13623,
+  "replicate_spearman_antibody": 0.894,
+  "replicate_spearman_escape": 0.332,
+  "disagreement_share_pct_antibody": 15.8,
+  "disagreement_share_pct_escape": 73.0,
+  "overlap": {
+    "definition_vs_estimated_exponent": 20,
+    "definition_vs_packaging_filtered": 12,
+    "definition_vs_antibody_alone": 14,
+    "top_k": 25
+  },
+  "within_site_rho_ratio_vs_numerator": 0.433,
+  "within_site_positions": 735,
+  "packaging_fitness": {
+    "definition": 0.652,
+    "estimated_exponent": 0.305,
+    "packaging_filtered": 0.076,
+    "antibody_alone": 1.435,
+    "all_positions": 0.131,
+    "exposed_positions": 0.26,
+    "definition_over_exposed": 2.51,
+    "estimated_exponent_over_exposed": 1.17,
+    "packaging_filtered_over_exposed": 0.29,
+    "antibody_alone_over_exposed": 5.52
+  }
+}

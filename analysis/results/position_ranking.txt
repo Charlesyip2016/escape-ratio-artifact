@@ -1,0 +1,83 @@
+====================================================================================================
+Ranking positions rather than variants: reproducibility and epitope recall
+====================================================================================================
+
+structural regions annotated by the distributing paper (results/summaries/all_antibodies.csv):
+  region_0    sites   63 .. 227  (67 measured)
+  region_I    sites   26 .. 390  (39 measured)
+  region_II   sites  254 .. 277  (24 measured)
+  region_III  sites   46 .. 378  (41 measured)
+  region_IV   sites  422 .. 471  (50 measured)
+  region_V    sites   55 .. 300  (71 measured)
+
+1A2-IgG              skipped: prob_escape files not found
+1B6-IgG              skipped: prob_escape files not found
+hSerum_1_hSera       skipped: no published escape map
+hSerum_2_hSera       skipped: no published escape map
+hSerum_3_hSera       skipped: no published escape map
+hSerum_4_hSera       skipped: no published escape map
+hSerum_5_hSera       skipped: no published escape map
+
+--- the RSV panel: 5 antibodies (region assignment clean for 4) ---
+
+cross-library top-k overlap, as a multiple of chance (1.0 = no signal)
+  antibody             region       variants k=25  positions k=10  counts k=10  fitted k=10
+  Clesrovimab-IgG      region_IV             0.00            5.03        15.09        10.06
+  Nirsevimab-IgG       region_0              0.00            5.03        10.06        15.09
+  Palivizumab-IgG      region_II             6.08            0.00        19.04        30.18
+  RSM01-IgG            region_0              0.00            0.00         9.20        25.15
+  Suptavumab-IgG       region_V              0.00           10.02        10.02        15.09
+
+  medians: variants k=25 0.00x; positions k=10 5.03x; counts at the same resolution 10.06x; fitted k=10 15.09x
+
+  The counts column is the control that makes the position-level claim
+  readable: if aggregating the numerator replicates as well, the
+  reproducibility belongs to the counts rather than to the division.
+
+epitope recall of the annotated region, top-10: the fraction of the
+top-10 that lies in the antibody's annotated structural region,
+with the published fitted values as the positive control
+  antibody             region       baseline  position   counts  published
+  Nirsevimab-IgG       region_0        0.133      0.15     0.10       0.70
+  Palivizumab-IgG      region_II       0.048      0.05     0.10       0.60
+  RSM01-IgG            region_0        0.141      0.00     0.20       0.55
+  Suptavumab-IgG       region_V        0.140      0.05     0.10       0.30
+
+  medians: baseline 0.136   position 0.05 (0.4x baseline)   counts 0.10 (0.7x)   published 0.57 (4.2x)
+
+  The published values concentrate in the annotated region, so the
+  test discriminates.  The raw-count scores do not -- at this
+  resolution they rank a property that is shared across
+  antibodies rather than the epitope the annotation names.
+
+specificity: top-10 position concordance between antibodies (multiple of chance, library A)
+  RSM01-IgG          vs Nirsevimab-IgG       5.03   same region_0
+  Palivizumab-IgG    vs Nirsevimab-IgG       5.03   different regions
+  Palivizumab-IgG    vs RSM01-IgG           15.09   different regions
+
+--- the same comparison on every other dataset in the roster ---
+
+  RSV is omitted here: it is the panel above, where the comparison is
+  made per antibody against annotated regions.  This section asks only
+  whether the position-versus-variant contrast generalises.
+
+  Flu_H5_American-Wigeon_South-Carolina_2021-H   n= 2  variant   27.23x  position    4.01x
+  SARS-CoV-2_XBB.1.5_spike_DMS                   n= 3  variant    0.00x  position    1.04x
+  LASV_Josiah_GP_DMS                             n= 2  variant    9.28x  position    6.19x
+  SARS-CoV-2_KP.3.1.1_spike_DMS                  n= 2  variant    0.00x  position    9.18x
+  SARS-CoV-2_XBB.1.5_RBD_DMS                     n= 2  variant   18.80x  position    5.72x
+  SARS-CoV-2_XBB.1.5_spike_DMS_infant_sera       n= 3  variant    0.00x  position    6.04x
+  Flu_H5N1_American-Wigeon_2021_HA_DMS_cattle_   n= 2  variant   24.49x  position   15.21x
+  SARS-CoV-2_XBB.1.5_spike_DMS_NIH_Penn_mAbs     n= 2  variant    0.00x  position   20.04x
+  SARS-CoV-2_XBB.1.5_spike_DMS_VRC_mAbs          n= 3  variant   51.52x  position   24.16x
+  Nipah_Malaysia_F_DMS                           n= 2  variant    0.00x  position   18.12x
+  Flu-H5N1-American-Wigeon-2021-HA-tufted-duck   n= 1  variant    0.00x  position    0.00x
+  Nipah_Malaysia_RBP_Minibinder_DMS              n= 1  variant    0.00x  position    5.07x
+  SARS-CoV-2_XBB.1.5_RBD_DMS_mAbs_Klein_Gruell   n= 2  variant   11.44x  position    7.54x
+  SARS-CoV-2_XBB.1.5_spike_DMS_Barnes_mAbs       n= 2  variant    0.00x  position   29.05x
+  SARS-CoV-2_XBB.1.5_spike_DMS_VRC_A43-10.4      n= 1  variant   26.76x  position   23.36x
+  Nipah_Malaysia_RBP_DMS_mAb_8G3                 n= 1  variant    0.00x  position   19.68x
+  SARS-CoV-2_XBB.1.5_RBD_DMS_mAB-52              n= 1  variant   19.86x  position    9.84x
+  SARS-CoV-2_XBB.1.5_RBD_DMS_SC27                n= 1  variant   21.28x  position   11.46x
+
+  across 18 datasets: median variant-level 4.64x chance, position-level 9.51x chance; position ahead in 8 of 18

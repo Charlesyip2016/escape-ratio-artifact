@@ -1,0 +1,41 @@
+====================================================================================================
+Does the top of an escape map replicate, and what sits there?
+====================================================================================================
+
+antibody               variants   ratio  numerator  fitted  expected top-25 denominator  dataset median
+Clesrovimab-IgG           7,214    0/25        0/25     0/25      0.09                  7            1122
+Nirsevimab-IgG            6,533    0/25        0/25     0/25      0.10                  8             980
+Palivizumab-IgG           6,510    0/25        0/25     2/25      0.16                 17            2208
+RSM01-IgG                 7,377    0/25        2/25     4/25      0.17                 13            1856
+Suptavumab-IgG            7,660    0/25        0/25     0/25      0.11                 19            1790
+hSerum_1_hSera            5,641    0/25        2/25     0/25      0.13                 20             645
+hSerum_2_hSera            7,132    0/25        2/25     0/25      0.12                 35             948
+hSerum_3_hSera            7,243    0/25        2/25     0/25      0.11                 25             922
+hSerum_4_hSera            3,191    0/25        3/25     0/25      0.27                 38             787
+hSerum_5_hSera            6,911    0/25        2/25     0/25      0.12                 26             989
+
+with both libraries ranked over their own published variants (the
+map as a user receives it), and over the variants common to both:
+
+  expected overlap if unrelated: median 0.12/25
+
+  own library  ratio      median 0/25, max 0/25, 0/10 with any overlap
+  own library  numerator  median 2/25, max 3/25, 6/10 with any overlap
+  own library  fitted     median 0/25, max 4/25, 2/10 with any overlap
+  own library  numerator vs ratio, paired Wilcoxon: p = 0.031
+
+  shared only  ratio      median 0/25, max 1/25, 2/10 with any overlap
+  shared only  numerator  median 2/25, max 5/25, 6/10 with any overlap
+  shared only  fitted     median 0/25, max 10/25, 4/10 with any overlap
+  shared only  numerator vs ratio, paired Wilcoxon: p = 0.031
+
+  top-25 denominator relative to the dataset median: median 0.018  (range 0.006 to 0.048)
+
+  The ratio's top-25 shares nothing between libraries under either
+  definition.  The counts carry a little reproducibility at the head
+  under both, and the published fitted value restores it only when
+  both libraries are restricted to their shared variants -- where the
+  variants with the smallest denominators have already been removed
+  by the restriction itself.  So the failure is not that the ratio is
+  uniquely useless; it is that the ratio is the only one of the three
+  whose head does not replicate at all.

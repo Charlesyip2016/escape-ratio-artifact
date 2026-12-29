@@ -1,0 +1,6191 @@
+{
+  "sweep": {
+    "n_conditions": 51,
+    "max_abs_difference_from_committed": 0.0,
+    "zero_structure": {
+      "frac_both_positive_median": 0.578,
+      "frac_both_positive_range": [
+        0.125,
+        0.793
+      ],
+      "frac_numerator_zero_median": 0.135,
+      "frac_denominator_zero_median": 0.042,
+      "frac_denominator_zero_max": 0.107,
+      "frac_both_zero_median": 0.168
+    },
+    "summary": {
+      "committed": {
+        "n": 51,
+        "r2_min": 0.001,
+        "r2_median": 0.248,
+        "r2_max": 0.911,
+        "var_removed_min": -299.9,
+        "var_removed_max": 91.1,
+        "slope_median": 0.553,
+        "n_slope_within_0.1_of_one": 6,
+        "crossing_r2": 0.38,
+        "sign_agree": 46,
+        "rho_r2_var_removed": 0.938,
+        "rho_r2_slope": 0.959,
+        "rho_rank_vs_committed": 1.0
+      },
+      "variant_positive": {
+        "n": 51,
+        "r2_min": 0.002,
+        "r2_median": 0.36,
+        "r2_max": 0.917,
+        "var_removed_min": -365.3,
+        "var_removed_max": 91.7,
+        "slope_median": 0.62,
+        "n_slope_within_0.1_of_one": 9,
+        "crossing_r2": 0.408,
+        "sign_agree": 48,
+        "rho_r2_var_removed": 0.92,
+        "rho_r2_slope": 0.941,
+        "rho_rank_vs_committed": 0.976
+      },
+      "pseudocount_1": {
+        "n": 51,
+        "r2_min": 0.0,
+        "r2_median": 0.315,
+        "r2_max": 0.89,
+        "var_removed_min": -97.8,
+        "var_removed_max": 88.9,
+        "slope_median": 0.595,
+        "n_slope_within_0.1_of_one": 12,
+        "crossing_r2": 0.277,
+        "sign_agree": 45,
+        "rho_r2_var_removed": 0.953,
+        "rho_r2_slope": 0.95,
+        "rho_rank_vs_committed": 0.913
+      },
+      "pseudocount_half": {
+        "n": 51,
+        "r2_min": 0.0,
+        "r2_median": 0.327,
+        "r2_max": 0.856,
+        "var_removed_min": -79.8,
+        "var_removed_max": 85.4,
+        "slope_median": 0.57,
+        "n_slope_within_0.1_of_one": 10,
+        "crossing_r2": 0.257,
+        "sign_agree": 45,
+        "rho_r2_var_removed": 0.95,
+        "rho_r2_slope": 0.931,
+        "rho_rank_vs_committed": 0.899
+      },
+      "counts_ge_10": {
+        "n": 51,
+        "r2_min": 0.007,
+        "r2_median": 0.244,
+        "r2_max": 0.95,
+        "var_removed_min": -404.5,
+        "var_removed_max": 95.0,
+        "slope_median": 0.31,
+        "n_slope_within_0.1_of_one": 9,
+        "crossing_r2": 0.558,
+        "sign_agree": 50,
+        "rho_r2_var_removed": 0.829,
+        "rho_r2_slope": 0.876,
+        "rho_rank_vs_committed": 0.839
+      }
+    },
+    "bins": {
+      "edges": [
+        1.0,
+        10.0,
+        32.0,
+        100.0,
+        316.0
+      ],
+      "n": [
+        12,
+        4,
+        3,
+        15,
+        17
+      ],
+      "committed": [
+        0.068,
+        0.041,
+        0.65,
+        0.674,
+        0.659
+      ],
+      "variant_positive": [
+        0.124,
+        0.064,
+        0.765,
+        0.753,
+        0.729
+      ],
+      "pseudocount_1": [
+        0.203,
+        0.099,
+        0.706,
+        0.632,
+        0.377
+      ],
+      "pseudocount_half": [
+        0.208,
+        0.103,
+        0.657,
+        0.564,
+        0.334
+      ],
+      "counts_ge_10": [
+        0.028,
+        0.029,
+        0.873,
+        0.791,
+        0.769
+      ]
+    },
+    "conditions": [
+      {
+        "dataset": "RSV F",
+        "file": "results/antibody_escape/by_selection/RSV-F-LibB-250723-NirFab/RSV-F-LibB-250723-NirFab-2_prob_escape.csv",
+        "zero": {
+          "n_variants": 27391,
+          "frac_both_positive": 0.491,
+          "frac_numerator_zero": 0.111,
+          "frac_denominator_zero": 0.077,
+          "frac_both_zero": 0.321
+        },
+        "committed": {
+          "n": 30098,
+          "r2": 0.745,
+          "slope": 0.854,
+          "var_removed_pct": 72.3,
+          "median_antibody_count": 320.0
+        },
+        "treatments": {
+          "committed": {
+            "n": 30098,
+            "r2": 0.745,
+            "slope": 0.854,
+            "var_removed_pct": 72.3
+          },
+          "variant_positive": {
+            "n": 13457,
+            "r2": 0.793,
+            "slope": 0.878,
+            "var_removed_pct": 77.8,
+            "spearman": 0.879
+          },
+          "pseudocount_1": {
+            "n": 18603,
+            "r2": 0.273,
+            "slope": 0.529,
+            "var_removed_pct": 5.7,
+            "spearman": 0.806
+          },
+          "pseudocount_half": {
+            "n": 18603,
+            "r2": 0.219,
+            "slope": 0.48,
+            "var_removed_pct": -3.8,
+            "spearman": 0.806
+          },
+          "counts_ge_10": {
+            "n": 13371,
+            "r2": 0.82,
+            "slope": 0.895,
+            "var_removed_pct": 80.9,
+            "spearman": 0.879
+          }
+        }
+      },
+      {
+        "dataset": "RSV F",
+        "file": "results/antibody_escape/by_selection/RSV-F-LibB-250723-NirFab/RSV-F-LibB-250723-NirFab-1_prob_escape.csv",
+        "zero": {
+          "n_variants": 27391,
+          "frac_both_positive": 0.457,
+          "frac_numerator_zero": 0.146,
+          "frac_denominator_zero": 0.058,
+          "frac_both_zero": 0.34
+        },
+        "committed": {
+          "n": 27815,
+          "r2": 0.719,
+          "slope": 0.801,
+          "var_removed_pct": 67.4,
+          "median_antibody_count": 438.0
+        },
+        "treatments": {
+          "committed": {
+            "n": 27815,
+            "r2": 0.719,
+            "slope": 0.801,
+            "var_removed_pct": 67.4
+          },
+          "variant_positive": {
+            "n": 12511,
+            "r2": 0.764,
+            "slope": 0.835,
+            "var_removed_pct": 73.5,
+            "spearman": 0.873
+          },
+          "pseudocount_1": {
+            "n": 18087,
+            "r2": 0.244,
+            "slope": 0.595,
+            "var_removed_pct": 13.1,
+            "spearman": 0.789
+          },
+          "pseudocount_half": {
+            "n": 18087,
+            "r2": 0.196,
+            "slope": 0.546,
+            "var_removed_pct": 6.0,
+            "spearman": 0.789
+          },
+          "counts_ge_10": {
+            "n": 12407,
+            "r2": 0.812,
+            "slope": 0.851,
+            "var_removed_pct": 78.7,
+            "spearman": 0.874
+          }
+        }
+      },
+      {
+        "dataset": "RSV F",
+        "file": "results/antibody_escape/by_selection/RSV-F-LibB-250723-NirFab/RSV-F-LibB-250723-NirFab-3_prob_escape.csv",
+        "zero": {
+          "n_variants": 27391,
+          "frac_both_positive": 0.21,
+          "frac_numerator_zero": 0.392,
+          "frac_denominator_zero": 0.013,
+          "frac_both_zero": 0.385
+        },
+        "committed": {
+          "n": 9523,
+          "r2": 0.076,
+          "slope": 0.275,
+          "var_removed_pct": -45.2,
+          "median_antibody_count": 663.0
+        },
+        "treatments": {
+          "committed": {
+            "n": 9523,
+            "r2": 0.076,
+            "slope": 0.275,
+            "var_removed_pct": -45.2
+          },
+          "variant_positive": {
+            "n": 5763,
+            "r2": 0.126,
+            "slope": 0.332,
+            "var_removed_pct": -38.5,
+            "spearman": 0.484
+          },
+          "pseudocount_1": {
+            "n": 16852,
+            "r2": 0.161,
+            "slope": 0.718,
+            "var_removed_pct": 13.6,
+            "spearman": 0.489
+          },
+          "pseudocount_half": {
+            "n": 16852,
+            "r2": 0.143,
+            "slope": 0.721,
+            "var_removed_pct": 12.2,
+            "spearman": 0.489
+          },
+          "counts_ge_10": {
+            "n": 5567,
+            "r2": 0.244,
+            "slope": 0.31,
+            "var_removed_pct": -96.6,
+            "spearman": 0.499
+          }
+        }
+      },
+      {
+        "dataset": "RSV F",
+        "file": "results/antibody_escape/by_selection/RSV-F-LibB-250723-NirFab/RSV-F-LibB-250723-NirFab-5_prob_escape.csv",
+        "zero": {
+          "n_variants": 27391,
+          "frac_both_positive": 0.142,
+          "frac_numerator_zero": 0.46,
+          "frac_denominator_zero": 0.01,
+          "frac_both_zero": 0.387
+        },
+        "committed": {
+          "n": 5185,
+          "r2": 0.006,
+          "slope": -0.12,
+          "var_removed_pct": -53.2,
+          "median_antibody_count": 1145.0
+        },
+        "treatments": {
+          "committed": {
+            "n": 5185,
+            "r2": 0.006,
+            "slope": -0.12,
+            "var_removed_pct": -53.2
+          },
+          "variant_positive": {
+            "n": 3895,
+            "r2": 0.002,
+            "slope": -0.059,
+            "var_removed_pct": -61.8,
+            "spearman": 0.08
+          },
+          "pseudocount_1": {
+            "n": 16783,
+            "r2": 0.032,
+            "slope": 0.296,
+            "var_removed_pct": -15.0,
+            "spearman": 0.271
+          },
+          "pseudocount_half": {
+            "n": 16783,
+            "r2": 0.028,
+            "slope": 0.293,
+            "var_removed_pct": -13.4,
+            "spearman": 0.271
+          },
+          "counts_ge_10": {
+            "n": 3480,
+            "r2": 0.041,
+            "slope": 0.114,
+            "var_removed_pct": -242.1,
+            "spearman": 0.188
+          }
+        }
+      },
+      {
+        "dataset": "RSV F",
+        "file": "results/antibody_escape/by_selection/RSV-F-LibB-250723-NirFab/RSV-F-LibB-250723-NirFab-6_prob_escape.csv",
+        "zero": {
+          "n_variants": 27391,
+          "frac_both_positive": 0.125,
+          "frac_numerator_zero": 0.477,
+          "frac_denominator_zero": 0.009,
+          "frac_both_zero": 0.388
+        },
+        "committed": {
+          "n": 4499,
+          "r2": 0.016,
+          "slope": -0.198,
+          "var_removed_pct": -56.6,
+          "median_antibody_count": 1097.0
+        },
+        "treatments": {
+          "committed": {
+            "n": 4499,
+            "r2": 0.016,
+            "slope": -0.198,
+            "var_removed_pct": -56.6
+          },
+          "variant_positive": {
+            "n": 3432,
+            "r2": 0.007,
+            "slope": -0.119,
+            "var_removed_pct": -63.7,
+            "spearman": 0.035
+          },
+          "pseudocount_1": {
+            "n": 16761,
+            "r2": 0.022,
+            "slope": 0.233,
+            "var_removed_pct": -21.9,
+            "spearman": 0.243
+          },
+          "pseudocount_half": {
+            "n": 16761,
+            "r2": 0.019,
+            "slope": 0.229,
+            "var_removed_pct": -19.5,
+            "spearman": 0.243
+          },
+          "counts_ge_10": {
+            "n": 3012,
+            "r2": 0.029,
+            "slope": 0.09,
+            "var_removed_pct": -287.8,
+            "spearman": 0.156
+          }
+        }
+      },
+      {
+        "dataset": "SARS-CoV-2 XBB.1.5 spike",
+        "file": "results/ACE2_binding/by_selection/Lib1-230614-monomeric_ACE2/Lib1-230614-monomeric_ACE2_2.88_prob_escape.csv",
+        "zero": {
+          "n_variants": 51217,
+          "frac_both_positive": 0.634,
+          "frac_numerator_zero": 0.106,
+          "frac_denominator_zero": 0.045,
+          "frac_both_zero": 0.215
+        },
+        "committed": {
+          "n": 57958,
+          "r2": 0.716,
+          "slope": 0.842,
+          "var_removed_pct": 69.1,
+          "median_antibody_count": 116.0
+        },
+        "treatments": {
+          "committed": {
+            "n": 57958,
+            "r2": 0.716,
+            "slope": 0.842,
+            "var_removed_pct": 69.1
+          },
+          "variant_positive": {
+            "n": 32486,
+            "r2": 0.753,
+            "slope": 0.851,
+            "var_removed_pct": 73.0,
+            "spearman": 0.909
+          },
+          "pseudocount_1": {
+            "n": 40213,
+            "r2": 0.632,
+            "slope": 0.832,
+            "var_removed_pct": 60.6,
+            "spearman": 0.907
+          },
+          "pseudocount_half": {
+            "n": 40213,
+            "r2": 0.564,
+            "slope": 0.812,
+            "var_removed_pct": 53.4,
+            "spearman": 0.907
+          },
+          "counts_ge_10": {
+            "n": 30154,
+            "r2": 0.797,
+            "slope": 0.865,
+            "var_removed_pct": 77.8,
+            "spearman": 0.903
+          }
+        }
+      },
+      {
+        "dataset": "SARS-CoV-2 XBB.1.5 spike",
+        "file": "results/ACE2_binding/by_selection/Lib1-230614-monomeric_ACE2/Lib1-230614-monomeric_ACE2_8.63_prob_escape.csv",
+        "zero": {
+          "n_variants": 51217,
+          "frac_both_positive": 0.578,
+          "frac_numerator_zero": 0.161,
+          "frac_denominator_zero": 0.034,
+          "frac_both_zero": 0.226
+        },
+        "committed": {
+          "n": 53548,
+          "r2": 0.526,
+          "slope": 0.73,
+          "var_removed_pct": 45.4,
+          "median_antibody_count": 107.0
+        },
+        "treatments": {
+          "committed": {
+            "n": 53548,
+            "r2": 0.526,
+            "slope": 0.73,
+            "var_removed_pct": 45.4
+          },
+          "variant_positive": {
+            "n": 29629,
+            "r2": 0.576,
+            "slope": 0.741,
+            "var_removed_pct": 50.6,
+            "spearman": 0.805
+          },
+          "pseudocount_1": {
+            "n": 39634,
+            "r2": 0.5,
+            "slope": 0.832,
+            "var_removed_pct": 47.9,
+            "spearman": 0.819
+          },
+          "pseudocount_half": {
+            "n": 39634,
+            "r2": 0.446,
+            "slope": 0.83,
+            "var_removed_pct": 42.7,
+            "spearman": 0.819
+          },
+          "counts_ge_10": {
+            "n": 28030,
+            "r2": 0.635,
+            "slope": 0.762,
+            "var_removed_pct": 57.3,
+            "spearman": 0.8
+          }
+        }
+      },
+      {
+        "dataset": "SARS-CoV-2 XBB.1.5 spike",
+        "file": "results/ACE2_binding/by_selection/Lib1-230614-monomeric_ACE2/Lib1-230614-monomeric_ACE2_25.9_prob_escape.csv",
+        "zero": {
+          "n_variants": 51217,
+          "frac_both_positive": 0.371,
+          "frac_numerator_zero": 0.369,
+          "frac_denominator_zero": 0.023,
+          "frac_both_zero": 0.237
+        },
+        "committed": {
+          "n": 30602,
+          "r2": 0.019,
+          "slope": 0.206,
+          "var_removed_pct": -25.8,
+          "median_antibody_count": 79.0
+        },
+        "treatments": {
+          "committed": {
+            "n": 30602,
+            "r2": 0.019,
+            "slope": 0.206,
+            "var_removed_pct": -25.8
+          },
+          "variant_positive": {
+            "n": 18977,
+            "r2": 0.056,
+            "slope": 0.297,
+            "var_removed_pct": -25.6,
+            "spearman": 0.34
+          },
+          "pseudocount_1": {
+            "n": 39077,
+            "r2": 0.142,
+            "slope": 0.509,
+            "var_removed_pct": 1.0,
+            "spearman": 0.456
+          },
+          "pseudocount_half": {
+            "n": 39077,
+            "r2": 0.127,
+            "slope": 0.52,
+            "var_removed_pct": 1.9,
+            "spearman": 0.456
+          },
+          "counts_ge_10": {
+            "n": 15968,
+            "r2": 0.173,
+            "slope": 0.301,
+            "var_removed_pct": -76.4,
+            "spearman": 0.396
+          }
+        }
+      },
+      {
+        "dataset": "SARS-CoV-2 XBB.1.5 spike",
+        "file": "results/ACE2_binding/by_selection/Lib1-230614-monomeric_ACE2/Lib1-230614-monomeric_ACE2_77.7_prob_escape.csv",
+        "zero": {
+          "n_variants": 51217,
+          "frac_both_positive": 0.235,
+          "frac_numerator_zero": 0.505,
+          "frac_denominator_zero": 0.019,
+          "frac_both_zero": 0.241
+        },
+        "committed": {
+          "n": 17739,
+          "r2": 0.019,
+          "slope": -0.251,
+          "var_removed_pct": -45.9,
+          "median_antibody_count": 3.0
+        },
+        "treatments": {
+          "committed": {
+            "n": 17739,
+            "r2": 0.019,
+            "slope": -0.251,
+            "var_removed_pct": -45.9
+          },
+          "variant_positive": {
+            "n": 12033,
+            "r2": 0.006,
+            "slope": -0.115,
+            "var_removed_pct": -53.4,
+            "spearman": -0.028
+          },
+          "pseudocount_1": {
+            "n": 38870,
+            "r2": 0.015,
+            "slope": 0.131,
+            "var_removed_pct": -64.9,
+            "spearman": 0.263
+          },
+          "pseudocount_half": {
+            "n": 38870,
+            "r2": 0.013,
+            "slope": 0.135,
+            "var_removed_pct": -53.6,
+            "spearman": 0.263
+          },
+          "counts_ge_10": {
+            "n": 6480,
+            "r2": 0.038,
+            "slope": 0.118,
+            "var_removed_pct": -207.1,
+            "spearman": 0.152
+          }
+        }
+      },
+      {
+        "dataset": "SARS-CoV-2 XBB.1.5 spike",
+        "file": "results/ACE2_binding/by_selection/Lib1-230614-monomeric_ACE2/Lib1-230614-monomeric_ACE2_233_prob_escape.csv",
+        "zero": {
+          "n_variants": 51217,
+          "frac_both_positive": 0.207,
+          "frac_numerator_zero": 0.533,
+          "frac_denominator_zero": 0.017,
+          "frac_both_zero": 0.243
+        },
+        "committed": {
+          "n": 15518,
+          "r2": 0.037,
+          "slope": -0.336,
+          "var_removed_pct": -54.8,
+          "median_antibody_count": 1.0
+        },
+        "treatments": {
+          "committed": {
+            "n": 15518,
+            "r2": 0.037,
+            "slope": -0.336,
+            "var_removed_pct": -54.8
+          },
+          "variant_positive": {
+            "n": 10612,
+            "r2": 0.02,
+            "slope": -0.211,
+            "var_removed_pct": -63.1,
+            "spearman": -0.04
+          },
+          "pseudocount_1": {
+            "n": 38756,
+            "r2": 0.006,
+            "slope": 0.071,
+            "var_removed_pct": -97.8,
+            "spearman": 0.267
+          },
+          "pseudocount_half": {
+            "n": 38756,
+            "r2": 0.006,
+            "slope": 0.078,
+            "var_removed_pct": -79.8,
+            "spearman": 0.267
+          },
+          "counts_ge_10": {
+            "n": 4116,
+            "r2": 0.027,
+            "slope": 0.083,
+            "var_removed_pct": -327.9,
+            "spearman": 0.132
+          }
+        }
+      },
+      {
+        "dataset": "HIV Env TRO11",
+        "file": "results/antibody_escape/by_selection/A-240223-rescue_6-PGT121-1/A-240223-rescue_6_PGT121-3-1_prob_escape.csv",
+        "zero": {
+          "n_variants": 32424,
+          "frac_both_positive": 0.646,
+          "frac_numerator_zero": 0.137,
+          "frac_denominator_zero": 0.048,
+          "frac_both_zero": 0.17
+        },
+        "committed": {
+          "n": 56365,
+          "r2": 0.26,
+          "slope": 0.553,
+          "var_removed_pct": 9.1,
+          "median_antibody_count": 270.0
+        },
+        "treatments": {
+          "committed": {
+            "n": 56365,
+            "r2": 0.26,
+            "slope": 0.553,
+            "var_removed_pct": 9.1
+          },
+          "variant_positive": {
+            "n": 20948,
+            "r2": 0.36,
+            "slope": 0.62,
+            "var_removed_pct": 22.5,
+            "spearman": 0.714
+          },
+          "pseudocount_1": {
+            "n": 26926,
+            "r2": 0.411,
+            "slope": 0.639,
+            "var_removed_pct": 28.0,
+            "spearman": 0.701
+          },
+          "pseudocount_half": {
+            "n": 26926,
+            "r2": 0.401,
+            "slope": 0.644,
+            "var_removed_pct": 27.8,
+            "spearman": 0.701
+          },
+          "counts_ge_10": {
+            "n": 10739,
+            "r2": 0.408,
+            "slope": 0.59,
+            "var_removed_pct": 21.0,
+            "spearman": 0.734
+          }
+        }
+      },
+      {
+        "dataset": "HIV Env TRO11",
+        "file": "results/antibody_escape/by_selection/A-240223-rescue_6-PGT121-1/A-240223-rescue_6_PGT121-24-1_prob_escape.csv",
+        "zero": {
+          "n_variants": 32424,
+          "frac_both_positive": 0.659,
+          "frac_numerator_zero": 0.124,
+          "frac_denominator_zero": 0.05,
+          "frac_both_zero": 0.168
+        },
+        "committed": {
+          "n": 55927,
+          "r2": 0.028,
+          "slope": 0.171,
+          "var_removed_pct": -62.9,
+          "median_antibody_count": 6.0
+        },
+        "treatments": {
+          "committed": {
+            "n": 55927,
+            "r2": 0.028,
+            "slope": 0.171,
+            "var_removed_pct": -62.9
+          },
+          "variant_positive": {
+            "n": 21352,
+            "r2": 0.068,
+            "slope": 0.264,
+            "var_removed_pct": -45.8,
+            "spearman": 0.353
+          },
+          "pseudocount_1": {
+            "n": 26982,
+            "r2": 0.137,
+            "slope": 0.365,
+            "var_removed_pct": -28.0,
+            "spearman": 0.476
+          },
+          "pseudocount_half": {
+            "n": 26982,
+            "r2": 0.143,
+            "slope": 0.379,
+            "var_removed_pct": -24.3,
+            "spearman": 0.476
+          },
+          "counts_ge_10": {
+            "n": 9711,
+            "r2": 0.012,
+            "slope": -0.116,
+            "var_removed_pct": -108.3,
+            "spearman": -0.016
+          }
+        }
+      },
+      {
+        "dataset": "HIV Env TRO11",
+        "file": "results/antibody_escape/by_selection/A-240223-rescue_6-PGT121-1/A-240223-rescue_6_PGT121-6-1_prob_escape.csv",
+        "zero": {
+          "n_variants": 32424,
+          "frac_both_positive": 0.654,
+          "frac_numerator_zero": 0.129,
+          "frac_denominator_zero": 0.051,
+          "frac_both_zero": 0.167
+        },
+        "committed": {
+          "n": 55512,
+          "r2": 0.064,
+          "slope": 0.266,
+          "var_removed_pct": -42.2,
+          "median_antibody_count": 7.0
+        },
+        "treatments": {
+          "committed": {
+            "n": 55512,
+            "r2": 0.064,
+            "slope": 0.266,
+            "var_removed_pct": -42.2
+          },
+          "variant_positive": {
+            "n": 21208,
+            "r2": 0.124,
+            "slope": 0.355,
+            "var_removed_pct": -28.4,
+            "spearman": 0.451
+          },
+          "pseudocount_1": {
+            "n": 27019,
+            "r2": 0.19,
+            "slope": 0.426,
+            "var_removed_pct": -15.4,
+            "spearman": 0.527
+          },
+          "pseudocount_half": {
+            "n": 27019,
+            "r2": 0.192,
+            "slope": 0.436,
+            "var_removed_pct": -12.8,
+            "spearman": 0.527
+          },
+          "counts_ge_10": {
+            "n": 9965,
+            "r2": 0.007,
+            "slope": 0.083,
+            "var_removed_pct": -90.1,
+            "spearman": 0.219
+          }
+        }
+      },
+      {
+        "dataset": "HIV Env TRO11",
+        "file": "results/antibody_escape/by_selection/A-240223-rescue_6-PGT121-1/A-240223-rescue_6_PGT121-12-1_prob_escape.csv",
+        "zero": {
+          "n_variants": 32424,
+          "frac_both_positive": 0.647,
+          "frac_numerator_zero": 0.136,
+          "frac_denominator_zero": 0.05,
+          "frac_both_zero": 0.167
+        },
+        "committed": {
+          "n": 54854,
+          "r2": 0.031,
+          "slope": 0.178,
+          "var_removed_pct": -62.4,
+          "median_antibody_count": 5.0
+        },
+        "treatments": {
+          "committed": {
+            "n": 54854,
+            "r2": 0.031,
+            "slope": 0.178,
+            "var_removed_pct": -62.4
+          },
+          "variant_positive": {
+            "n": 20965,
+            "r2": 0.077,
+            "slope": 0.285,
+            "var_removed_pct": -40.8,
+            "spearman": 0.381
+          },
+          "pseudocount_1": {
+            "n": 27008,
+            "r2": 0.144,
+            "slope": 0.37,
+            "var_removed_pct": -27.4,
+            "spearman": 0.492
+          },
+          "pseudocount_half": {
+            "n": 27008,
+            "r2": 0.15,
+            "slope": 0.385,
+            "var_removed_pct": -23.4,
+            "spearman": 0.492
+          },
+          "counts_ge_10": {
+            "n": 9112,
+            "r2": 0.018,
+            "slope": -0.147,
+            "var_removed_pct": -105.5,
+            "spearman": -0.046
+          }
+        }
+      },
+      {
+        "dataset": "HIV Env BF520 (04-A06)",
+        "file": "results/antibody_escape/by_selection/A-230223-rescue_5-04-A06-1/A-230223-rescue_5-04-A06-5.0-1_prob_escape.csv",
+        "zero": {
+          "n_variants": 34590,
+          "frac_both_positive": 0.757,
+          "frac_numerator_zero": 0.052,
+          "frac_denominator_zero": 0.065,
+          "frac_both_zero": 0.127
+        },
+        "committed": {
+          "n": 34588,
+          "r2": 0.007,
+          "slope": 0.092,
+          "var_removed_pct": -67.3,
+          "median_antibody_count": 170.5
+        },
+        "treatments": {
+          "committed": {
+            "n": 34588,
+            "r2": 0.007,
+            "slope": 0.092,
+            "var_removed_pct": -67.3
+          },
+          "variant_positive": {
+            "n": 26181,
+            "r2": 0.015,
+            "slope": 0.131,
+            "var_removed_pct": -64.1,
+            "spearman": 0.21
+          },
+          "pseudocount_1": {
+            "n": 30201,
+            "r2": 0.037,
+            "slope": 0.204,
+            "var_removed_pct": -52.3,
+            "spearman": 0.295
+          },
+          "pseudocount_half": {
+            "n": 30201,
+            "r2": 0.039,
+            "slope": 0.21,
+            "var_removed_pct": -52.1,
+            "spearman": 0.295
+          },
+          "counts_ge_10": {
+            "n": 12672,
+            "r2": 0.02,
+            "slope": -0.18,
+            "var_removed_pct": -84.3,
+            "spearman": -0.058
+          }
+        }
+      },
+      {
+        "dataset": "HIV Env BF520 (04-A06)",
+        "file": "results/antibody_escape/by_selection/A-230223-rescue_5-04-A06-1/A-230223-rescue_5-04-A06-10.0-1_prob_escape.csv",
+        "zero": {
+          "n_variants": 34590,
+          "frac_both_positive": 0.753,
+          "frac_numerator_zero": 0.055,
+          "frac_denominator_zero": 0.061,
+          "frac_both_zero": 0.131
+        },
+        "committed": {
+          "n": 34408,
+          "r2": 0.002,
+          "slope": 0.047,
+          "var_removed_pct": -73.8,
+          "median_antibody_count": 156.5
+        },
+        "treatments": {
+          "committed": {
+            "n": 34408,
+            "r2": 0.002,
+            "slope": 0.047,
+            "var_removed_pct": -73.8
+          },
+          "variant_positive": {
+            "n": 26055,
+            "r2": 0.006,
+            "slope": 0.085,
+            "var_removed_pct": -71.7,
+            "spearman": 0.168
+          },
+          "pseudocount_1": {
+            "n": 30067,
+            "r2": 0.027,
+            "slope": 0.178,
+            "var_removed_pct": -55.9,
+            "spearman": 0.271
+          },
+          "pseudocount_half": {
+            "n": 30067,
+            "r2": 0.031,
+            "slope": 0.187,
+            "var_removed_pct": -55.1,
+            "spearman": 0.271
+          },
+          "counts_ge_10": {
+            "n": 12542,
+            "r2": 0.028,
+            "slope": -0.214,
+            "var_removed_pct": -87.4,
+            "spearman": -0.092
+          }
+        }
+      },
+      {
+        "dataset": "HIV Env BF520 (04-A06)",
+        "file": "results/antibody_escape/by_selection/A-230223-rescue_5-04-A06-1/A-230223-rescue_5-04-A06-20.0-1_prob_escape.csv",
+        "zero": {
+          "n_variants": 34590,
+          "frac_both_positive": 0.75,
+          "frac_numerator_zero": 0.058,
+          "frac_denominator_zero": 0.059,
+          "frac_both_zero": 0.132
+        },
+        "committed": {
+          "n": 34341,
+          "r2": 0.005,
+          "slope": 0.084,
+          "var_removed_pct": -64.6,
+          "median_antibody_count": 17.0
+        },
+        "treatments": {
+          "committed": {
+            "n": 34341,
+            "r2": 0.005,
+            "slope": 0.084,
+            "var_removed_pct": -64.6
+          },
+          "variant_positive": {
+            "n": 25954,
+            "r2": 0.013,
+            "slope": 0.125,
+            "var_removed_pct": -59.8,
+            "spearman": 0.228
+          },
+          "pseudocount_1": {
+            "n": 30013,
+            "r2": 0.041,
+            "slope": 0.222,
+            "var_removed_pct": -46.2,
+            "spearman": 0.337
+          },
+          "pseudocount_half": {
+            "n": 30013,
+            "r2": 0.046,
+            "slope": 0.233,
+            "var_removed_pct": -45.1,
+            "spearman": 0.337
+          },
+          "counts_ge_10": {
+            "n": 11811,
+            "r2": 0.041,
+            "slope": -0.288,
+            "var_removed_pct": -76.8,
+            "spearman": -0.12
+          }
+        }
+      },
+      {
+        "dataset": "HIV Env BF520 (04-A06)",
+        "file": "results/antibody_escape/by_selection/A-230223-rescue_5-04-A06-1/A-230223-rescue_5-04-A06-40.0-1_prob_escape.csv",
+        "zero": {
+          "n_variants": 34590,
+          "frac_both_positive": 0.747,
+          "frac_numerator_zero": 0.062,
+          "frac_denominator_zero": 0.056,
+          "frac_both_zero": 0.135
+        },
+        "committed": {
+          "n": 34155,
+          "r2": 0.006,
+          "slope": 0.086,
+          "var_removed_pct": -65.3,
+          "median_antibody_count": 14.0
+        },
+        "treatments": {
+          "committed": {
+            "n": 34155,
+            "r2": 0.006,
+            "slope": 0.086,
+            "var_removed_pct": -65.3
+          },
+          "variant_positive": {
+            "n": 25825,
+            "r2": 0.013,
+            "slope": 0.128,
+            "var_removed_pct": -59.5,
+            "spearman": 0.242
+          },
+          "pseudocount_1": {
+            "n": 29905,
+            "r2": 0.04,
+            "slope": 0.219,
+            "var_removed_pct": -47.2,
+            "spearman": 0.349
+          },
+          "pseudocount_half": {
+            "n": 29905,
+            "r2": 0.046,
+            "slope": 0.231,
+            "var_removed_pct": -45.7,
+            "spearman": 0.349
+          },
+          "counts_ge_10": {
+            "n": 11341,
+            "r2": 0.052,
+            "slope": -0.334,
+            "var_removed_pct": -77.9,
+            "spearman": -0.15
+          }
+        }
+      },
+      {
+        "dataset": "HIV Env BF520 (04-A06)",
+        "file": "results/antibody_escape/by_selection/A-230223-rescue_5-04-A06-1/A-230223-rescue_5-04-A06-1.0-1_prob_escape.csv",
+        "zero": {
+          "n_variants": 34590,
+          "frac_both_positive": 0.742,
+          "frac_numerator_zero": 0.067,
+          "frac_denominator_zero": 0.055,
+          "frac_both_zero": 0.137
+        },
+        "committed": {
+          "n": 34109,
+          "r2": 0.545,
+          "slope": 0.764,
+          "var_removed_pct": 49.3,
+          "median_antibody_count": 319.0
+        },
+        "treatments": {
+          "committed": {
+            "n": 34109,
+            "r2": 0.545,
+            "slope": 0.764,
+            "var_removed_pct": 49.3
+          },
+          "variant_positive": {
+            "n": 25653,
+            "r2": 0.545,
+            "slope": 0.754,
+            "var_removed_pct": 48.7,
+            "spearman": 0.818
+          },
+          "pseudocount_1": {
+            "n": 29856,
+            "r2": 0.544,
+            "slope": 0.747,
+            "var_removed_pct": 48.2,
+            "spearman": 0.789
+          },
+          "pseudocount_half": {
+            "n": 29856,
+            "r2": 0.523,
+            "slope": 0.735,
+            "var_removed_pct": 45.5,
+            "spearman": 0.789
+          },
+          "counts_ge_10": {
+            "n": 15245,
+            "r2": 0.624,
+            "slope": 0.816,
+            "var_removed_pct": 59.2,
+            "spearman": 0.83
+          }
+        }
+      },
+      {
+        "dataset": "Influenza H3 (Massachusetts 2022)",
+        "file": "results/stability/by_selection/LibA-240928-pH/A-240928-pH-5.7_prob_escape.csv",
+        "zero": {
+          "n_variants": 21654,
+          "frac_both_positive": 0.632,
+          "frac_numerator_zero": 0.2,
+          "frac_denominator_zero": 0.037,
+          "frac_both_zero": 0.131
+        },
+        "committed": {
+          "n": 38928,
+          "r2": 0.405,
+          "slope": 0.397,
+          "var_removed_pct": -52.9,
+          "median_antibody_count": 143.0
+        },
+        "treatments": {
+          "committed": {
+            "n": 38928,
+            "r2": 0.405,
+            "slope": 0.397,
+            "var_removed_pct": -52.9
+          },
+          "variant_positive": {
+            "n": 13693,
+            "r2": 0.521,
+            "slope": 0.42,
+            "var_removed_pct": -47.2,
+            "spearman": 0.745
+          },
+          "pseudocount_1": {
+            "n": 18825,
+            "r2": 0.412,
+            "slope": 0.65,
+            "var_removed_pct": 29.2,
+            "spearman": 0.713
+          },
+          "pseudocount_half": {
+            "n": 18825,
+            "r2": 0.375,
+            "slope": 0.658,
+            "var_removed_pct": 27.3,
+            "spearman": 0.713
+          },
+          "counts_ge_10": {
+            "n": 11162,
+            "r2": 0.491,
+            "slope": 0.467,
+            "var_removed_pct": -14.9,
+            "spearman": 0.714
+          }
+        }
+      },
+      {
+        "dataset": "Influenza H3 (Massachusetts 2022)",
+        "file": "results/stability/by_selection/LibA-240928-pH/A-240928-pH-5.9_prob_escape.csv",
+        "zero": {
+          "n_variants": 21654,
+          "frac_both_positive": 0.577,
+          "frac_numerator_zero": 0.254,
+          "frac_denominator_zero": 0.017,
+          "frac_both_zero": 0.151
+        },
+        "committed": {
+          "n": 39957,
+          "r2": 0.711,
+          "slope": 0.754,
+          "var_removed_pct": 63.5,
+          "median_antibody_count": 198.0
+        },
+        "treatments": {
+          "committed": {
+            "n": 39957,
+            "r2": 0.711,
+            "slope": 0.754,
+            "var_removed_pct": 63.5
+          },
+          "variant_positive": {
+            "n": 12505,
+            "r2": 0.765,
+            "slope": 0.763,
+            "var_removed_pct": 69.0,
+            "spearman": 0.894
+          },
+          "pseudocount_1": {
+            "n": 18389,
+            "r2": 0.733,
+            "slope": 1.01,
+            "var_removed_pct": 73.3,
+            "spearman": 0.857
+          },
+          "pseudocount_half": {
+            "n": 18389,
+            "r2": 0.696,
+            "slope": 1.044,
+            "var_removed_pct": 69.5,
+            "spearman": 0.857
+          },
+          "counts_ge_10": {
+            "n": 10941,
+            "r2": 0.791,
+            "slope": 0.861,
+            "var_removed_pct": 77.0,
+            "spearman": 0.894
+          }
+        }
+      },
+      {
+        "dataset": "Influenza H3 (Massachusetts 2022)",
+        "file": "results/stability/by_selection/LibA-240928-pH/A-240928-pH-6.1_prob_escape.csv",
+        "zero": {
+          "n_variants": 21654,
+          "frac_both_positive": 0.541,
+          "frac_numerator_zero": 0.29,
+          "frac_denominator_zero": 0.012,
+          "frac_both_zero": 0.156
+        },
+        "committed": {
+          "n": 39137,
+          "r2": 0.773,
+          "slope": 0.877,
+          "var_removed_pct": 75.8,
+          "median_antibody_count": 201.0
+        },
+        "treatments": {
+          "committed": {
+            "n": 39137,
+            "r2": 0.773,
+            "slope": 0.877,
+            "var_removed_pct": 75.8
+          },
+          "variant_positive": {
+            "n": 11723,
+            "r2": 0.805,
+            "slope": 0.894,
+            "var_removed_pct": 79.4,
+            "spearman": 0.917
+          },
+          "pseudocount_1": {
+            "n": 18266,
+            "r2": 0.801,
+            "slope": 1.097,
+            "var_removed_pct": 79.5,
+            "spearman": 0.877
+          },
+          "pseudocount_half": {
+            "n": 18266,
+            "r2": 0.772,
+            "slope": 1.144,
+            "var_removed_pct": 75.9,
+            "spearman": 0.877
+          },
+          "counts_ge_10": {
+            "n": 10302,
+            "r2": 0.827,
+            "slope": 0.974,
+            "var_removed_pct": 82.7,
+            "spearman": 0.915
+          }
+        }
+      },
+      {
+        "dataset": "Influenza H3 (Massachusetts 2022)",
+        "file": "results/stability/by_selection/LibA-240928-pH/A-240928-pH-5.5_prob_escape.csv",
+        "zero": {
+          "n_variants": 21654,
+          "frac_both_positive": 0.537,
+          "frac_numerator_zero": 0.295,
+          "frac_denominator_zero": 0.026,
+          "frac_both_zero": 0.142
+        },
+        "committed": {
+          "n": 25472,
+          "r2": 0.028,
+          "slope": 0.091,
+          "var_removed_pct": -271.2,
+          "median_antibody_count": 226.0
+        },
+        "treatments": {
+          "committed": {
+            "n": 25472,
+            "r2": 0.028,
+            "slope": 0.091,
+            "var_removed_pct": -271.2
+          },
+          "variant_positive": {
+            "n": 11626,
+            "r2": 0.162,
+            "slope": 0.191,
+            "var_removed_pct": -272.7,
+            "spearman": 0.488
+          },
+          "pseudocount_1": {
+            "n": 18584,
+            "r2": 0.213,
+            "slope": 0.535,
+            "var_removed_pct": 5.2,
+            "spearman": 0.527
+          },
+          "pseudocount_half": {
+            "n": 18584,
+            "r2": 0.199,
+            "slope": 0.554,
+            "var_removed_pct": 7.0,
+            "spearman": 0.527
+          },
+          "counts_ge_10": {
+            "n": 9598,
+            "r2": 0.144,
+            "slope": 0.18,
+            "var_removed_pct": -285.0,
+            "spearman": 0.415
+          }
+        }
+      },
+      {
+        "dataset": "Influenza H3 (Massachusetts 2022)",
+        "file": "results/stability/by_selection/LibA-240928-pH/A-240928-pH-5.3_prob_escape.csv",
+        "zero": {
+          "n_variants": 21654,
+          "frac_both_positive": 0.491,
+          "frac_numerator_zero": 0.341,
+          "frac_denominator_zero": 0.024,
+          "frac_both_zero": 0.145
+        },
+        "committed": {
+          "n": 21627,
+          "r2": 0.01,
+          "slope": 0.054,
+          "var_removed_pct": -299.9,
+          "median_antibody_count": 189.0
+        },
+        "treatments": {
+          "committed": {
+            "n": 21627,
+            "r2": 0.01,
+            "slope": 0.054,
+            "var_removed_pct": -299.9
+          },
+          "variant_positive": {
+            "n": 10639,
+            "r2": 0.105,
+            "slope": 0.143,
+            "var_removed_pct": -365.3,
+            "spearman": 0.423
+          },
+          "pseudocount_1": {
+            "n": 18522,
+            "r2": 0.187,
+            "slope": 0.496,
+            "var_removed_pct": -0.7,
+            "spearman": 0.484
+          },
+          "pseudocount_half": {
+            "n": 18522,
+            "r2": 0.175,
+            "slope": 0.518,
+            "var_removed_pct": 2.4,
+            "spearman": 0.484
+          },
+          "counts_ge_10": {
+            "n": 8846,
+            "r2": 0.107,
+            "slope": 0.138,
+            "var_removed_pct": -404.5,
+            "spearman": 0.358
+          }
+        }
+      },
+      {
+        "dataset": "Influenza H7 (Anhui 2013)",
+        "file": "results/antibody_escape/by_selection/A-251009-H7-mix-1A8/A-251009-H7-mix-1A8-IC99_prob_escape.csv",
+        "zero": {
+          "n_variants": 15318,
+          "frac_both_positive": 0.588,
+          "frac_numerator_zero": 0.082,
+          "frac_denominator_zero": 0.107,
+          "frac_both_zero": 0.223
+        },
+        "committed": {
+          "n": 22868,
+          "r2": 0.659,
+          "slope": 0.758,
+          "var_removed_pct": 59.2,
+          "median_antibody_count": 644.0
+        },
+        "treatments": {
+          "committed": {
+            "n": 22868,
+            "r2": 0.659,
+            "slope": 0.758,
+            "var_removed_pct": 59.2
+          },
+          "variant_positive": {
+            "n": 9003,
+            "r2": 0.729,
+            "slope": 0.786,
+            "var_removed_pct": 67.5,
+            "spearman": 0.893
+          },
+          "pseudocount_1": {
+            "n": 11907,
+            "r2": 0.345,
+            "slope": 0.537,
+            "var_removed_pct": 8.9,
+            "spearman": 0.848
+          },
+          "pseudocount_half": {
+            "n": 11907,
+            "r2": 0.289,
+            "slope": 0.49,
+            "var_removed_pct": -2.4,
+            "spearman": 0.848
+          },
+          "counts_ge_10": {
+            "n": 8903,
+            "r2": 0.769,
+            "slope": 0.815,
+            "var_removed_pct": 73.0,
+            "spearman": 0.893
+          }
+        }
+      },
+      {
+        "dataset": "Influenza H7 (Anhui 2013)",
+        "file": "results/antibody_escape/by_selection/A-251009-H7-mix-1A8/A-251009-H7-mix-1A8-IC99x12_prob_escape.csv",
+        "zero": {
+          "n_variants": 15318,
+          "frac_both_positive": 0.388,
+          "frac_numerator_zero": 0.283,
+          "frac_denominator_zero": 0.081,
+          "frac_both_zero": 0.249
+        },
+        "committed": {
+          "n": 10083,
+          "r2": 0.001,
+          "slope": 0.031,
+          "var_removed_pct": -59.1,
+          "median_antibody_count": 1252.0
+        },
+        "treatments": {
+          "committed": {
+            "n": 10083,
+            "r2": 0.001,
+            "slope": 0.031,
+            "var_removed_pct": -59.1
+          },
+          "variant_positive": {
+            "n": 5938,
+            "r2": 0.007,
+            "slope": 0.082,
+            "var_removed_pct": -88.7,
+            "spearman": 0.192
+          },
+          "pseudocount_1": {
+            "n": 11503,
+            "r2": 0.0,
+            "slope": 0.011,
+            "var_removed_pct": -48.7,
+            "spearman": 0.175
+          },
+          "pseudocount_half": {
+            "n": 11503,
+            "r2": 0.0,
+            "slope": -0.02,
+            "var_removed_pct": -49.7,
+            "spearman": 0.175
+          },
+          "counts_ge_10": {
+            "n": 5623,
+            "r2": 0.032,
+            "slope": 0.102,
+            "var_removed_pct": -247.7,
+            "spearman": 0.212
+          }
+        }
+      },
+      {
+        "dataset": "Influenza H7 (Anhui 2013)",
+        "file": "results/antibody_escape/by_selection/A-251009-H7-mix-1A8/A-251009-H7-mix-1A8-IC99x3_prob_escape.csv",
+        "zero": {
+          "n_variants": 15318,
+          "frac_both_positive": 0.384,
+          "frac_numerator_zero": 0.286,
+          "frac_denominator_zero": 0.075,
+          "frac_both_zero": 0.254
+        },
+        "committed": {
+          "n": 10032,
+          "r2": 0.005,
+          "slope": 0.08,
+          "var_removed_pct": -65.5,
+          "median_antibody_count": 742.0
+        },
+        "treatments": {
+          "committed": {
+            "n": 10032,
+            "r2": 0.005,
+            "slope": 0.08,
+            "var_removed_pct": -65.5
+          },
+          "variant_positive": {
+            "n": 5881,
+            "r2": 0.019,
+            "slope": 0.125,
+            "var_removed_pct": -92.8,
+            "spearman": 0.246
+          },
+          "pseudocount_1": {
+            "n": 11421,
+            "r2": 0.001,
+            "slope": 0.043,
+            "var_removed_pct": -49.0,
+            "spearman": 0.2
+          },
+          "pseudocount_half": {
+            "n": 11421,
+            "r2": 0.0,
+            "slope": 0.012,
+            "var_removed_pct": -49.7,
+            "spearman": 0.2
+          },
+          "counts_ge_10": {
+            "n": 5621,
+            "r2": 0.059,
+            "slope": 0.147,
+            "var_removed_pct": -194.5,
+            "spearman": 0.269
+          }
+        }
+      },
+      {
+        "dataset": "Lassa GP",
+        "file": "results/antibody_escape/by_selection/LibA-220601-377H-1/LibA-220601-377H-5-1_prob_escape.csv",
+        "zero": {
+          "n_variants": 32611,
+          "frac_both_positive": 0.726,
+          "frac_numerator_zero": 0.072,
+          "frac_denominator_zero": 0.062,
+          "frac_both_zero": 0.141
+        },
+        "committed": {
+          "n": 31193,
+          "r2": 0.08,
+          "slope": 0.3,
+          "var_removed_pct": -35.3,
+          "median_antibody_count": 10.0
+        },
+        "treatments": {
+          "committed": {
+            "n": 31193,
+            "r2": 0.08,
+            "slope": 0.3,
+            "var_removed_pct": -35.3
+          },
+          "variant_positive": {
+            "n": 23670,
+            "r2": 0.119,
+            "slope": 0.377,
+            "var_removed_pct": -20.7,
+            "spearman": 0.421
+          },
+          "pseudocount_1": {
+            "n": 28023,
+            "r2": 0.17,
+            "slope": 0.438,
+            "var_removed_pct": -11.0,
+            "spearman": 0.513
+          },
+          "pseudocount_half": {
+            "n": 28023,
+            "r2": 0.178,
+            "slope": 0.446,
+            "var_removed_pct": -9.7,
+            "spearman": 0.513
+          },
+          "counts_ge_10": {
+            "n": 10247,
+            "r2": 0.011,
+            "slope": 0.131,
+            "var_removed_pct": -48.9,
+            "spearman": 0.132
+          }
+        }
+      },
+      {
+        "dataset": "Lassa GP",
+        "file": "results/antibody_escape/by_selection/LibA-220601-377H-1/LibA-220601-377H-1.25-1_prob_escape.csv",
+        "zero": {
+          "n_variants": 32611,
+          "frac_both_positive": 0.721,
+          "frac_numerator_zero": 0.077,
+          "frac_denominator_zero": 0.057,
+          "frac_both_zero": 0.145
+        },
+        "committed": {
+          "n": 30948,
+          "r2": 0.138,
+          "slope": 0.267,
+          "var_removed_pct": -90.4,
+          "median_antibody_count": 7.0
+        },
+        "treatments": {
+          "committed": {
+            "n": 30948,
+            "r2": 0.138,
+            "slope": 0.267,
+            "var_removed_pct": -90.4
+          },
+          "variant_positive": {
+            "n": 23501,
+            "r2": 0.182,
+            "slope": 0.317,
+            "var_removed_pct": -65.8,
+            "spearman": 0.546
+          },
+          "pseudocount_1": {
+            "n": 27885,
+            "r2": 0.216,
+            "slope": 0.332,
+            "var_removed_pct": -66.3,
+            "spearman": 0.592
+          },
+          "pseudocount_half": {
+            "n": 27885,
+            "r2": 0.224,
+            "slope": 0.343,
+            "var_removed_pct": -60.0,
+            "spearman": 0.592
+          },
+          "counts_ge_10": {
+            "n": 8965,
+            "r2": 0.009,
+            "slope": 0.102,
+            "var_removed_pct": -70.3,
+            "spearman": 0.279
+          }
+        }
+      },
+      {
+        "dataset": "Lassa GP",
+        "file": "results/antibody_escape/by_selection/LibA-220601-377H-1/LibA-220601-377H-2.5-1_prob_escape.csv",
+        "zero": {
+          "n_variants": 32611,
+          "frac_both_positive": 0.716,
+          "frac_numerator_zero": 0.082,
+          "frac_denominator_zero": 0.057,
+          "frac_both_zero": 0.145
+        },
+        "committed": {
+          "n": 30712,
+          "r2": 0.086,
+          "slope": 0.302,
+          "var_removed_pct": -37.5,
+          "median_antibody_count": 8.0
+        },
+        "treatments": {
+          "committed": {
+            "n": 30712,
+            "r2": 0.086,
+            "slope": 0.302,
+            "var_removed_pct": -37.5
+          },
+          "variant_positive": {
+            "n": 23349,
+            "r2": 0.125,
+            "slope": 0.375,
+            "var_removed_pct": -22.3,
+            "spearman": 0.45
+          },
+          "pseudocount_1": {
+            "n": 27879,
+            "r2": 0.171,
+            "slope": 0.421,
+            "var_removed_pct": -15.3,
+            "spearman": 0.532
+          },
+          "pseudocount_half": {
+            "n": 27879,
+            "r2": 0.18,
+            "slope": 0.431,
+            "var_removed_pct": -13.4,
+            "spearman": 0.532
+          },
+          "counts_ge_10": {
+            "n": 9386,
+            "r2": 0.01,
+            "slope": 0.128,
+            "var_removed_pct": -45.8,
+            "spearman": 0.147
+          }
+        }
+      },
+      {
+        "dataset": "Lassa GP",
+        "file": "results/antibody_escape/by_selection/LibA-220601-377H-1/LibA-220601-377H-10-1_prob_escape.csv",
+        "zero": {
+          "n_variants": 32611,
+          "frac_both_positive": 0.709,
+          "frac_numerator_zero": 0.089,
+          "frac_denominator_zero": 0.053,
+          "frac_both_zero": 0.15
+        },
+        "committed": {
+          "n": 30326,
+          "r2": 0.075,
+          "slope": 0.296,
+          "var_removed_pct": -34.7,
+          "median_antibody_count": 12.0
+        },
+        "treatments": {
+          "committed": {
+            "n": 30326,
+            "r2": 0.075,
+            "slope": 0.296,
+            "var_removed_pct": -34.7
+          },
+          "variant_positive": {
+            "n": 23112,
+            "r2": 0.115,
+            "slope": 0.373,
+            "var_removed_pct": -21.1,
+            "spearman": 0.383
+          },
+          "pseudocount_1": {
+            "n": 27735,
+            "r2": 0.156,
+            "slope": 0.432,
+            "var_removed_pct": -11.4,
+            "spearman": 0.453
+          },
+          "pseudocount_half": {
+            "n": 27735,
+            "r2": 0.159,
+            "slope": 0.438,
+            "var_removed_pct": -10.2,
+            "spearman": 0.453
+          },
+          "counts_ge_10": {
+            "n": 10135,
+            "r2": 0.017,
+            "slope": 0.124,
+            "var_removed_pct": -81.6,
+            "spearman": 0.158
+          }
+        }
+      },
+      {
+        "dataset": "Nipah RBP",
+        "file": "results/receptor_affinity/by_selection/LibA-230825-bEFNB3-dimeric/LibA-230825-CHO-C6-EFNB3-dimeric-0.05_prob_escape.csv",
+        "zero": {
+          "n_variants": 29630,
+          "frac_both_positive": 0.793,
+          "frac_numerator_zero": 0.045,
+          "frac_denominator_zero": 0.051,
+          "frac_both_zero": 0.111
+        },
+        "committed": {
+          "n": 61949,
+          "r2": 0.848,
+          "slope": 0.937,
+          "var_removed_pct": 84.4,
+          "median_antibody_count": 141.0
+        },
+        "treatments": {
+          "committed": {
+            "n": 61949,
+            "r2": 0.848,
+            "slope": 0.937,
+            "var_removed_pct": 84.4
+          },
+          "variant_positive": {
+            "n": 23495,
+            "r2": 0.891,
+            "slope": 0.961,
+            "var_removed_pct": 88.9,
+            "spearman": 0.963
+          },
+          "pseudocount_1": {
+            "n": 26337,
+            "r2": 0.849,
+            "slope": 0.951,
+            "var_removed_pct": 84.6,
+            "spearman": 0.955
+          },
+          "pseudocount_half": {
+            "n": 26337,
+            "r2": 0.807,
+            "slope": 0.923,
+            "var_removed_pct": 80.2,
+            "spearman": 0.955
+          },
+          "counts_ge_10": {
+            "n": 20285,
+            "r2": 0.946,
+            "slope": 0.995,
+            "var_removed_pct": 94.6,
+            "spearman": 0.971
+          }
+        }
+      },
+      {
+        "dataset": "Nipah RBP",
+        "file": "results/receptor_affinity/by_selection/LibA-230825-bEFNB3-dimeric/LibA-230825-CHO-C6-EFNB3-dimeric-0.2_prob_escape.csv",
+        "zero": {
+          "n_variants": 29630,
+          "frac_both_positive": 0.78,
+          "frac_numerator_zero": 0.058,
+          "frac_denominator_zero": 0.042,
+          "frac_both_zero": 0.12
+        },
+        "committed": {
+          "n": 61047,
+          "r2": 0.848,
+          "slope": 0.923,
+          "var_removed_pct": 84.2,
+          "median_antibody_count": 105.0
+        },
+        "treatments": {
+          "committed": {
+            "n": 61047,
+            "r2": 0.848,
+            "slope": 0.923,
+            "var_removed_pct": 84.2
+          },
+          "variant_positive": {
+            "n": 23108,
+            "r2": 0.892,
+            "slope": 0.947,
+            "var_removed_pct": 89.0,
+            "spearman": 0.963
+          },
+          "pseudocount_1": {
+            "n": 26077,
+            "r2": 0.845,
+            "slope": 0.95,
+            "var_removed_pct": 84.3,
+            "spearman": 0.952
+          },
+          "pseudocount_half": {
+            "n": 26077,
+            "r2": 0.801,
+            "slope": 0.931,
+            "var_removed_pct": 79.7,
+            "spearman": 0.952
+          },
+          "counts_ge_10": {
+            "n": 19828,
+            "r2": 0.946,
+            "slope": 0.978,
+            "var_removed_pct": 94.6,
+            "spearman": 0.97
+          }
+        }
+      },
+      {
+        "dataset": "Nipah RBP",
+        "file": "results/receptor_affinity/by_selection/LibA-230825-bEFNB3-dimeric/LibA-230825-CHO-C6-EFNB3-dimeric-0.5_prob_escape.csv",
+        "zero": {
+          "n_variants": 29630,
+          "frac_both_positive": 0.769,
+          "frac_numerator_zero": 0.069,
+          "frac_denominator_zero": 0.038,
+          "frac_both_zero": 0.125
+        },
+        "committed": {
+          "n": 59996,
+          "r2": 0.836,
+          "slope": 0.905,
+          "var_removed_pct": 82.7,
+          "median_antibody_count": 85.0
+        },
+        "treatments": {
+          "committed": {
+            "n": 59996,
+            "r2": 0.836,
+            "slope": 0.905,
+            "var_removed_pct": 82.7
+          },
+          "variant_positive": {
+            "n": 22776,
+            "r2": 0.886,
+            "slope": 0.931,
+            "var_removed_pct": 88.1,
+            "spearman": 0.958
+          },
+          "pseudocount_1": {
+            "n": 25933,
+            "r2": 0.838,
+            "slope": 0.944,
+            "var_removed_pct": 83.5,
+            "spearman": 0.948
+          },
+          "pseudocount_half": {
+            "n": 25933,
+            "r2": 0.793,
+            "slope": 0.932,
+            "var_removed_pct": 78.9,
+            "spearman": 0.948
+          },
+          "counts_ge_10": {
+            "n": 19437,
+            "r2": 0.94,
+            "slope": 0.958,
+            "var_removed_pct": 93.8,
+            "spearman": 0.966
+          }
+        }
+      },
+      {
+        "dataset": "Nipah RBP",
+        "file": "results/receptor_affinity/by_selection/LibA-230825-bEFNB3-dimeric/LibA-230825-CHO-C6-EFNB3-dimeric-2.0_prob_escape.csv",
+        "zero": {
+          "n_variants": 29630,
+          "frac_both_positive": 0.708,
+          "frac_numerator_zero": 0.13,
+          "frac_denominator_zero": 0.025,
+          "frac_both_zero": 0.137
+        },
+        "committed": {
+          "n": 54326,
+          "r2": 0.674,
+          "slope": 0.873,
+          "var_removed_pct": 65.9,
+          "median_antibody_count": 134.0
+        },
+        "treatments": {
+          "committed": {
+            "n": 54326,
+            "r2": 0.674,
+            "slope": 0.873,
+            "var_removed_pct": 65.9
+          },
+          "variant_positive": {
+            "n": 20971,
+            "r2": 0.77,
+            "slope": 0.913,
+            "var_removed_pct": 76.3,
+            "spearman": 0.929
+          },
+          "pseudocount_1": {
+            "n": 25576,
+            "r2": 0.739,
+            "slope": 1.027,
+            "var_removed_pct": 73.8,
+            "spearman": 0.913
+          },
+          "pseudocount_half": {
+            "n": 25576,
+            "r2": 0.695,
+            "slope": 1.038,
+            "var_removed_pct": 69.4,
+            "spearman": 0.913
+          },
+          "counts_ge_10": {
+            "n": 18562,
+            "r2": 0.876,
+            "slope": 0.884,
+            "var_removed_pct": 86.1,
+            "spearman": 0.933
+          }
+        }
+      },
+      {
+        "dataset": "Nipah RBP",
+        "file": "results/receptor_affinity/by_selection/LibA-230825-bEFNB3-dimeric/LibA-230825-CHO-C6-EFNB3-dimeric-5.0_prob_escape.csv",
+        "zero": {
+          "n_variants": 29630,
+          "frac_both_positive": 0.545,
+          "frac_numerator_zero": 0.293,
+          "frac_denominator_zero": 0.012,
+          "frac_both_zero": 0.151
+        },
+        "committed": {
+          "n": 37618,
+          "r2": 0.272,
+          "slope": 0.869,
+          "var_removed_pct": 26.6,
+          "median_antibody_count": 3.0
+        },
+        "treatments": {
+          "committed": {
+            "n": 37618,
+            "r2": 0.272,
+            "slope": 0.869,
+            "var_removed_pct": 26.6
+          },
+          "variant_positive": {
+            "n": 16154,
+            "r2": 0.451,
+            "slope": 1.04,
+            "var_removed_pct": 45.0,
+            "spearman": 0.744
+          },
+          "pseudocount_1": {
+            "n": 25162,
+            "r2": 0.545,
+            "slope": 0.934,
+            "var_removed_pct": 54.3,
+            "spearman": 0.783
+          },
+          "pseudocount_half": {
+            "n": 25162,
+            "r2": 0.548,
+            "slope": 0.995,
+            "var_removed_pct": 54.8,
+            "spearman": 0.783
+          },
+          "counts_ge_10": {
+            "n": 7639,
+            "r2": 0.126,
+            "slope": 0.294,
+            "var_removed_pct": -59.8,
+            "spearman": 0.537
+          }
+        }
+      },
+      {
+        "dataset": "Rabies G",
+        "file": "results/antibody_escape/by_selection/LibA-240331-CR57/A-240331-rescue_4-CR4098-400-1_prob_escape.csv",
+        "zero": {
+          "n_variants": 28210,
+          "frac_both_positive": 0.514,
+          "frac_numerator_zero": 0.181,
+          "frac_denominator_zero": 0.021,
+          "frac_both_zero": 0.285
+        },
+        "committed": {
+          "n": 47858,
+          "r2": 0.65,
+          "slope": 0.861,
+          "var_removed_pct": 63.3,
+          "median_antibody_count": 88.0
+        },
+        "treatments": {
+          "committed": {
+            "n": 47858,
+            "r2": 0.65,
+            "slope": 0.861,
+            "var_removed_pct": 63.3
+          },
+          "variant_positive": {
+            "n": 14487,
+            "r2": 0.765,
+            "slope": 0.905,
+            "var_removed_pct": 75.6,
+            "spearman": 0.925
+          },
+          "pseudocount_1": {
+            "n": 20177,
+            "r2": 0.706,
+            "slope": 0.944,
+            "var_removed_pct": 70.3,
+            "spearman": 0.859
+          },
+          "pseudocount_half": {
+            "n": 20177,
+            "r2": 0.657,
+            "slope": 0.965,
+            "var_removed_pct": 65.6,
+            "spearman": 0.859
+          },
+          "counts_ge_10": {
+            "n": 12086,
+            "r2": 0.873,
+            "slope": 0.846,
+            "var_removed_pct": 84.4,
+            "spearman": 0.94
+          }
+        }
+      },
+      {
+        "dataset": "Rabies G",
+        "file": "results/antibody_escape/by_selection/LibA-240331-CR57/A-240331-rescue_4-CR4098-40000-1_prob_escape.csv",
+        "zero": {
+          "n_variants": 28210,
+          "frac_both_positive": 0.441,
+          "frac_numerator_zero": 0.253,
+          "frac_denominator_zero": 0.006,
+          "frac_both_zero": 0.299
+        },
+        "committed": {
+          "n": 38175,
+          "r2": 0.104,
+          "slope": 0.329,
+          "var_removed_pct": -33.1,
+          "median_antibody_count": 3.0
+        },
+        "treatments": {
+          "committed": {
+            "n": 38175,
+            "r2": 0.104,
+            "slope": 0.329,
+            "var_removed_pct": -33.1
+          },
+          "variant_positive": {
+            "n": 12442,
+            "r2": 0.174,
+            "slope": 0.44,
+            "var_removed_pct": -10.9,
+            "spearman": 0.667
+          },
+          "pseudocount_1": {
+            "n": 19765,
+            "r2": 0.315,
+            "slope": 0.503,
+            "var_removed_pct": 0.7,
+            "spearman": 0.718
+          },
+          "pseudocount_half": {
+            "n": 19765,
+            "r2": 0.344,
+            "slope": 0.57,
+            "var_removed_pct": 14.8,
+            "spearman": 0.718
+          },
+          "counts_ge_10": {
+            "n": 4738,
+            "r2": 0.113,
+            "slope": -0.483,
+            "var_removed_pct": -94.8,
+            "spearman": 0.185
+          }
+        }
+      },
+      {
+        "dataset": "Rabies G",
+        "file": "results/antibody_escape/by_selection/LibA-240331-CR57/A-240331-rescue_4-CR4098-2000-1_prob_escape.csv",
+        "zero": {
+          "n_variants": 28210,
+          "frac_both_positive": 0.433,
+          "frac_numerator_zero": 0.261,
+          "frac_denominator_zero": 0.007,
+          "frac_both_zero": 0.299
+        },
+        "committed": {
+          "n": 36959,
+          "r2": 0.146,
+          "slope": 0.609,
+          "var_removed_pct": 8.6,
+          "median_antibody_count": 3.0
+        },
+        "treatments": {
+          "committed": {
+            "n": 36959,
+            "r2": 0.146,
+            "slope": 0.609,
+            "var_removed_pct": 8.6
+          },
+          "variant_positive": {
+            "n": 12229,
+            "r2": 0.307,
+            "slope": 0.749,
+            "var_removed_pct": 27.2,
+            "spearman": 0.654
+          },
+          "pseudocount_1": {
+            "n": 19782,
+            "r2": 0.438,
+            "slope": 0.798,
+            "var_removed_pct": 40.9,
+            "spearman": 0.7
+          },
+          "pseudocount_half": {
+            "n": 19782,
+            "r2": 0.441,
+            "slope": 0.853,
+            "var_removed_pct": 42.8,
+            "spearman": 0.7
+          },
+          "counts_ge_10": {
+            "n": 5676,
+            "r2": 0.029,
+            "slope": 0.173,
+            "var_removed_pct": -63.4,
+            "spearman": 0.42
+          }
+        }
+      },
+      {
+        "dataset": "Rabies G",
+        "file": "results/antibody_escape/by_selection/LibA-240331-CR57/A-240331-rescue_4-CR4098-20000-1_prob_escape.csv",
+        "zero": {
+          "n_variants": 28210,
+          "frac_both_positive": 0.422,
+          "frac_numerator_zero": 0.272,
+          "frac_denominator_zero": 0.006,
+          "frac_both_zero": 0.3
+        },
+        "committed": {
+          "n": 35637,
+          "r2": 0.071,
+          "slope": 0.252,
+          "var_removed_pct": -55.2,
+          "median_antibody_count": 3.0
+        },
+        "treatments": {
+          "committed": {
+            "n": 35637,
+            "r2": 0.071,
+            "slope": 0.252,
+            "var_removed_pct": -55.2
+          },
+          "variant_positive": {
+            "n": 11911,
+            "r2": 0.141,
+            "slope": 0.358,
+            "var_removed_pct": -31.1,
+            "spearman": 0.599
+          },
+          "pseudocount_1": {
+            "n": 19742,
+            "r2": 0.301,
+            "slope": 0.45,
+            "var_removed_pct": -15.0,
+            "spearman": 0.682
+          },
+          "pseudocount_half": {
+            "n": 19742,
+            "r2": 0.327,
+            "slope": 0.517,
+            "var_removed_pct": 4.2,
+            "spearman": 0.682
+          },
+          "counts_ge_10": {
+            "n": 4354,
+            "r2": 0.135,
+            "slope": -0.398,
+            "var_removed_pct": -152.7,
+            "spearman": 0.023
+          }
+        }
+      },
+      {
+        "dataset": "Rabies G",
+        "file": "results/antibody_escape/by_selection/LibA-240331-CR57/A-240331-rescue_4-CR4098-8000-1_prob_escape.csv",
+        "zero": {
+          "n_variants": 28210,
+          "frac_both_positive": 0.412,
+          "frac_numerator_zero": 0.282,
+          "frac_denominator_zero": 0.005,
+          "frac_both_zero": 0.301
+        },
+        "committed": {
+          "n": 34453,
+          "r2": 0.047,
+          "slope": 0.241,
+          "var_removed_pct": -42.2,
+          "median_antibody_count": 2.0
+        },
+        "treatments": {
+          "committed": {
+            "n": 34453,
+            "r2": 0.047,
+            "slope": 0.241,
+            "var_removed_pct": -42.2
+          },
+          "variant_positive": {
+            "n": 11625,
+            "r2": 0.102,
+            "slope": 0.361,
+            "var_removed_pct": -21.8,
+            "spearman": 0.593
+          },
+          "pseudocount_1": {
+            "n": 19728,
+            "r2": 0.254,
+            "slope": 0.469,
+            "var_removed_pct": -7.2,
+            "spearman": 0.687
+          },
+          "pseudocount_half": {
+            "n": 19728,
+            "r2": 0.285,
+            "slope": 0.539,
+            "var_removed_pct": 7.6,
+            "spearman": 0.687
+          },
+          "counts_ge_10": {
+            "n": 4168,
+            "r2": 0.214,
+            "slope": -0.627,
+            "var_removed_pct": -122.5,
+            "spearman": -0.081
+          }
+        }
+      },
+      {
+        "dataset": "Chikungunya E",
+        "file": "results/receptor_affinity/by_selection/E_A-250128-mouse-Mxra8/E_A-250128-293T_Mxra8-sMxra8-IC95-1_prob_escape.csv",
+        "zero": {
+          "n_variants": 62062,
+          "frac_both_positive": 0.437,
+          "frac_numerator_zero": 0.055,
+          "frac_denominator_zero": 0.066,
+          "frac_both_zero": 0.442
+        },
+        "committed": {
+          "n": 72992,
+          "r2": 0.773,
+          "slope": 0.82,
+          "var_removed_pct": 73.6,
+          "median_antibody_count": 351.0
+        },
+        "treatments": {
+          "committed": {
+            "n": 72992,
+            "r2": 0.773,
+            "slope": 0.82,
+            "var_removed_pct": 73.6
+          },
+          "variant_positive": {
+            "n": 27148,
+            "r2": 0.844,
+            "slope": 0.859,
+            "var_removed_pct": 82.1,
+            "spearman": 0.951
+          },
+          "pseudocount_1": {
+            "n": 34643,
+            "r2": 0.565,
+            "slope": 0.713,
+            "var_removed_pct": 47.3,
+            "spearman": 0.922
+          },
+          "pseudocount_half": {
+            "n": 34643,
+            "r2": 0.491,
+            "slope": 0.663,
+            "var_removed_pct": 36.5,
+            "spearman": 0.922
+          },
+          "counts_ge_10": {
+            "n": 26733,
+            "r2": 0.877,
+            "slope": 0.904,
+            "var_removed_pct": 86.7,
+            "spearman": 0.951
+          }
+        }
+      },
+      {
+        "dataset": "Chikungunya E",
+        "file": "results/receptor_affinity/by_selection/E_A-250128-mouse-Mxra8/E_A-250128-293T_Mxra8-sMxra8-IC99-1_prob_escape.csv",
+        "zero": {
+          "n_variants": 62062,
+          "frac_both_positive": 0.423,
+          "frac_numerator_zero": 0.069,
+          "frac_denominator_zero": 0.056,
+          "frac_both_zero": 0.452
+        },
+        "committed": {
+          "n": 70664,
+          "r2": 0.713,
+          "slope": 0.774,
+          "var_removed_pct": 65.2,
+          "median_antibody_count": 490.0
+        },
+        "treatments": {
+          "committed": {
+            "n": 70664,
+            "r2": 0.713,
+            "slope": 0.774,
+            "var_removed_pct": 65.2
+          },
+          "variant_positive": {
+            "n": 26264,
+            "r2": 0.805,
+            "slope": 0.816,
+            "var_removed_pct": 76.4,
+            "spearman": 0.931
+          },
+          "pseudocount_1": {
+            "n": 34030,
+            "r2": 0.491,
+            "slope": 0.737,
+            "var_removed_pct": 42.8,
+            "spearman": 0.905
+          },
+          "pseudocount_half": {
+            "n": 34030,
+            "r2": 0.423,
+            "slope": 0.69,
+            "var_removed_pct": 33.8,
+            "spearman": 0.905
+          },
+          "counts_ge_10": {
+            "n": 25941,
+            "r2": 0.836,
+            "slope": 0.837,
+            "var_removed_pct": 80.4,
+            "spearman": 0.931
+          }
+        }
+      },
+      {
+        "dataset": "Chikungunya E",
+        "file": "results/receptor_affinity/by_selection/E_A-250128-mouse-Mxra8/E_A-250128-293T_Mxra8-sMxra8-3IC99-1_prob_escape.csv",
+        "zero": {
+          "n_variants": 62062,
+          "frac_both_positive": 0.413,
+          "frac_numerator_zero": 0.079,
+          "frac_denominator_zero": 0.047,
+          "frac_both_zero": 0.46
+        },
+        "committed": {
+          "n": 68423,
+          "r2": 0.662,
+          "slope": 0.723,
+          "var_removed_pct": 56.5,
+          "median_antibody_count": 425.0
+        },
+        "treatments": {
+          "committed": {
+            "n": 68423,
+            "r2": 0.662,
+            "slope": 0.723,
+            "var_removed_pct": 56.5
+          },
+          "variant_positive": {
+            "n": 25638,
+            "r2": 0.766,
+            "slope": 0.764,
+            "var_removed_pct": 69.3,
+            "spearman": 0.909
+          },
+          "pseudocount_1": {
+            "n": 33488,
+            "r2": 0.456,
+            "slope": 0.74,
+            "var_removed_pct": 39.9,
+            "spearman": 0.887
+          },
+          "pseudocount_half": {
+            "n": 33488,
+            "r2": 0.392,
+            "slope": 0.699,
+            "var_removed_pct": 31.9,
+            "spearman": 0.887
+          },
+          "counts_ge_10": {
+            "n": 25347,
+            "r2": 0.796,
+            "slope": 0.785,
+            "var_removed_pct": 73.6,
+            "spearman": 0.909
+          }
+        }
+      },
+      {
+        "dataset": "Chikungunya E",
+        "file": "results/receptor_affinity/by_selection/E_A-250128-mouse-Mxra8/E_A-250128-293T_Mxra8-sMxra8-9IC99-1_prob_escape.csv",
+        "zero": {
+          "n_variants": 62062,
+          "frac_both_positive": 0.396,
+          "frac_numerator_zero": 0.096,
+          "frac_denominator_zero": 0.04,
+          "frac_both_zero": 0.468
+        },
+        "committed": {
+          "n": 65006,
+          "r2": 0.44,
+          "slope": 0.743,
+          "var_removed_pct": 38.8,
+          "median_antibody_count": 424.0
+        },
+        "treatments": {
+          "committed": {
+            "n": 65006,
+            "r2": 0.44,
+            "slope": 0.743,
+            "var_removed_pct": 38.8
+          },
+          "variant_positive": {
+            "n": 24589,
+            "r2": 0.591,
+            "slope": 0.771,
+            "var_removed_pct": 53.9,
+            "spearman": 0.874
+          },
+          "pseudocount_1": {
+            "n": 33031,
+            "r2": 0.422,
+            "slope": 0.791,
+            "var_removed_pct": 39.3,
+            "spearman": 0.856
+          },
+          "pseudocount_half": {
+            "n": 33031,
+            "r2": 0.367,
+            "slope": 0.757,
+            "var_removed_pct": 33.0,
+            "spearman": 0.856
+          },
+          "counts_ge_10": {
+            "n": 23764,
+            "r2": 0.731,
+            "slope": 0.714,
+            "var_removed_pct": 61.3,
+            "spearman": 0.875
+          }
+        }
+      },
+      {
+        "dataset": "Chikungunya E",
+        "file": "results/receptor_affinity/by_selection/E_A-250128-mouse-Mxra8/E_A-250128-293T_Mxra8-sMxra8-27IC99-1_prob_escape.csv",
+        "zero": {
+          "n_variants": 62062,
+          "frac_both_positive": 0.357,
+          "frac_numerator_zero": 0.135,
+          "frac_denominator_zero": 0.028,
+          "frac_both_zero": 0.48
+        },
+        "committed": {
+          "n": 56526,
+          "r2": 0.248,
+          "slope": 0.68,
+          "var_removed_pct": 19.3,
+          "median_antibody_count": 465.0
+        },
+        "treatments": {
+          "committed": {
+            "n": 56526,
+            "r2": 0.248,
+            "slope": 0.68,
+            "var_removed_pct": 19.3
+          },
+          "variant_positive": {
+            "n": 22170,
+            "r2": 0.41,
+            "slope": 0.718,
+            "var_removed_pct": 34.7,
+            "spearman": 0.806
+          },
+          "pseudocount_1": {
+            "n": 32303,
+            "r2": 0.377,
+            "slope": 0.876,
+            "var_removed_pct": 37.0,
+            "spearman": 0.804
+          },
+          "pseudocount_half": {
+            "n": 32303,
+            "r2": 0.334,
+            "slope": 0.857,
+            "var_removed_pct": 32.4,
+            "spearman": 0.804
+          },
+          "counts_ge_10": {
+            "n": 21031,
+            "r2": 0.615,
+            "slope": 0.589,
+            "var_removed_pct": 31.6,
+            "spearman": 0.809
+          }
+        }
+      },
+      {
+        "dataset": "Human 229E spike",
+        "file": "results/antibody_escape/by_selection/FS_A-85_3-sera/FS_B-250623-85_3-IC99_prob_escape.csv",
+        "zero": {
+          "n_variants": 47262,
+          "frac_both_positive": 0.721,
+          "frac_numerator_zero": 0.071,
+          "frac_denominator_zero": 0.062,
+          "frac_both_zero": 0.145
+        },
+        "committed": {
+          "n": 72078,
+          "r2": 0.873,
+          "slope": 0.941,
+          "var_removed_pct": 87.0,
+          "median_antibody_count": 317.0
+        },
+        "treatments": {
+          "committed": {
+            "n": 72078,
+            "r2": 0.873,
+            "slope": 0.941,
+            "var_removed_pct": 87.0
+          },
+          "variant_positive": {
+            "n": 34099,
+            "r2": 0.891,
+            "slope": 0.952,
+            "var_removed_pct": 88.9,
+            "spearman": 0.965
+          },
+          "pseudocount_1": {
+            "n": 40399,
+            "r2": 0.722,
+            "slope": 0.855,
+            "var_removed_pct": 70.2,
+            "spearman": 0.943
+          },
+          "pseudocount_half": {
+            "n": 40399,
+            "r2": 0.658,
+            "slope": 0.819,
+            "var_removed_pct": 62.5,
+            "spearman": 0.943
+          },
+          "counts_ge_10": {
+            "n": 32539,
+            "r2": 0.925,
+            "slope": 0.966,
+            "var_removed_pct": 92.3,
+            "spearman": 0.969
+          }
+        }
+      },
+      {
+        "dataset": "Human 229E spike",
+        "file": "results/antibody_escape/by_selection/FS_A-85_3-sera/FS_A-250520-85_3-2IC99_prob_escape.csv",
+        "zero": {
+          "n_variants": 45821,
+          "frac_both_positive": 0.741,
+          "frac_numerator_zero": 0.102,
+          "frac_denominator_zero": 0.027,
+          "frac_both_zero": 0.131
+        },
+        "committed": {
+          "n": 69755,
+          "r2": 0.911,
+          "slope": 0.991,
+          "var_removed_pct": 91.1,
+          "median_antibody_count": 235.0
+        },
+        "treatments": {
+          "committed": {
+            "n": 69755,
+            "r2": 0.911,
+            "slope": 0.991,
+            "var_removed_pct": 91.1
+          },
+          "variant_positive": {
+            "n": 33940,
+            "r2": 0.917,
+            "slope": 0.993,
+            "var_removed_pct": 91.7,
+            "spearman": 0.972
+          },
+          "pseudocount_1": {
+            "n": 39837,
+            "r2": 0.89,
+            "slope": 1.032,
+            "var_removed_pct": 88.9,
+            "spearman": 0.958
+          },
+          "pseudocount_half": {
+            "n": 39837,
+            "r2": 0.856,
+            "slope": 1.039,
+            "var_removed_pct": 85.4,
+            "spearman": 0.958
+          },
+          "counts_ge_10": {
+            "n": 28249,
+            "r2": 0.95,
+            "slope": 1.015,
+            "var_removed_pct": 95.0,
+            "spearman": 0.979
+          }
+        }
+      },
+      {
+        "dataset": "Human 229E spike",
+        "file": "results/antibody_escape/by_selection/FS_A-85_3-sera/FS_B-250623-85_3-2IC99_prob_escape.csv",
+        "zero": {
+          "n_variants": 47262,
+          "frac_both_positive": 0.694,
+          "frac_numerator_zero": 0.099,
+          "frac_denominator_zero": 0.048,
+          "frac_both_zero": 0.16
+        },
+        "committed": {
+          "n": 69823,
+          "r2": 0.864,
+          "slope": 0.937,
+          "var_removed_pct": 86.0,
+          "median_antibody_count": 322.0
+        },
+        "treatments": {
+          "committed": {
+            "n": 69823,
+            "r2": 0.864,
+            "slope": 0.937,
+            "var_removed_pct": 86.0
+          },
+          "variant_positive": {
+            "n": 32788,
+            "r2": 0.882,
+            "slope": 0.947,
+            "var_removed_pct": 87.9,
+            "spearman": 0.963
+          },
+          "pseudocount_1": {
+            "n": 39721,
+            "r2": 0.7,
+            "slope": 0.91,
+            "var_removed_pct": 69.4,
+            "spearman": 0.937
+          },
+          "pseudocount_half": {
+            "n": 39721,
+            "r2": 0.635,
+            "slope": 0.885,
+            "var_removed_pct": 62.5,
+            "spearman": 0.937
+          },
+          "counts_ge_10": {
+            "n": 31649,
+            "r2": 0.915,
+            "slope": 0.965,
+            "var_removed_pct": 91.4,
+            "spearman": 0.965
+          }
+        }
+      },
+      {
+        "dataset": "Human 229E spike",
+        "file": "results/antibody_escape/by_selection/FS_A-85_3-sera/FS_A-250520-85_3-8IC99_prob_escape.csv",
+        "zero": {
+          "n_variants": 45821,
+          "frac_both_positive": 0.705,
+          "frac_numerator_zero": 0.137,
+          "frac_denominator_zero": 0.021,
+          "frac_both_zero": 0.136
+        },
+        "committed": {
+          "n": 66723,
+          "r2": 0.856,
+          "slope": 0.891,
+          "var_removed_pct": 84.3,
+          "median_antibody_count": 239.0
+        },
+        "treatments": {
+          "committed": {
+            "n": 66723,
+            "r2": 0.856,
+            "slope": 0.891,
+            "var_removed_pct": 84.3
+          },
+          "variant_positive": {
+            "n": 32326,
+            "r2": 0.867,
+            "slope": 0.882,
+            "var_removed_pct": 85.2,
+            "spearman": 0.949
+          },
+          "pseudocount_1": {
+            "n": 39568,
+            "r2": 0.826,
+            "slope": 1.0,
+            "var_removed_pct": 82.6,
+            "spearman": 0.935
+          },
+          "pseudocount_half": {
+            "n": 39568,
+            "r2": 0.787,
+            "slope": 1.017,
+            "var_removed_pct": 78.6,
+            "spearman": 0.935
+          },
+          "counts_ge_10": {
+            "n": 28426,
+            "r2": 0.895,
+            "slope": 0.937,
+            "var_removed_pct": 89.1,
+            "spearman": 0.951
+          }
+        }
+      },
+      {
+        "dataset": "Human 229E spike",
+        "file": "results/antibody_escape/by_selection/FS_A-85_3-sera/FS_B-250623-85_3-10IC99_prob_escape.csv",
+        "zero": {
+          "n_variants": 47262,
+          "frac_both_positive": 0.652,
+          "frac_numerator_zero": 0.14,
+          "frac_denominator_zero": 0.033,
+          "frac_both_zero": 0.174
+        },
+        "committed": {
+          "n": 66160,
+          "r2": 0.798,
+          "slope": 0.876,
+          "var_removed_pct": 78.3,
+          "median_antibody_count": 325.0
+        },
+        "treatments": {
+          "committed": {
+            "n": 66160,
+            "r2": 0.798,
+            "slope": 0.876,
+            "var_removed_pct": 78.3
+          },
+          "variant_positive": {
+            "n": 30829,
+            "r2": 0.826,
+            "slope": 0.878,
+            "var_removed_pct": 81.0,
+            "spearman": 0.936
+          },
+          "pseudocount_1": {
+            "n": 39023,
+            "r2": 0.651,
+            "slope": 0.961,
+            "var_removed_pct": 65.0,
+            "spearman": 0.913
+          },
+          "pseudocount_half": {
+            "n": 39023,
+            "r2": 0.591,
+            "slope": 0.955,
+            "var_removed_pct": 59.0,
+            "spearman": 0.913
+          },
+          "counts_ge_10": {
+            "n": 30048,
+            "r2": 0.856,
+            "slope": 0.892,
+            "var_removed_pct": 84.3,
+            "spearman": 0.937
+          }
+        }
+      }
+    ]
+  },
+  "replicate": {
+    "n_conditions_read": 66,
+    "n_committed_rows": 66,
+    "committed_rows_found": 66,
+    "n_conditions_analysed": 66,
+    "max_abs_difference_from_committed": 0.0,
+    "pairing": {
+      "median_depletion_gap": 0.055,
+      "max_depletion_gap": 0.377,
+      "n_depletion_gap_above_0.15": 9,
+      "n_depletion_gap_above_0.25": 2
+    },
+    "summary": {
+      "committed": {
+        "pooled_rho": -0.77,
+        "pooled_p": 4.163935592233244e-14,
+        "n_conditions": 66,
+        "dataset_rho": -0.851,
+        "permutation_p": 5e-05,
+        "n_datasets": 19,
+        "fixed_effects": {
+          "slope": -0.7247,
+          "se": 0.0938,
+          "t": -7.728,
+          "p": 7.460396299429172e-10,
+          "n_datasets": 19,
+          "dof": 46
+        },
+        "median_r2": 0.399,
+        "halves": {
+          "below_median": {
+            "n": 33,
+            "numerator_median": 0.222,
+            "ratio_median": 0.283,
+            "difference_median": 0.073,
+            "paired_p": 0.000364268369974116
+          },
+          "above_median": {
+            "n": 33,
+            "numerator_median": 0.49,
+            "ratio_median": 0.205,
+            "difference_median": -0.279,
+            "paired_p": 3.934837877750397e-08
+          }
+        }
+      },
+      "variant_positive": {
+        "pooled_rho": -0.804,
+        "pooled_p": 4.0617615460808284e-16,
+        "n_conditions": 66,
+        "dataset_rho": -0.882,
+        "permutation_p": 5e-05,
+        "n_datasets": 19,
+        "fixed_effects": {
+          "slope": -0.7238,
+          "se": 0.0908,
+          "t": -7.97,
+          "p": 3.2721748386845787e-10,
+          "n_datasets": 19,
+          "dof": 46
+        },
+        "median_r2": 0.388,
+        "halves": {
+          "below_median": {
+            "n": 33,
+            "numerator_median": 0.222,
+            "ratio_median": 0.316,
+            "difference_median": 0.109,
+            "paired_p": 0.0001314149305198637
+          },
+          "above_median": {
+            "n": 33,
+            "numerator_median": 0.499,
+            "ratio_median": 0.202,
+            "difference_median": -0.286,
+            "paired_p": 1.2270904012269253e-06
+          }
+        }
+      },
+      "pseudocount_1": {
+        "pooled_rho": -0.747,
+        "pooled_p": 6.21539563099408e-13,
+        "n_conditions": 66,
+        "dataset_rho": -0.825,
+        "permutation_p": 5e-05,
+        "n_datasets": 19,
+        "fixed_effects": {
+          "slope": -0.6659,
+          "se": 0.1036,
+          "t": -6.428,
+          "p": 6.600505217146308e-08,
+          "n_datasets": 19,
+          "dof": 46
+        },
+        "median_r2": 0.359,
+        "halves": {
+          "below_median": {
+            "n": 33,
+            "numerator_median": 0.263,
+            "ratio_median": 0.185,
+            "difference_median": -0.078,
+            "paired_p": 0.018469615187117015
+          },
+          "above_median": {
+            "n": 33,
+            "numerator_median": 0.567,
+            "ratio_median": 0.198,
+            "difference_median": -0.319,
+            "paired_p": 1.6049504352820672e-06
+          }
+        }
+      },
+      "pseudocount_half": {
+        "pooled_rho": -0.723,
+        "pooled_p": 6.91129462363447e-12,
+        "n_conditions": 66,
+        "dataset_rho": -0.809,
+        "permutation_p": 0.0001,
+        "n_datasets": 19,
+        "fixed_effects": {
+          "slope": -0.6682,
+          "se": 0.1108,
+          "t": -6.03,
+          "p": 2.6147521963264664e-07,
+          "n_datasets": 19,
+          "dof": 46
+        },
+        "median_r2": 0.33,
+        "halves": {
+          "below_median": {
+            "n": 33,
+            "numerator_median": 0.263,
+            "ratio_median": 0.184,
+            "difference_median": -0.084,
+            "paired_p": 0.006256042109509994
+          },
+          "above_median": {
+            "n": 33,
+            "numerator_median": 0.567,
+            "ratio_median": 0.195,
+            "difference_median": -0.31,
+            "paired_p": 1.0011717677116394e-08
+          }
+        }
+      },
+      "counts_ge_10": {
+        "pooled_rho": -0.816,
+        "pooled_p": 6.626850375420236e-17,
+        "n_conditions": 66,
+        "dataset_rho": -0.846,
+        "permutation_p": 0.0001,
+        "n_datasets": 19,
+        "fixed_effects": {
+          "slope": -0.6746,
+          "se": 0.0822,
+          "t": -8.211,
+          "p": 1.4501834474177389e-10,
+          "n_datasets": 19,
+          "dof": 46
+        },
+        "median_r2": 0.49,
+        "halves": {
+          "below_median": {
+            "n": 33,
+            "numerator_median": 0.246,
+            "ratio_median": 0.468,
+            "difference_median": 0.248,
+            "paired_p": 2.0953543280719646e-06
+          },
+          "above_median": {
+            "n": 33,
+            "numerator_median": 0.42,
+            "ratio_median": 0.206,
+            "difference_median": -0.165,
+            "paired_p": 4.387581169951497e-06
+          }
+        }
+      }
+    },
+    "conditions": [
+      {
+        "dataset": "Flu H5 American-Wigeon South-C",
+        "condition": "230613-sera-1-05",
+        "file_A": "Lib1-230613-sera-1-05-0.00178_prob_escape.csv",
+        "file_B": "Lib2-230613-sera-1-05-0.00178_prob_escape.csv",
+        "depleted_A": 0.4,
+        "depleted_B": 0.378,
+        "depletion_gap": 0.022,
+        "treatments": {
+          "committed": {
+            "n_shared": 5297,
+            "rho_numerator": 0.494,
+            "rho_ratio": 0.391,
+            "delta_rho": -0.103,
+            "r2": 0.853
+          },
+          "variant_positive": {
+            "n_shared": 5367,
+            "rho_numerator": 0.51,
+            "rho_ratio": 0.369,
+            "delta_rho": -0.141,
+            "r2": 0.847
+          },
+          "pseudocount_1": {
+            "n_shared": 6812,
+            "rho_numerator": 0.697,
+            "rho_ratio": 0.264,
+            "delta_rho": -0.432,
+            "r2": 0.837
+          },
+          "pseudocount_half": {
+            "n_shared": 6812,
+            "rho_numerator": 0.697,
+            "rho_ratio": 0.273,
+            "delta_rho": -0.424,
+            "r2": 0.8
+          },
+          "counts_ge_10": {
+            "n_shared": 4967,
+            "rho_numerator": 0.42,
+            "rho_ratio": 0.433,
+            "delta_rho": 0.013,
+            "r2": 0.877
+          }
+        }
+      },
+      {
+        "dataset": "Flu H5 American-Wigeon South-C",
+        "condition": "230822-ferret-sera-10",
+        "file_A": "Lib1-230822-ferret-sera-10-0.00178_prob_escape.csv",
+        "file_B": "Lib2-230822-ferret-sera-10-0.00491_prob_escape.csv",
+        "depleted_A": 0.211,
+        "depleted_B": 0.233,
+        "depletion_gap": 0.022,
+        "treatments": {
+          "committed": {
+            "n_shared": 6235,
+            "rho_numerator": 0.654,
+            "rho_ratio": 0.185,
+            "delta_rho": -0.47,
+            "r2": 0.936
+          },
+          "variant_positive": {
+            "n_shared": 6346,
+            "rho_numerator": 0.666,
+            "rho_ratio": 0.174,
+            "delta_rho": -0.492,
+            "r2": 0.933
+          },
+          "pseudocount_1": {
+            "n_shared": 7221,
+            "rho_numerator": 0.729,
+            "rho_ratio": 0.135,
+            "delta_rho": -0.594,
+            "r2": 0.917
+          },
+          "pseudocount_half": {
+            "n_shared": 7221,
+            "rho_numerator": 0.729,
+            "rho_ratio": 0.132,
+            "delta_rho": -0.597,
+            "r2": 0.883
+          },
+          "counts_ge_10": {
+            "n_shared": 4791,
+            "rho_numerator": 0.397,
+            "rho_ratio": 0.257,
+            "delta_rho": -0.14,
+            "r2": 0.965
+          }
+        }
+      },
+      {
+        "dataset": "Flu H5 American-Wigeon South-C",
+        "condition": "241216-mAb12D03",
+        "file_A": "Lib1-241216-mAb12D03_5.16_prob_escape.csv",
+        "file_B": "Lib2-241216-mAb12D03_5.16_prob_escape.csv",
+        "depleted_A": 0.778,
+        "depleted_B": 0.763,
+        "depletion_gap": 0.016,
+        "treatments": {
+          "committed": {
+            "n_shared": 2004,
+            "rho_numerator": 0.291,
+            "rho_ratio": 0.323,
+            "delta_rho": 0.032,
+            "r2": 0.187
+          },
+          "variant_positive": {
+            "n_shared": 2025,
+            "rho_numerator": 0.296,
+            "rho_ratio": 0.337,
+            "delta_rho": 0.041,
+            "r2": 0.163
+          },
+          "pseudocount_1": {
+            "n_shared": 5839,
+            "rho_numerator": 0.301,
+            "rho_ratio": 0.145,
+            "delta_rho": -0.156,
+            "r2": 0.316
+          },
+          "pseudocount_half": {
+            "n_shared": 5839,
+            "rho_numerator": 0.301,
+            "rho_ratio": 0.143,
+            "delta_rho": -0.158,
+            "r2": 0.298
+          },
+          "counts_ge_10": {
+            "n_shared": 1824,
+            "rho_numerator": 0.308,
+            "rho_ratio": 0.389,
+            "delta_rho": 0.081,
+            "r2": 0.196
+          }
+        }
+      },
+      {
+        "dataset": "Flu H5 American-Wigeon South-C",
+        "condition": "250301-mouse_15_H5",
+        "file_A": "Lib1-250301-mouse_15_H5_0.36_prob_escape.csv",
+        "file_B": "Lib2-250301-mouse_15_H5_0.36_prob_escape.csv",
+        "depleted_A": 0.244,
+        "depleted_B": 0.229,
+        "depletion_gap": 0.015,
+        "treatments": {
+          "committed": {
+            "n_shared": 6454,
+            "rho_numerator": 0.655,
+            "rho_ratio": 0.107,
+            "delta_rho": -0.549,
+            "r2": 0.899
+          },
+          "variant_positive": {
+            "n_shared": 6513,
+            "rho_numerator": 0.66,
+            "rho_ratio": 0.132,
+            "delta_rho": -0.528,
+            "r2": 0.893
+          },
+          "pseudocount_1": {
+            "n_shared": 7456,
+            "rho_numerator": 0.713,
+            "rho_ratio": 0.129,
+            "delta_rho": -0.584,
+            "r2": 0.826
+          },
+          "pseudocount_half": {
+            "n_shared": 7456,
+            "rho_numerator": 0.713,
+            "rho_ratio": 0.131,
+            "delta_rho": -0.582,
+            "r2": 0.782
+          },
+          "counts_ge_10": {
+            "n_shared": 5818,
+            "rho_numerator": 0.589,
+            "rho_ratio": 0.148,
+            "delta_rho": -0.441,
+            "r2": 0.929
+          }
+        }
+      },
+      {
+        "dataset": "Flu H5 American-Wigeon South-C",
+        "condition": "250331-mAb232",
+        "file_A": "Lib1-250331-mAb232_0.14_prob_escape.csv",
+        "file_B": "Lib2-250331-mAb232_0.04_prob_escape.csv",
+        "depleted_A": 0.753,
+        "depleted_B": 0.569,
+        "depletion_gap": 0.184,
+        "treatments": {
+          "committed": {
+            "n_shared": 2756,
+            "rho_numerator": 0.128,
+            "rho_ratio": 0.309,
+            "delta_rho": 0.181,
+            "r2": 0.336
+          },
+          "variant_positive": {
+            "n_shared": 2856,
+            "rho_numerator": 0.114,
+            "rho_ratio": 0.332,
+            "delta_rho": 0.218,
+            "r2": 0.314
+          },
+          "pseudocount_1": {
+            "n_shared": 6164,
+            "rho_numerator": 0.182,
+            "rho_ratio": 0.092,
+            "delta_rho": -0.091,
+            "r2": 0.322
+          },
+          "pseudocount_half": {
+            "n_shared": 6164,
+            "rho_numerator": 0.182,
+            "rho_ratio": 0.066,
+            "delta_rho": -0.116,
+            "r2": 0.286
+          },
+          "counts_ge_10": {
+            "n_shared": 2525,
+            "rho_numerator": 0.135,
+            "rho_ratio": 0.3,
+            "delta_rho": 0.165,
+            "r2": 0.324
+          }
+        }
+      },
+      {
+        "dataset": "Flu H5 American-Wigeon South-C",
+        "condition": "250504-mucus-ALI_29",
+        "file_A": "Lib1-250504-mucus-ALI_29_0.21_prob_escape.csv",
+        "file_B": "Lib2-250504-mucus-ALI_29_0.1_prob_escape.csv",
+        "depleted_A": 0.235,
+        "depleted_B": 0.458,
+        "depletion_gap": 0.222,
+        "treatments": {
+          "committed": {
+            "n_shared": 5477,
+            "rho_numerator": 0.527,
+            "rho_ratio": 0.162,
+            "delta_rho": -0.365,
+            "r2": 0.875
+          },
+          "variant_positive": {
+            "n_shared": 5489,
+            "rho_numerator": 0.53,
+            "rho_ratio": 0.093,
+            "delta_rho": -0.437,
+            "r2": 0.877
+          },
+          "pseudocount_1": {
+            "n_shared": 7617,
+            "rho_numerator": 0.695,
+            "rho_ratio": 0.037,
+            "delta_rho": -0.658,
+            "r2": 0.867
+          },
+          "pseudocount_half": {
+            "n_shared": 7617,
+            "rho_numerator": 0.695,
+            "rho_ratio": 0.041,
+            "delta_rho": -0.654,
+            "r2": 0.843
+          },
+          "counts_ge_10": {
+            "n_shared": 5113,
+            "rho_numerator": 0.468,
+            "rho_ratio": 0.111,
+            "delta_rho": -0.358,
+            "r2": 0.918
+          }
+        }
+      },
+      {
+        "dataset": "SARS-CoV-2 XBB.1.5 spike",
+        "condition": "230720-sera-500C_0.043_highACE2",
+        "file_A": "Lib1-230720-sera-500C_0.043_highACE2_prob_escape.csv",
+        "file_B": "Lib2-230720-sera-500C_0.043_highACE2_prob_escape.csv",
+        "depleted_A": 0.74,
+        "depleted_B": 0.676,
+        "depletion_gap": 0.064,
+        "treatments": {
+          "committed": {
+            "n_shared": 2361,
+            "rho_numerator": 0.09,
+            "rho_ratio": 0.171,
+            "delta_rho": 0.081,
+            "r2": 0.004
+          },
+          "variant_positive": {
+            "n_shared": 2387,
+            "rho_numerator": 0.088,
+            "rho_ratio": 0.176,
+            "delta_rho": 0.088,
+            "r2": 0.004
+          },
+          "pseudocount_1": {
+            "n_shared": 5064,
+            "rho_numerator": 0.144,
+            "rho_ratio": 0.174,
+            "delta_rho": 0.03,
+            "r2": 0.051
+          },
+          "pseudocount_half": {
+            "n_shared": 5064,
+            "rho_numerator": 0.144,
+            "rho_ratio": 0.145,
+            "delta_rho": 0.002,
+            "r2": 0.052
+          },
+          "counts_ge_10": {
+            "n_shared": 703,
+            "rho_numerator": 0.107,
+            "rho_ratio": 0.417,
+            "delta_rho": 0.309,
+            "r2": 0.023
+          }
+        }
+      },
+      {
+        "dataset": "SARS-CoV-2 XBB.1.5 spike",
+        "condition": "230805-sera-500C_0.002_mediumACE2",
+        "file_A": "Lib1-230805-sera-500C_0.002_mediumACE2_prob_escape.csv",
+        "file_B": "Lib2-230805-sera-500C_0.002_mediumACE2_prob_escape.csv",
+        "depleted_A": 0.268,
+        "depleted_B": 0.298,
+        "depletion_gap": 0.03,
+        "treatments": {
+          "committed": {
+            "n_shared": 4579,
+            "rho_numerator": 0.422,
+            "rho_ratio": 0.072,
+            "delta_rho": -0.35,
+            "r2": 0.782
+          },
+          "variant_positive": {
+            "n_shared": 4651,
+            "rho_numerator": 0.44,
+            "rho_ratio": 0.085,
+            "delta_rho": -0.354,
+            "r2": 0.78
+          },
+          "pseudocount_1": {
+            "n_shared": 5034,
+            "rho_numerator": 0.514,
+            "rho_ratio": 0.071,
+            "delta_rho": -0.443,
+            "r2": 0.676
+          },
+          "pseudocount_half": {
+            "n_shared": 5034,
+            "rho_numerator": 0.514,
+            "rho_ratio": 0.07,
+            "delta_rho": -0.443,
+            "r2": 0.601
+          },
+          "counts_ge_10": {
+            "n_shared": 4245,
+            "rho_numerator": 0.38,
+            "rho_ratio": 0.086,
+            "delta_rho": -0.295,
+            "r2": 0.835
+          }
+        }
+      },
+      {
+        "dataset": "SARS-CoV-2 XBB.1.5 spike",
+        "condition": "230805-sera-503C_0.034_mediumACE2",
+        "file_A": "Lib1-230805-sera-503C_0.034_mediumACE2_prob_escape.csv",
+        "file_B": "Lib2-230805-sera-503C_0.034_mediumACE2_prob_escape.csv",
+        "depleted_A": 0.359,
+        "depleted_B": 0.421,
+        "depletion_gap": 0.062,
+        "treatments": {
+          "committed": {
+            "n_shared": 4259,
+            "rho_numerator": 0.378,
+            "rho_ratio": 0.288,
+            "delta_rho": -0.09,
+            "r2": 0.599
+          },
+          "variant_positive": {
+            "n_shared": 4318,
+            "rho_numerator": 0.393,
+            "rho_ratio": 0.285,
+            "delta_rho": -0.109,
+            "r2": 0.596
+          },
+          "pseudocount_1": {
+            "n_shared": 4966,
+            "rho_numerator": 0.485,
+            "rho_ratio": 0.238,
+            "delta_rho": -0.248,
+            "r2": 0.531
+          },
+          "pseudocount_half": {
+            "n_shared": 4966,
+            "rho_numerator": 0.485,
+            "rho_ratio": 0.235,
+            "delta_rho": -0.25,
+            "r2": 0.471
+          },
+          "counts_ge_10": {
+            "n_shared": 4043,
+            "rho_numerator": 0.363,
+            "rho_ratio": 0.293,
+            "delta_rho": -0.069,
+            "r2": 0.669
+          }
+        }
+      },
+      {
+        "dataset": "SARS-CoV-2 XBB.1.5 spike",
+        "condition": "230815-sera-343C_0.009_mediumACE2",
+        "file_A": "Lib1-230815-sera-343C_0.009_mediumACE2_prob_escape.csv",
+        "file_B": "Lib2-230815-sera-343C_0.009_mediumACE2_prob_escape.csv",
+        "depleted_A": 0.38,
+        "depleted_B": 0.383,
+        "depletion_gap": 0.003,
+        "treatments": {
+          "committed": {
+            "n_shared": 4191,
+            "rho_numerator": 0.359,
+            "rho_ratio": 0.024,
+            "delta_rho": -0.335,
+            "r2": 0.681
+          },
+          "variant_positive": {
+            "n_shared": 4262,
+            "rho_numerator": 0.374,
+            "rho_ratio": 0.03,
+            "delta_rho": -0.344,
+            "r2": 0.678
+          },
+          "pseudocount_1": {
+            "n_shared": 4763,
+            "rho_numerator": 0.454,
+            "rho_ratio": 0.027,
+            "delta_rho": -0.428,
+            "r2": 0.403
+          },
+          "pseudocount_half": {
+            "n_shared": 4763,
+            "rho_numerator": 0.454,
+            "rho_ratio": 0.027,
+            "delta_rho": -0.428,
+            "r2": 0.329
+          },
+          "counts_ge_10": {
+            "n_shared": 4105,
+            "rho_numerator": 0.362,
+            "rho_ratio": 0.024,
+            "delta_rho": -0.339,
+            "r2": 0.726
+          }
+        }
+      },
+      {
+        "dataset": "LASV Josiah GP",
+        "condition": "220706-377H-1.25",
+        "file_A": "LibA-220706-377H-1.25-1_prob_escape.csv",
+        "file_B": "LibB-220706-377H-1.25-1_prob_escape.csv",
+        "depleted_A": 0.513,
+        "depleted_B": 0.595,
+        "depletion_gap": 0.082,
+        "treatments": {
+          "committed": {
+            "n_shared": 1870,
+            "rho_numerator": 0.12,
+            "rho_ratio": 0.231,
+            "delta_rho": 0.111,
+            "r2": 0.019
+          },
+          "variant_positive": {
+            "n_shared": 1920,
+            "rho_numerator": 0.115,
+            "rho_ratio": 0.248,
+            "delta_rho": 0.133,
+            "r2": 0.018
+          },
+          "pseudocount_1": {
+            "n_shared": 3355,
+            "rho_numerator": 0.109,
+            "rho_ratio": 0.277,
+            "delta_rho": 0.169,
+            "r2": 0.035
+          },
+          "pseudocount_half": {
+            "n_shared": 3355,
+            "rho_numerator": 0.109,
+            "rho_ratio": 0.268,
+            "delta_rho": 0.16,
+            "r2": 0.03
+          },
+          "counts_ge_10": {
+            "n_shared": 570,
+            "rho_numerator": 0.208,
+            "rho_ratio": 0.587,
+            "delta_rho": 0.378,
+            "r2": 0.026
+          }
+        }
+      },
+      {
+        "dataset": "LASV Josiah GP",
+        "condition": "220706-89F-80",
+        "file_A": "LibA-220706-89F-80-1_prob_escape.csv",
+        "file_B": "LibB-220706-89F-80-1_prob_escape.csv",
+        "depleted_A": 0.515,
+        "depleted_B": 0.576,
+        "depletion_gap": 0.061,
+        "treatments": {
+          "committed": {
+            "n_shared": 1966,
+            "rho_numerator": 0.22,
+            "rho_ratio": 0.258,
+            "delta_rho": 0.039,
+            "r2": 0.051
+          },
+          "variant_positive": {
+            "n_shared": 2015,
+            "rho_numerator": 0.209,
+            "rho_ratio": 0.259,
+            "delta_rho": 0.05,
+            "r2": 0.05
+          },
+          "pseudocount_1": {
+            "n_shared": 3345,
+            "rho_numerator": 0.162,
+            "rho_ratio": 0.254,
+            "delta_rho": 0.093,
+            "r2": 0.064
+          },
+          "pseudocount_half": {
+            "n_shared": 3345,
+            "rho_numerator": 0.162,
+            "rho_ratio": 0.243,
+            "delta_rho": 0.081,
+            "r2": 0.056
+          },
+          "counts_ge_10": {
+            "n_shared": 744,
+            "rho_numerator": 0.246,
+            "rho_ratio": 0.494,
+            "delta_rho": 0.249,
+            "r2": 0.084
+          }
+        }
+      },
+      {
+        "dataset": "LASV Josiah GP",
+        "condition": "220728-2510C-2",
+        "file_A": "LibA-220728-2510C-2-1_prob_escape.csv",
+        "file_B": "LibB-220728-2510C-2-1_prob_escape.csv",
+        "depleted_A": 0.386,
+        "depleted_B": 0.635,
+        "depletion_gap": 0.249,
+        "treatments": {
+          "committed": {
+            "n_shared": 1875,
+            "rho_numerator": 0.08,
+            "rho_ratio": 0.28,
+            "delta_rho": 0.2,
+            "r2": 0.046
+          },
+          "variant_positive": {
+            "n_shared": 1933,
+            "rho_numerator": 0.082,
+            "rho_ratio": 0.287,
+            "delta_rho": 0.205,
+            "r2": 0.044
+          },
+          "pseudocount_1": {
+            "n_shared": 2915,
+            "rho_numerator": 0.092,
+            "rho_ratio": 0.297,
+            "delta_rho": 0.205,
+            "r2": 0.084
+          },
+          "pseudocount_half": {
+            "n_shared": 2915,
+            "rho_numerator": 0.092,
+            "rho_ratio": 0.279,
+            "delta_rho": 0.187,
+            "r2": 0.086
+          },
+          "counts_ge_10": {
+            "n_shared": 342,
+            "rho_numerator": 0.073,
+            "rho_ratio": 0.262,
+            "delta_rho": 0.19,
+            "r2": 0.025
+          }
+        }
+      },
+      {
+        "dataset": "LASV Josiah GP",
+        "condition": "220823-372D-2.75",
+        "file_A": "LibA-220823-372D-2.75-1_prob_escape.csv",
+        "file_B": "LibB-220823-372D-2.75-1_prob_escape.csv",
+        "depleted_A": 0.306,
+        "depleted_B": 0.435,
+        "depletion_gap": 0.129,
+        "treatments": {
+          "committed": {
+            "n_shared": 2793,
+            "rho_numerator": 0.105,
+            "rho_ratio": 0.178,
+            "delta_rho": 0.073,
+            "r2": 0.115
+          },
+          "variant_positive": {
+            "n_shared": 2816,
+            "rho_numerator": 0.109,
+            "rho_ratio": 0.172,
+            "delta_rho": 0.063,
+            "r2": 0.114
+          },
+          "pseudocount_1": {
+            "n_shared": 3547,
+            "rho_numerator": 0.105,
+            "rho_ratio": 0.156,
+            "delta_rho": 0.051,
+            "r2": 0.174
+          },
+          "pseudocount_half": {
+            "n_shared": 3547,
+            "rho_numerator": 0.105,
+            "rho_ratio": 0.146,
+            "delta_rho": 0.041,
+            "r2": 0.17
+          },
+          "counts_ge_10": {
+            "n_shared": 1226,
+            "rho_numerator": 0.071,
+            "rho_ratio": 0.415,
+            "delta_rho": 0.344,
+            "r2": 0.056
+          }
+        }
+      },
+      {
+        "dataset": "LASV Josiah GP",
+        "condition": "230819-121F-0.156",
+        "file_A": "LibA-230819-121F-0.156-1_prob_escape.csv",
+        "file_B": "LibB-230819-121F-0.156-1_prob_escape.csv",
+        "depleted_A": 0.35,
+        "depleted_B": 0.449,
+        "depletion_gap": 0.1,
+        "treatments": {
+          "committed": {
+            "n_shared": 2634,
+            "rho_numerator": 0.41,
+            "rho_ratio": 0.083,
+            "delta_rho": -0.327,
+            "r2": 0.357
+          },
+          "variant_positive": {
+            "n_shared": 2668,
+            "rho_numerator": 0.413,
+            "rho_ratio": 0.082,
+            "delta_rho": -0.331,
+            "r2": 0.355
+          },
+          "pseudocount_1": {
+            "n_shared": 3295,
+            "rho_numerator": 0.413,
+            "rho_ratio": 0.05,
+            "delta_rho": -0.363,
+            "r2": 0.318
+          },
+          "pseudocount_half": {
+            "n_shared": 3295,
+            "rho_numerator": 0.413,
+            "rho_ratio": 0.049,
+            "delta_rho": -0.365,
+            "r2": 0.285
+          },
+          "counts_ge_10": {
+            "n_shared": 2071,
+            "rho_numerator": 0.286,
+            "rho_ratio": 0.121,
+            "delta_rho": -0.165,
+            "r2": 0.71
+          }
+        }
+      },
+      {
+        "dataset": "LASV Josiah GP",
+        "condition": "230819-372D-2.75",
+        "file_A": "LibA-230819-372D-2.75-1_prob_escape.csv",
+        "file_B": "LibB-230819-372D-2.75-1_prob_escape.csv",
+        "depleted_A": 0.39,
+        "depleted_B": 0.489,
+        "depletion_gap": 0.098,
+        "treatments": {
+          "committed": {
+            "n_shared": 2318,
+            "rho_numerator": 0.116,
+            "rho_ratio": 0.297,
+            "delta_rho": 0.18,
+            "r2": 0.022
+          },
+          "variant_positive": {
+            "n_shared": 2360,
+            "rho_numerator": 0.115,
+            "rho_ratio": 0.301,
+            "delta_rho": 0.186,
+            "r2": 0.021
+          },
+          "pseudocount_1": {
+            "n_shared": 3264,
+            "rho_numerator": 0.098,
+            "rho_ratio": 0.274,
+            "delta_rho": 0.176,
+            "r2": 0.056
+          },
+          "pseudocount_half": {
+            "n_shared": 3264,
+            "rho_numerator": 0.098,
+            "rho_ratio": 0.254,
+            "delta_rho": 0.156,
+            "r2": 0.053
+          },
+          "counts_ge_10": {
+            "n_shared": 973,
+            "rho_numerator": 0.118,
+            "rho_ratio": 0.567,
+            "delta_rho": 0.449,
+            "r2": 0.009
+          }
+        }
+      },
+      {
+        "dataset": "SARS-CoV-2 KP.3.1.1 spike",
+        "condition": "250518-sera-183C_SR",
+        "file_A": "Lib1-250518-sera-183C_SR_0.04_prob_escape.csv",
+        "file_B": "Lib2-250518-sera-183C_SR_0.04_prob_escape.csv",
+        "depleted_A": 0.16,
+        "depleted_B": 0.206,
+        "depletion_gap": 0.046,
+        "treatments": {
+          "committed": {
+            "n_shared": 5749,
+            "rho_numerator": 0.429,
+            "rho_ratio": 0.098,
+            "delta_rho": -0.331,
+            "r2": 0.942
+          },
+          "variant_positive": {
+            "n_shared": 5803,
+            "rho_numerator": 0.443,
+            "rho_ratio": 0.098,
+            "delta_rho": -0.345,
+            "r2": 0.941
+          },
+          "pseudocount_1": {
+            "n_shared": 6285,
+            "rho_numerator": 0.547,
+            "rho_ratio": 0.083,
+            "delta_rho": -0.464,
+            "r2": 0.9
+          },
+          "pseudocount_half": {
+            "n_shared": 6285,
+            "rho_numerator": 0.547,
+            "rho_ratio": 0.083,
+            "delta_rho": -0.464,
+            "r2": 0.861
+          },
+          "counts_ge_10": {
+            "n_shared": 5355,
+            "rho_numerator": 0.327,
+            "rho_ratio": 0.118,
+            "delta_rho": -0.209,
+            "r2": 0.972
+          }
+        }
+      },
+      {
+        "dataset": "SARS-CoV-2 KP.3.1.1 spike",
+        "condition": "250529-087C_SR",
+        "file_A": "Lib1-250529-087C_SR_0.02_prob_escape.csv",
+        "file_B": "Lib2-250529-087C_SR_0.01_prob_escape.csv",
+        "depleted_A": 0.246,
+        "depleted_B": 0.293,
+        "depletion_gap": 0.046,
+        "treatments": {
+          "committed": {
+            "n_shared": 5319,
+            "rho_numerator": 0.36,
+            "rho_ratio": 0.489,
+            "delta_rho": 0.13,
+            "r2": 0.881
+          },
+          "variant_positive": {
+            "n_shared": 5357,
+            "rho_numerator": 0.371,
+            "rho_ratio": 0.489,
+            "delta_rho": 0.118,
+            "r2": 0.88
+          },
+          "pseudocount_1": {
+            "n_shared": 5909,
+            "rho_numerator": 0.496,
+            "rho_ratio": 0.411,
+            "delta_rho": -0.085,
+            "r2": 0.819
+          },
+          "pseudocount_half": {
+            "n_shared": 5909,
+            "rho_numerator": 0.496,
+            "rho_ratio": 0.408,
+            "delta_rho": -0.087,
+            "r2": 0.768
+          },
+          "counts_ge_10": {
+            "n_shared": 5112,
+            "rho_numerator": 0.315,
+            "rho_ratio": 0.524,
+            "delta_rho": 0.209,
+            "r2": 0.889
+          }
+        }
+      },
+      {
+        "dataset": "SARS-CoV-2 KP.3.1.1 spike",
+        "condition": "250531-527C_CS",
+        "file_A": "Lib1-250531-527C_CS_0.03_prob_escape.csv",
+        "file_B": "Lib2-250531-527C_CS_0.03_prob_escape.csv",
+        "depleted_A": 0.216,
+        "depleted_B": 0.223,
+        "depletion_gap": 0.006,
+        "treatments": {
+          "committed": {
+            "n_shared": 5620,
+            "rho_numerator": 0.406,
+            "rho_ratio": 0.065,
+            "delta_rho": -0.341,
+            "r2": 0.948
+          },
+          "variant_positive": {
+            "n_shared": 5671,
+            "rho_numerator": 0.421,
+            "rho_ratio": 0.072,
+            "delta_rho": -0.349,
+            "r2": 0.946
+          },
+          "pseudocount_1": {
+            "n_shared": 6163,
+            "rho_numerator": 0.532,
+            "rho_ratio": 0.069,
+            "delta_rho": -0.463,
+            "r2": 0.921
+          },
+          "pseudocount_half": {
+            "n_shared": 6163,
+            "rho_numerator": 0.532,
+            "rho_ratio": 0.069,
+            "delta_rho": -0.463,
+            "r2": 0.887
+          },
+          "counts_ge_10": {
+            "n_shared": 5192,
+            "rho_numerator": 0.294,
+            "rho_ratio": 0.089,
+            "delta_rho": -0.205,
+            "r2": 0.976
+          }
+        }
+      },
+      {
+        "dataset": "SARS-CoV-2 KP.3.1.1 spike",
+        "condition": "250625-507C_CS",
+        "file_A": "Lib1-250625-507C_CS_0.07_prob_escape.csv",
+        "file_B": "Lib2-250625-507C_CS_0.03_prob_escape.csv",
+        "depleted_A": 0.446,
+        "depleted_B": 0.343,
+        "depletion_gap": 0.103,
+        "treatments": {
+          "committed": {
+            "n_shared": 4855,
+            "rho_numerator": 0.248,
+            "rho_ratio": 0.171,
+            "delta_rho": -0.077,
+            "r2": 0.786
+          },
+          "variant_positive": {
+            "n_shared": 4872,
+            "rho_numerator": 0.254,
+            "rho_ratio": 0.178,
+            "delta_rho": -0.076,
+            "r2": 0.782
+          },
+          "pseudocount_1": {
+            "n_shared": 5635,
+            "rho_numerator": 0.388,
+            "rho_ratio": 0.176,
+            "delta_rho": -0.213,
+            "r2": 0.766
+          },
+          "pseudocount_half": {
+            "n_shared": 5635,
+            "rho_numerator": 0.388,
+            "rho_ratio": 0.177,
+            "delta_rho": -0.212,
+            "r2": 0.732
+          },
+          "counts_ge_10": {
+            "n_shared": 4735,
+            "rho_numerator": 0.237,
+            "rho_ratio": 0.179,
+            "delta_rho": -0.058,
+            "r2": 0.819
+          }
+        }
+      },
+      {
+        "dataset": "RSV Long F",
+        "condition": "RSV-F--1A2-Fab",
+        "file_A": "RSV-F-LibA-260505-1A2-Fab-1_prob_escape.csv",
+        "file_B": "RSV-F-LibB-260505-1A2-Fab-1_prob_escape.csv",
+        "depleted_A": 0.461,
+        "depleted_B": 0.63,
+        "depletion_gap": 0.169,
+        "treatments": {
+          "committed": {
+            "n_shared": 4415,
+            "rho_numerator": 0.429,
+            "rho_ratio": 0.005,
+            "delta_rho": -0.425,
+            "r2": 0.612
+          },
+          "variant_positive": {
+            "n_shared": 4970,
+            "rho_numerator": 0.45,
+            "rho_ratio": -0.005,
+            "delta_rho": -0.455,
+            "r2": 0.585
+          },
+          "pseudocount_1": {
+            "n_shared": 7124,
+            "rho_numerator": 0.463,
+            "rho_ratio": 0.003,
+            "delta_rho": -0.46,
+            "r2": 0.101
+          },
+          "pseudocount_half": {
+            "n_shared": 7124,
+            "rho_numerator": 0.463,
+            "rho_ratio": 0.003,
+            "delta_rho": -0.46,
+            "r2": 0.075
+          },
+          "counts_ge_10": {
+            "n_shared": 4876,
+            "rho_numerator": 0.445,
+            "rho_ratio": -0.01,
+            "delta_rho": -0.455,
+            "r2": 0.704
+          }
+        }
+      },
+      {
+        "dataset": "RSV Long F",
+        "condition": "RSV-F--ClesFab",
+        "file_A": "RSV-F-LibA-250806-ClesFab-1_prob_escape.csv",
+        "file_B": "RSV-F-LibB-250725-ClesFab-2_prob_escape.csv",
+        "depleted_A": 0.574,
+        "depleted_B": 0.634,
+        "depletion_gap": 0.06,
+        "treatments": {
+          "committed": {
+            "n_shared": 4150,
+            "rho_numerator": 0.386,
+            "rho_ratio": -0.009,
+            "delta_rho": -0.395,
+            "r2": 0.702
+          },
+          "variant_positive": {
+            "n_shared": 4505,
+            "rho_numerator": 0.395,
+            "rho_ratio": 0.007,
+            "delta_rho": -0.388,
+            "r2": 0.669
+          },
+          "pseudocount_1": {
+            "n_shared": 6780,
+            "rho_numerator": 0.43,
+            "rho_ratio": -0.005,
+            "delta_rho": -0.435,
+            "r2": 0.179
+          },
+          "pseudocount_half": {
+            "n_shared": 6780,
+            "rho_numerator": 0.43,
+            "rho_ratio": -0.005,
+            "delta_rho": -0.435,
+            "r2": 0.144
+          },
+          "counts_ge_10": {
+            "n_shared": 4460,
+            "rho_numerator": 0.394,
+            "rho_ratio": 0.01,
+            "delta_rho": -0.384,
+            "r2": 0.73
+          }
+        }
+      },
+      {
+        "dataset": "RSV Long F",
+        "condition": "RSV-F--Pal",
+        "file_A": "RSV-F-LibA-250611-Pal-2_prob_escape.csv",
+        "file_B": "RSV-F-LibB-250716-Pal-1_prob_escape.csv",
+        "depleted_A": 0.814,
+        "depleted_B": 0.795,
+        "depletion_gap": 0.019,
+        "treatments": {
+          "committed": {
+            "n_shared": 2397,
+            "rho_numerator": 0.052,
+            "rho_ratio": 0.379,
+            "delta_rho": 0.327,
+            "r2": 0.268
+          },
+          "variant_positive": {
+            "n_shared": 2481,
+            "rho_numerator": 0.059,
+            "rho_ratio": 0.348,
+            "delta_rho": 0.289,
+            "r2": 0.245
+          },
+          "pseudocount_1": {
+            "n_shared": 7785,
+            "rho_numerator": 0.074,
+            "rho_ratio": -0.012,
+            "delta_rho": -0.086,
+            "r2": 0.27
+          },
+          "pseudocount_half": {
+            "n_shared": 7785,
+            "rho_numerator": 0.074,
+            "rho_ratio": -0.011,
+            "delta_rho": -0.085,
+            "r2": 0.253
+          },
+          "counts_ge_10": {
+            "n_shared": 2363,
+            "rho_numerator": 0.069,
+            "rho_ratio": 0.383,
+            "delta_rho": 0.314,
+            "r2": 0.325
+          }
+        }
+      },
+      {
+        "dataset": "RSV Long F",
+        "condition": "RSV-F--SuptFab",
+        "file_A": "RSV-F-LibA-250730-SuptFab-2_prob_escape.csv",
+        "file_B": "RSV-F-LibB-250725-SuptFab-2_prob_escape.csv",
+        "depleted_A": 0.854,
+        "depleted_B": 0.7,
+        "depletion_gap": 0.154,
+        "treatments": {
+          "committed": {
+            "n_shared": 2378,
+            "rho_numerator": 0.266,
+            "rho_ratio": 0.178,
+            "delta_rho": -0.088,
+            "r2": 0.481
+          },
+          "variant_positive": {
+            "n_shared": 2642,
+            "rho_numerator": 0.274,
+            "rho_ratio": 0.198,
+            "delta_rho": -0.075,
+            "r2": 0.446
+          },
+          "pseudocount_1": {
+            "n_shared": 6179,
+            "rho_numerator": 0.317,
+            "rho_ratio": 0.082,
+            "delta_rho": -0.235,
+            "r2": 0.154
+          },
+          "pseudocount_half": {
+            "n_shared": 6179,
+            "rho_numerator": 0.317,
+            "rho_ratio": 0.082,
+            "delta_rho": -0.235,
+            "r2": 0.13
+          },
+          "counts_ge_10": {
+            "n_shared": 2611,
+            "rho_numerator": 0.274,
+            "rho_ratio": 0.201,
+            "delta_rho": -0.073,
+            "r2": 0.538
+          }
+        }
+      },
+      {
+        "dataset": "RSV Long F",
+        "condition": "RSV-F--hSerum_2",
+        "file_A": "RSV-F-LibA-260422-hSerum_2-1_prob_escape.csv",
+        "file_B": "RSV-F-LibB-260422-hSerum_2-1_prob_escape.csv",
+        "depleted_A": 0.498,
+        "depleted_B": 0.615,
+        "depletion_gap": 0.117,
+        "treatments": {
+          "committed": {
+            "n_shared": 5366,
+            "rho_numerator": 0.418,
+            "rho_ratio": 0.096,
+            "delta_rho": -0.322,
+            "r2": 0.717
+          },
+          "variant_positive": {
+            "n_shared": 5662,
+            "rho_numerator": 0.416,
+            "rho_ratio": 0.054,
+            "delta_rho": -0.362,
+            "r2": 0.697
+          },
+          "pseudocount_1": {
+            "n_shared": 7897,
+            "rho_numerator": 0.452,
+            "rho_ratio": 0.025,
+            "delta_rho": -0.427,
+            "r2": 0.315
+          },
+          "pseudocount_half": {
+            "n_shared": 7897,
+            "rho_numerator": 0.452,
+            "rho_ratio": 0.024,
+            "delta_rho": -0.428,
+            "r2": 0.268
+          },
+          "counts_ge_10": {
+            "n_shared": 5618,
+            "rho_numerator": 0.416,
+            "rho_ratio": 0.055,
+            "delta_rho": -0.36,
+            "r2": 0.754
+          }
+        }
+      },
+      {
+        "dataset": "RSV Long F",
+        "condition": "RSV-F--hSerum_5",
+        "file_A": "RSV-F-LibA-260422-hSerum_5-2_prob_escape.csv",
+        "file_B": "RSV-F-LibB-260422-hSerum_5-2_prob_escape.csv",
+        "depleted_A": 0.7,
+        "depleted_B": 0.709,
+        "depletion_gap": 0.009,
+        "treatments": {
+          "committed": {
+            "n_shared": 3859,
+            "rho_numerator": 0.261,
+            "rho_ratio": 0.306,
+            "delta_rho": 0.045,
+            "r2": 0.422
+          },
+          "variant_positive": {
+            "n_shared": 4113,
+            "rho_numerator": 0.268,
+            "rho_ratio": 0.26,
+            "delta_rho": -0.008,
+            "r2": 0.389
+          },
+          "pseudocount_1": {
+            "n_shared": 7819,
+            "rho_numerator": 0.249,
+            "rho_ratio": 0.013,
+            "delta_rho": -0.236,
+            "r2": 0.266
+          },
+          "pseudocount_half": {
+            "n_shared": 7819,
+            "rho_numerator": 0.249,
+            "rho_ratio": 0.013,
+            "delta_rho": -0.236,
+            "r2": 0.236
+          },
+          "counts_ge_10": {
+            "n_shared": 4022,
+            "rho_numerator": 0.267,
+            "rho_ratio": 0.282,
+            "delta_rho": 0.015,
+            "r2": 0.515
+          }
+        }
+      },
+      {
+        "dataset": "SARS-CoV-2 XBB.1.5 RBD",
+        "condition": "230815-sera-343C_0.052_mediumACE2",
+        "file_A": "Lib1-230815-sera-343C_0.052_mediumACE2_prob_escape.csv",
+        "file_B": "Lib2-230815-sera-343C_0.052_mediumACE2_prob_escape.csv",
+        "depleted_A": 0.73,
+        "depleted_B": 0.766,
+        "depletion_gap": 0.035,
+        "treatments": {
+          "committed": {
+            "n_shared": 1838,
+            "rho_numerator": 0.408,
+            "rho_ratio": 0.509,
+            "delta_rho": 0.102,
+            "r2": 0.121
+          },
+          "variant_positive": {
+            "n_shared": 1900,
+            "rho_numerator": 0.402,
+            "rho_ratio": 0.642,
+            "delta_rho": 0.24,
+            "r2": 0.109
+          },
+          "pseudocount_1": {
+            "n_shared": 3050,
+            "rho_numerator": 0.474,
+            "rho_ratio": 0.435,
+            "delta_rho": -0.038,
+            "r2": 0.059
+          },
+          "pseudocount_half": {
+            "n_shared": 3050,
+            "rho_numerator": 0.474,
+            "rho_ratio": 0.421,
+            "delta_rho": -0.053,
+            "r2": 0.041
+          },
+          "counts_ge_10": {
+            "n_shared": 1736,
+            "rho_numerator": 0.376,
+            "rho_ratio": 0.691,
+            "delta_rho": 0.315,
+            "r2": 0.233
+          }
+        }
+      },
+      {
+        "dataset": "SARS-CoV-2 XBB.1.5 RBD",
+        "condition": "230815-sera-493C_0.091_mediumACE2",
+        "file_A": "Lib1-230815-sera-493C_0.091_mediumACE2_prob_escape.csv",
+        "file_B": "Lib2-230815-sera-493C_0.091_mediumACE2_prob_escape.csv",
+        "depleted_A": 0.865,
+        "depleted_B": 0.869,
+        "depletion_gap": 0.004,
+        "treatments": {
+          "committed": {
+            "n_shared": 962,
+            "rho_numerator": 0.176,
+            "rho_ratio": 0.279,
+            "delta_rho": 0.103,
+            "r2": 0.001
+          },
+          "variant_positive": {
+            "n_shared": 1023,
+            "rho_numerator": 0.175,
+            "rho_ratio": 0.453,
+            "delta_rho": 0.277,
+            "r2": 0.002
+          },
+          "pseudocount_1": {
+            "n_shared": 3016,
+            "rho_numerator": 0.227,
+            "rho_ratio": 0.275,
+            "delta_rho": 0.047,
+            "r2": 0.001
+          },
+          "pseudocount_half": {
+            "n_shared": 3016,
+            "rho_numerator": 0.227,
+            "rho_ratio": 0.254,
+            "delta_rho": 0.026,
+            "r2": 0.001
+          },
+          "counts_ge_10": {
+            "n_shared": 593,
+            "rho_numerator": 0.234,
+            "rho_ratio": 0.652,
+            "delta_rho": 0.418,
+            "r2": 0.046
+          }
+        }
+      },
+      {
+        "dataset": "SARS-CoV-2 XBB.1.5 RBD",
+        "condition": "230815-sera-498C_0.197_mediumACE2",
+        "file_A": "Lib1-230815-sera-498C_0.197_mediumACE2_prob_escape.csv",
+        "file_B": "Lib2-230815-sera-498C_0.197_mediumACE2_prob_escape.csv",
+        "depleted_A": 0.902,
+        "depleted_B": 0.931,
+        "depletion_gap": 0.029,
+        "treatments": {
+          "committed": {
+            "n_shared": 562,
+            "rho_numerator": 0.05,
+            "rho_ratio": 0.116,
+            "delta_rho": 0.066,
+            "r2": 0.039
+          },
+          "variant_positive": {
+            "n_shared": 601,
+            "rho_numerator": 0.07,
+            "rho_ratio": 0.222,
+            "delta_rho": 0.152,
+            "r2": 0.034
+          },
+          "pseudocount_1": {
+            "n_shared": 3008,
+            "rho_numerator": 0.14,
+            "rho_ratio": 0.266,
+            "delta_rho": 0.126,
+            "r2": 0.008
+          },
+          "pseudocount_half": {
+            "n_shared": 3008,
+            "rho_numerator": 0.14,
+            "rho_ratio": 0.24,
+            "delta_rho": 0.101,
+            "r2": 0.012
+          },
+          "counts_ge_10": {
+            "n_shared": 158,
+            "rho_numerator": -0.077,
+            "rho_ratio": 0.523,
+            "delta_rho": 0.6,
+            "r2": 0.007
+          }
+        }
+      },
+      {
+        "dataset": "SARS-CoV-2 XBB.1.5 RBD",
+        "condition": "230815-sera-503C_0.136_mediumACE2",
+        "file_A": "Lib1-230815-sera-503C_0.136_mediumACE2_prob_escape.csv",
+        "file_B": "Lib2-230815-sera-503C_0.136_mediumACE2_prob_escape.csv",
+        "depleted_A": 0.84,
+        "depleted_B": 0.89,
+        "depletion_gap": 0.05,
+        "treatments": {
+          "committed": {
+            "n_shared": 950,
+            "rho_numerator": 0.2,
+            "rho_ratio": 0.282,
+            "delta_rho": 0.082,
+            "r2": 0.007
+          },
+          "variant_positive": {
+            "n_shared": 1007,
+            "rho_numerator": 0.187,
+            "rho_ratio": 0.408,
+            "delta_rho": 0.221,
+            "r2": 0.008
+          },
+          "pseudocount_1": {
+            "n_shared": 3013,
+            "rho_numerator": 0.245,
+            "rho_ratio": 0.321,
+            "delta_rho": 0.076,
+            "r2": 0.002
+          },
+          "pseudocount_half": {
+            "n_shared": 3013,
+            "rho_numerator": 0.245,
+            "rho_ratio": 0.298,
+            "delta_rho": 0.053,
+            "r2": 0.004
+          },
+          "counts_ge_10": {
+            "n_shared": 454,
+            "rho_numerator": 0.269,
+            "rho_ratio": 0.707,
+            "delta_rho": 0.439,
+            "r2": 0.026
+          }
+        }
+      },
+      {
+        "dataset": "SARS-CoV-2 XBB.1.5 spike infan",
+        "condition": "240801-infant-1-born2022_exposure1",
+        "file_A": "Lib1-240801-infant-1-born2022_exposure1_0.037_prob_escape.csv",
+        "file_B": "Lib2-240801-infant-1-born2022_exposure1_0.037_prob_escape.csv",
+        "depleted_A": 0.22,
+        "depleted_B": 0.162,
+        "depletion_gap": 0.058,
+        "treatments": {
+          "committed": {
+            "n_shared": 4924,
+            "rho_numerator": 0.552,
+            "rho_ratio": 0.054,
+            "delta_rho": -0.498,
+            "r2": 0.859
+          },
+          "variant_positive": {
+            "n_shared": 4948,
+            "rho_numerator": 0.556,
+            "rho_ratio": 0.054,
+            "delta_rho": -0.503,
+            "r2": 0.858
+          },
+          "pseudocount_1": {
+            "n_shared": 5246,
+            "rho_numerator": 0.603,
+            "rho_ratio": 0.053,
+            "delta_rho": -0.55,
+            "r2": 0.802
+          },
+          "pseudocount_half": {
+            "n_shared": 5246,
+            "rho_numerator": 0.603,
+            "rho_ratio": 0.053,
+            "delta_rho": -0.55,
+            "r2": 0.749
+          },
+          "counts_ge_10": {
+            "n_shared": 4604,
+            "rho_numerator": 0.493,
+            "rho_ratio": 0.076,
+            "delta_rho": -0.417,
+            "r2": 0.917
+          }
+        }
+      },
+      {
+        "dataset": "SARS-CoV-2 XBB.1.5 spike infan",
+        "condition": "240801-infant-3-born2022_exposure1",
+        "file_A": "Lib1-240801-infant-3-born2022_exposure1_0.041_prob_escape.csv",
+        "file_B": "Lib2-240801-infant-3-born2022_exposure1_0.041_prob_escape.csv",
+        "depleted_A": 0.233,
+        "depleted_B": 0.156,
+        "depletion_gap": 0.077,
+        "treatments": {
+          "committed": {
+            "n_shared": 4889,
+            "rho_numerator": 0.536,
+            "rho_ratio": 0.091,
+            "delta_rho": -0.445,
+            "r2": 0.847
+          },
+          "variant_positive": {
+            "n_shared": 4926,
+            "rho_numerator": 0.544,
+            "rho_ratio": 0.081,
+            "delta_rho": -0.463,
+            "r2": 0.846
+          },
+          "pseudocount_1": {
+            "n_shared": 5243,
+            "rho_numerator": 0.594,
+            "rho_ratio": 0.081,
+            "delta_rho": -0.513,
+            "r2": 0.786
+          },
+          "pseudocount_half": {
+            "n_shared": 5243,
+            "rho_numerator": 0.594,
+            "rho_ratio": 0.08,
+            "delta_rho": -0.514,
+            "r2": 0.732
+          },
+          "counts_ge_10": {
+            "n_shared": 4599,
+            "rho_numerator": 0.486,
+            "rho_ratio": 0.092,
+            "delta_rho": -0.394,
+            "r2": 0.908
+          }
+        }
+      },
+      {
+        "dataset": "SARS-CoV-2 XBB.1.5 spike infan",
+        "condition": "240903-infant-5-born2022_exposure2",
+        "file_A": "Lib1-240903-infant-5-born2022_exposure2-0.012_prob_escape.csv",
+        "file_B": "Lib2-240903-infant-5-born2022_exposure2-0.003_prob_escape.csv",
+        "depleted_A": 0.187,
+        "depleted_B": 0.148,
+        "depletion_gap": 0.039,
+        "treatments": {
+          "committed": {
+            "n_shared": 4967,
+            "rho_numerator": 0.538,
+            "rho_ratio": 0.259,
+            "delta_rho": -0.279,
+            "r2": 0.921
+          },
+          "variant_positive": {
+            "n_shared": 5000,
+            "rho_numerator": 0.545,
+            "rho_ratio": 0.259,
+            "delta_rho": -0.286,
+            "r2": 0.921
+          },
+          "pseudocount_1": {
+            "n_shared": 5225,
+            "rho_numerator": 0.589,
+            "rho_ratio": 0.23,
+            "delta_rho": -0.359,
+            "r2": 0.912
+          },
+          "pseudocount_half": {
+            "n_shared": 5225,
+            "rho_numerator": 0.589,
+            "rho_ratio": 0.228,
+            "delta_rho": -0.36,
+            "r2": 0.877
+          },
+          "counts_ge_10": {
+            "n_shared": 4502,
+            "rho_numerator": 0.436,
+            "rho_ratio": 0.289,
+            "delta_rho": -0.147,
+            "r2": 0.948
+          }
+        }
+      },
+      {
+        "dataset": "SARS-CoV-2 XBB.1.5 spike infan",
+        "condition": "240903-infant-6-born2023_exposure2",
+        "file_A": "Lib1-240903-infant-6-born2023_exposure2-0.006_prob_escape.csv",
+        "file_B": "Lib2-240903-infant-6-born2023_exposure2-0.006_prob_escape.csv",
+        "depleted_A": 0.185,
+        "depleted_B": 0.154,
+        "depletion_gap": 0.031,
+        "treatments": {
+          "committed": {
+            "n_shared": 4959,
+            "rho_numerator": 0.541,
+            "rho_ratio": 0.293,
+            "delta_rho": -0.248,
+            "r2": 0.917
+          },
+          "variant_positive": {
+            "n_shared": 4992,
+            "rho_numerator": 0.549,
+            "rho_ratio": 0.283,
+            "delta_rho": -0.265,
+            "r2": 0.917
+          },
+          "pseudocount_1": {
+            "n_shared": 5226,
+            "rho_numerator": 0.593,
+            "rho_ratio": 0.274,
+            "delta_rho": -0.319,
+            "r2": 0.909
+          },
+          "pseudocount_half": {
+            "n_shared": 5226,
+            "rho_numerator": 0.593,
+            "rho_ratio": 0.272,
+            "delta_rho": -0.321,
+            "r2": 0.874
+          },
+          "counts_ge_10": {
+            "n_shared": 4495,
+            "rho_numerator": 0.441,
+            "rho_ratio": 0.343,
+            "delta_rho": -0.098,
+            "r2": 0.941
+          }
+        }
+      },
+      {
+        "dataset": "SARS-CoV-2 XBB.1.5 spike infan",
+        "condition": "241004-child-3-born2021",
+        "file_A": "Lib1-241004-child-3-born2021_0.053_prob_escape.csv",
+        "file_B": "Lib2-241004-child-3-born2021_0.053_prob_escape.csv",
+        "depleted_A": 0.163,
+        "depleted_B": 0.15,
+        "depletion_gap": 0.014,
+        "treatments": {
+          "committed": {
+            "n_shared": 5010,
+            "rho_numerator": 0.536,
+            "rho_ratio": 0.133,
+            "delta_rho": -0.403,
+            "r2": 0.91
+          },
+          "variant_positive": {
+            "n_shared": 5034,
+            "rho_numerator": 0.541,
+            "rho_ratio": 0.134,
+            "delta_rho": -0.407,
+            "r2": 0.909
+          },
+          "pseudocount_1": {
+            "n_shared": 5255,
+            "rho_numerator": 0.581,
+            "rho_ratio": 0.133,
+            "delta_rho": -0.448,
+            "r2": 0.9
+          },
+          "pseudocount_half": {
+            "n_shared": 5255,
+            "rho_numerator": 0.581,
+            "rho_ratio": 0.131,
+            "delta_rho": -0.449,
+            "r2": 0.862
+          },
+          "counts_ge_10": {
+            "n_shared": 4444,
+            "rho_numerator": 0.418,
+            "rho_ratio": 0.152,
+            "delta_rho": -0.266,
+            "r2": 0.946
+          }
+        }
+      },
+      {
+        "dataset": "Flu H5N1 American-Wigeon 2021 ",
+        "condition": "250625-cattle-1100",
+        "file_A": "Lib1-250625-cattle-1100-0.09_prob_escape.csv",
+        "file_B": "Lib2-250625-cattle-1100-0.03_prob_escape.csv",
+        "depleted_A": 0.471,
+        "depleted_B": 0.332,
+        "depletion_gap": 0.139,
+        "treatments": {
+          "committed": {
+            "n_shared": 5198,
+            "rho_numerator": 0.492,
+            "rho_ratio": 0.231,
+            "delta_rho": -0.261,
+            "r2": 0.853
+          },
+          "variant_positive": {
+            "n_shared": 5266,
+            "rho_numerator": 0.505,
+            "rho_ratio": 0.202,
+            "delta_rho": -0.303,
+            "r2": 0.849
+          },
+          "pseudocount_1": {
+            "n_shared": 7157,
+            "rho_numerator": 0.672,
+            "rho_ratio": 0.119,
+            "delta_rho": -0.553,
+            "r2": 0.754
+          },
+          "pseudocount_half": {
+            "n_shared": 7157,
+            "rho_numerator": 0.672,
+            "rho_ratio": 0.119,
+            "delta_rho": -0.553,
+            "r2": 0.712
+          },
+          "counts_ge_10": {
+            "n_shared": 5105,
+            "rho_numerator": 0.477,
+            "rho_ratio": 0.206,
+            "delta_rho": -0.271,
+            "r2": 0.887
+          }
+        }
+      },
+      {
+        "dataset": "Flu H5N1 American-Wigeon 2021 ",
+        "condition": "250625-cattle-1188",
+        "file_A": "Lib1-250625-cattle-1188-0.09_prob_escape.csv",
+        "file_B": "Lib2-250625-cattle-1188-0.09_prob_escape.csv",
+        "depleted_A": 0.272,
+        "depleted_B": 0.247,
+        "depletion_gap": 0.025,
+        "treatments": {
+          "committed": {
+            "n_shared": 6181,
+            "rho_numerator": 0.626,
+            "rho_ratio": 0.148,
+            "delta_rho": -0.478,
+            "r2": 0.907
+          },
+          "variant_positive": {
+            "n_shared": 6279,
+            "rho_numerator": 0.635,
+            "rho_ratio": 0.139,
+            "delta_rho": -0.496,
+            "r2": 0.903
+          },
+          "pseudocount_1": {
+            "n_shared": 7285,
+            "rho_numerator": 0.695,
+            "rho_ratio": 0.111,
+            "delta_rho": -0.585,
+            "r2": 0.785
+          },
+          "pseudocount_half": {
+            "n_shared": 7285,
+            "rho_numerator": 0.695,
+            "rho_ratio": 0.11,
+            "delta_rho": -0.585,
+            "r2": 0.73
+          },
+          "counts_ge_10": {
+            "n_shared": 5840,
+            "rho_numerator": 0.591,
+            "rho_ratio": 0.149,
+            "delta_rho": -0.442,
+            "r2": 0.936
+          }
+        }
+      },
+      {
+        "dataset": "Flu H5N1 American-Wigeon 2021 ",
+        "condition": "250625-cattle-247",
+        "file_A": "Lib1-250625-cattle-247-0.58_prob_escape.csv",
+        "file_B": "Lib2-250625-cattle-247-0.58_prob_escape.csv",
+        "depleted_A": 0.496,
+        "depleted_B": 0.519,
+        "depletion_gap": 0.023,
+        "treatments": {
+          "committed": {
+            "n_shared": 4472,
+            "rho_numerator": 0.43,
+            "rho_ratio": 0.42,
+            "delta_rho": -0.01,
+            "r2": 0.756
+          },
+          "variant_positive": {
+            "n_shared": 4513,
+            "rho_numerator": 0.439,
+            "rho_ratio": 0.421,
+            "delta_rho": -0.017,
+            "r2": 0.747
+          },
+          "pseudocount_1": {
+            "n_shared": 7105,
+            "rho_numerator": 0.635,
+            "rho_ratio": 0.221,
+            "delta_rho": -0.414,
+            "r2": 0.699
+          },
+          "pseudocount_half": {
+            "n_shared": 7105,
+            "rho_numerator": 0.635,
+            "rho_ratio": 0.22,
+            "delta_rho": -0.414,
+            "r2": 0.669
+          },
+          "counts_ge_10": {
+            "n_shared": 4448,
+            "rho_numerator": 0.429,
+            "rho_ratio": 0.425,
+            "delta_rho": -0.004,
+            "r2": 0.776
+          }
+        }
+      },
+      {
+        "dataset": "Flu H5N1 American-Wigeon 2021 ",
+        "condition": "250625-cattle-395",
+        "file_A": "Lib1-250625-cattle-395-0.1_prob_escape.csv",
+        "file_B": "Lib2-250625-cattle-395-0.03_prob_escape.csv",
+        "depleted_A": 0.442,
+        "depleted_B": 0.34,
+        "depletion_gap": 0.102,
+        "treatments": {
+          "committed": {
+            "n_shared": 5290,
+            "rho_numerator": 0.517,
+            "rho_ratio": 0.287,
+            "delta_rho": -0.23,
+            "r2": 0.848
+          },
+          "variant_positive": {
+            "n_shared": 5372,
+            "rho_numerator": 0.53,
+            "rho_ratio": 0.253,
+            "delta_rho": -0.277,
+            "r2": 0.844
+          },
+          "pseudocount_1": {
+            "n_shared": 7158,
+            "rho_numerator": 0.663,
+            "rho_ratio": 0.151,
+            "delta_rho": -0.512,
+            "r2": 0.76
+          },
+          "pseudocount_half": {
+            "n_shared": 7158,
+            "rho_numerator": 0.663,
+            "rho_ratio": 0.15,
+            "delta_rho": -0.513,
+            "r2": 0.714
+          },
+          "counts_ge_10": {
+            "n_shared": 5087,
+            "rho_numerator": 0.493,
+            "rho_ratio": 0.273,
+            "delta_rho": -0.22,
+            "r2": 0.88
+          }
+        }
+      },
+      {
+        "dataset": "SARS-CoV-2 XBB.1.5 spike NIH P",
+        "condition": "250404-B09",
+        "file_A": "Lib1-250404-B09_0.48_prob_escape.csv",
+        "file_B": "Lib2-250404-B09_1.45_prob_escape.csv",
+        "depleted_A": 0.217,
+        "depleted_B": 0.252,
+        "depletion_gap": 0.035,
+        "treatments": {
+          "committed": {
+            "n_shared": 4792,
+            "rho_numerator": 0.491,
+            "rho_ratio": 0.332,
+            "delta_rho": -0.158,
+            "r2": 0.806
+          },
+          "variant_positive": {
+            "n_shared": 4828,
+            "rho_numerator": 0.499,
+            "rho_ratio": 0.326,
+            "delta_rho": -0.173,
+            "r2": 0.805
+          },
+          "pseudocount_1": {
+            "n_shared": 5181,
+            "rho_numerator": 0.561,
+            "rho_ratio": 0.297,
+            "delta_rho": -0.264,
+            "r2": 0.652
+          },
+          "pseudocount_half": {
+            "n_shared": 5181,
+            "rho_numerator": 0.561,
+            "rho_ratio": 0.296,
+            "delta_rho": -0.265,
+            "r2": 0.589
+          },
+          "counts_ge_10": {
+            "n_shared": 4725,
+            "rho_numerator": 0.478,
+            "rho_ratio": 0.338,
+            "delta_rho": -0.14,
+            "r2": 0.827
+          }
+        }
+      },
+      {
+        "dataset": "SARS-CoV-2 XBB.1.5 spike NIH P",
+        "condition": "250404-B12",
+        "file_A": "Lib1-250404-B12_0.84_prob_escape.csv",
+        "file_B": "Lib2-250404-B12_2.53_prob_escape.csv",
+        "depleted_A": 0.225,
+        "depleted_B": 0.236,
+        "depletion_gap": 0.011,
+        "treatments": {
+          "committed": {
+            "n_shared": 4804,
+            "rho_numerator": 0.49,
+            "rho_ratio": 0.346,
+            "delta_rho": -0.144,
+            "r2": 0.83
+          },
+          "variant_positive": {
+            "n_shared": 4843,
+            "rho_numerator": 0.499,
+            "rho_ratio": 0.348,
+            "delta_rho": -0.152,
+            "r2": 0.829
+          },
+          "pseudocount_1": {
+            "n_shared": 5193,
+            "rho_numerator": 0.567,
+            "rho_ratio": 0.299,
+            "delta_rho": -0.268,
+            "r2": 0.687
+          },
+          "pseudocount_half": {
+            "n_shared": 5193,
+            "rho_numerator": 0.567,
+            "rho_ratio": 0.298,
+            "delta_rho": -0.269,
+            "r2": 0.623
+          },
+          "counts_ge_10": {
+            "n_shared": 4712,
+            "rho_numerator": 0.476,
+            "rho_ratio": 0.364,
+            "delta_rho": -0.111,
+            "r2": 0.853
+          }
+        }
+      },
+      {
+        "dataset": "SARS-CoV-2 XBB.1.5 spike NIH P",
+        "condition": "250404-C09",
+        "file_A": "Lib1-250404-C09_0.43_prob_escape.csv",
+        "file_B": "Lib2-250404-C09_1.29_prob_escape.csv",
+        "depleted_A": 0.299,
+        "depleted_B": 0.236,
+        "depletion_gap": 0.064,
+        "treatments": {
+          "committed": {
+            "n_shared": 4726,
+            "rho_numerator": 0.5,
+            "rho_ratio": 0.394,
+            "delta_rho": -0.107,
+            "r2": 0.804
+          },
+          "variant_positive": {
+            "n_shared": 4766,
+            "rho_numerator": 0.51,
+            "rho_ratio": 0.385,
+            "delta_rho": -0.125,
+            "r2": 0.803
+          },
+          "pseudocount_1": {
+            "n_shared": 5170,
+            "rho_numerator": 0.581,
+            "rho_ratio": 0.336,
+            "delta_rho": -0.245,
+            "r2": 0.678
+          },
+          "pseudocount_half": {
+            "n_shared": 5170,
+            "rho_numerator": 0.581,
+            "rho_ratio": 0.332,
+            "delta_rho": -0.249,
+            "r2": 0.621
+          },
+          "counts_ge_10": {
+            "n_shared": 4583,
+            "rho_numerator": 0.478,
+            "rho_ratio": 0.406,
+            "delta_rho": -0.072,
+            "r2": 0.823
+          }
+        }
+      },
+      {
+        "dataset": "SARS-CoV-2 XBB.1.5 spike NIH P",
+        "condition": "250404-C12",
+        "file_A": "Lib1-250404-C12_1.48_prob_escape.csv",
+        "file_B": "Lib2-250404-C12_4.45_prob_escape.csv",
+        "depleted_A": 0.53,
+        "depleted_B": 0.678,
+        "depletion_gap": 0.148,
+        "treatments": {
+          "committed": {
+            "n_shared": 3071,
+            "rho_numerator": 0.335,
+            "rho_ratio": 0.408,
+            "delta_rho": 0.073,
+            "r2": 0.242
+          },
+          "variant_positive": {
+            "n_shared": 3095,
+            "rho_numerator": 0.339,
+            "rho_ratio": 0.448,
+            "delta_rho": 0.109,
+            "r2": 0.232
+          },
+          "pseudocount_1": {
+            "n_shared": 5123,
+            "rho_numerator": 0.419,
+            "rho_ratio": 0.248,
+            "delta_rho": -0.172,
+            "r2": 0.337
+          },
+          "pseudocount_half": {
+            "n_shared": 5123,
+            "rho_numerator": 0.419,
+            "rho_ratio": 0.248,
+            "delta_rho": -0.171,
+            "r2": 0.321
+          },
+          "counts_ge_10": {
+            "n_shared": 3042,
+            "rho_numerator": 0.344,
+            "rho_ratio": 0.458,
+            "delta_rho": 0.114,
+            "r2": 0.249
+          }
+        }
+      },
+      {
+        "dataset": "SARS-CoV-2 XBB.1.5 spike NIH P",
+        "condition": "250404-D09",
+        "file_A": "Lib1-250404-D09_0.68_prob_escape.csv",
+        "file_B": "Lib2-250404-D09_6.08_prob_escape.csv",
+        "depleted_A": 0.458,
+        "depleted_B": 0.834,
+        "depletion_gap": 0.377,
+        "treatments": {
+          "committed": {
+            "n_shared": 1965,
+            "rho_numerator": 0.186,
+            "rho_ratio": 0.283,
+            "delta_rho": 0.096,
+            "r2": 0.282
+          },
+          "variant_positive": {
+            "n_shared": 1992,
+            "rho_numerator": 0.187,
+            "rho_ratio": 0.316,
+            "delta_rho": 0.129,
+            "r2": 0.277
+          },
+          "pseudocount_1": {
+            "n_shared": 5122,
+            "rho_numerator": 0.244,
+            "rho_ratio": 0.117,
+            "delta_rho": -0.128,
+            "r2": 0.306
+          },
+          "pseudocount_half": {
+            "n_shared": 5122,
+            "rho_numerator": 0.244,
+            "rho_ratio": 0.119,
+            "delta_rho": -0.125,
+            "r2": 0.289
+          },
+          "counts_ge_10": {
+            "n_shared": 1871,
+            "rho_numerator": 0.192,
+            "rho_ratio": 0.313,
+            "delta_rho": 0.121,
+            "r2": 0.298
+          }
+        }
+      },
+      {
+        "dataset": "SARS-CoV-2 XBB.1.5 spike VRC m",
+        "condition": "240216-A18-448.1",
+        "file_A": "Lib1-240216-A18-448.1_11.312_prob_escape.csv",
+        "file_B": "Lib2-240216-A18-448.1_11.312_prob_escape.csv",
+        "depleted_A": 0.677,
+        "depleted_B": 0.69,
+        "depletion_gap": 0.013,
+        "treatments": {
+          "committed": {
+            "n_shared": 2576,
+            "rho_numerator": 0.108,
+            "rho_ratio": 0.133,
+            "delta_rho": 0.026,
+            "r2": 0.007
+          },
+          "variant_positive": {
+            "n_shared": 2611,
+            "rho_numerator": 0.111,
+            "rho_ratio": 0.15,
+            "delta_rho": 0.039,
+            "r2": 0.007
+          },
+          "pseudocount_1": {
+            "n_shared": 5135,
+            "rho_numerator": 0.171,
+            "rho_ratio": 0.166,
+            "delta_rho": -0.005,
+            "r2": 0.037
+          },
+          "pseudocount_half": {
+            "n_shared": 5135,
+            "rho_numerator": 0.171,
+            "rho_ratio": 0.154,
+            "delta_rho": -0.017,
+            "r2": 0.039
+          },
+          "counts_ge_10": {
+            "n_shared": 716,
+            "rho_numerator": 0.116,
+            "rho_ratio": 0.362,
+            "delta_rho": 0.246,
+            "r2": 0.004
+          }
+        }
+      },
+      {
+        "dataset": "SARS-CoV-2 XBB.1.5 spike VRC m",
+        "condition": "240216-A43-10.4",
+        "file_A": "Lib1-240216-A43-10.4_288_prob_escape.csv",
+        "file_B": "Lib2-240216-A43-10.4_288_prob_escape.csv",
+        "depleted_A": 0.679,
+        "depleted_B": 0.662,
+        "depletion_gap": 0.018,
+        "treatments": {
+          "committed": {
+            "n_shared": 2676,
+            "rho_numerator": 0.133,
+            "rho_ratio": 0.186,
+            "delta_rho": 0.053,
+            "r2": 0.007
+          },
+          "variant_positive": {
+            "n_shared": 2693,
+            "rho_numerator": 0.136,
+            "rho_ratio": 0.188,
+            "delta_rho": 0.052,
+            "r2": 0.007
+          },
+          "pseudocount_1": {
+            "n_shared": 5138,
+            "rho_numerator": 0.184,
+            "rho_ratio": 0.134,
+            "delta_rho": -0.051,
+            "r2": 0.106
+          },
+          "pseudocount_half": {
+            "n_shared": 5138,
+            "rho_numerator": 0.184,
+            "rho_ratio": 0.127,
+            "delta_rho": -0.058,
+            "r2": 0.107
+          },
+          "counts_ge_10": {
+            "n_shared": 1205,
+            "rho_numerator": 0.216,
+            "rho_ratio": 0.457,
+            "delta_rho": 0.241,
+            "r2": 0.018
+          }
+        }
+      },
+      {
+        "dataset": "SARS-CoV-2 XBB.1.5 spike VRC m",
+        "condition": "240216-F768-104_B2",
+        "file_A": "Lib1-240216-F768-104_B2_19.52_prob_escape.csv",
+        "file_B": "Lib2-240216-F768-104_B2_78.08_prob_escape.csv",
+        "depleted_A": 0.367,
+        "depleted_B": 0.423,
+        "depletion_gap": 0.056,
+        "treatments": {
+          "committed": {
+            "n_shared": 4285,
+            "rho_numerator": 0.367,
+            "rho_ratio": 0.309,
+            "delta_rho": -0.058,
+            "r2": 0.408
+          },
+          "variant_positive": {
+            "n_shared": 4317,
+            "rho_numerator": 0.375,
+            "rho_ratio": 0.303,
+            "delta_rho": -0.072,
+            "r2": 0.408
+          },
+          "pseudocount_1": {
+            "n_shared": 5166,
+            "rho_numerator": 0.464,
+            "rho_ratio": 0.199,
+            "delta_rho": -0.265,
+            "r2": 0.5
+          },
+          "pseudocount_half": {
+            "n_shared": 5166,
+            "rho_numerator": 0.464,
+            "rho_ratio": 0.195,
+            "delta_rho": -0.269,
+            "r2": 0.468
+          },
+          "counts_ge_10": {
+            "n_shared": 4089,
+            "rho_numerator": 0.329,
+            "rho_ratio": 0.305,
+            "delta_rho": -0.025,
+            "r2": 0.484
+          }
+        }
+      },
+      {
+        "dataset": "SARS-CoV-2 XBB.1.5 spike VRC m",
+        "condition": "240216-F769-E12",
+        "file_A": "Lib1-240216-F769-E12_3.648_prob_escape.csv",
+        "file_B": "Lib2-240216-F769-E12_3.648_prob_escape.csv",
+        "depleted_A": 0.49,
+        "depleted_B": 0.59,
+        "depletion_gap": 0.1,
+        "treatments": {
+          "committed": {
+            "n_shared": 3492,
+            "rho_numerator": 0.339,
+            "rho_ratio": 0.378,
+            "delta_rho": 0.039,
+            "r2": 0.138
+          },
+          "variant_positive": {
+            "n_shared": 3530,
+            "rho_numerator": 0.341,
+            "rho_ratio": 0.413,
+            "delta_rho": 0.072,
+            "r2": 0.134
+          },
+          "pseudocount_1": {
+            "n_shared": 5151,
+            "rho_numerator": 0.402,
+            "rho_ratio": 0.269,
+            "delta_rho": -0.132,
+            "r2": 0.272
+          },
+          "pseudocount_half": {
+            "n_shared": 5151,
+            "rho_numerator": 0.402,
+            "rho_ratio": 0.263,
+            "delta_rho": -0.139,
+            "r2": 0.259
+          },
+          "counts_ge_10": {
+            "n_shared": 2902,
+            "rho_numerator": 0.332,
+            "rho_ratio": 0.471,
+            "delta_rho": 0.139,
+            "r2": 0.149
+          }
+        }
+      },
+      {
+        "dataset": "LASV Josiah GP Scripps mABs",
+        "condition": "240720-S43720-1",
+        "file_A": "LibA-240720-S43720-1-1_prob_escape.csv",
+        "file_B": "LibB-240720-S43720-1-1_prob_escape.csv",
+        "depleted_A": 0.366,
+        "depleted_B": 0.426,
+        "depletion_gap": 0.06,
+        "treatments": {
+          "committed": {
+            "n_shared": 2741,
+            "rho_numerator": 0.303,
+            "rho_ratio": 0.383,
+            "delta_rho": 0.08,
+            "r2": 0.281
+          },
+          "variant_positive": {
+            "n_shared": 2747,
+            "rho_numerator": 0.305,
+            "rho_ratio": 0.386,
+            "delta_rho": 0.081,
+            "r2": 0.279
+          },
+          "pseudocount_1": {
+            "n_shared": 3711,
+            "rho_numerator": 0.259,
+            "rho_ratio": 0.287,
+            "delta_rho": 0.028,
+            "r2": 0.401
+          },
+          "pseudocount_half": {
+            "n_shared": 3711,
+            "rho_numerator": 0.259,
+            "rho_ratio": 0.278,
+            "delta_rho": 0.019,
+            "r2": 0.392
+          },
+          "counts_ge_10": {
+            "n_shared": 1899,
+            "rho_numerator": 0.342,
+            "rho_ratio": 0.679,
+            "delta_rho": 0.338,
+            "r2": 0.387
+          }
+        }
+      },
+      {
+        "dataset": "LASV Josiah GP Scripps mABs",
+        "condition": "240720-S43720-16",
+        "file_A": "LibA-240720-S43720-16-1_prob_escape.csv",
+        "file_B": "LibB-240720-S43720-16-1_prob_escape.csv",
+        "depleted_A": 0.335,
+        "depleted_B": 0.408,
+        "depletion_gap": 0.072,
+        "treatments": {
+          "committed": {
+            "n_shared": 2790,
+            "rho_numerator": 0.287,
+            "rho_ratio": 0.507,
+            "delta_rho": 0.22,
+            "r2": 0.283
+          },
+          "variant_positive": {
+            "n_shared": 2796,
+            "rho_numerator": 0.286,
+            "rho_ratio": 0.507,
+            "delta_rho": 0.221,
+            "r2": 0.28
+          },
+          "pseudocount_1": {
+            "n_shared": 3714,
+            "rho_numerator": 0.257,
+            "rho_ratio": 0.349,
+            "delta_rho": 0.092,
+            "r2": 0.403
+          },
+          "pseudocount_half": {
+            "n_shared": 3714,
+            "rho_numerator": 0.257,
+            "rho_ratio": 0.334,
+            "delta_rho": 0.077,
+            "r2": 0.388
+          },
+          "counts_ge_10": {
+            "n_shared": 2188,
+            "rho_numerator": 0.287,
+            "rho_ratio": 0.718,
+            "delta_rho": 0.43,
+            "r2": 0.401
+          }
+        }
+      },
+      {
+        "dataset": "LASV Josiah GP Scripps mABs",
+        "condition": "240720-S43720-4",
+        "file_A": "LibA-240720-S43720-4-1_prob_escape.csv",
+        "file_B": "LibB-240720-S43720-4-1_prob_escape.csv",
+        "depleted_A": 0.356,
+        "depleted_B": 0.41,
+        "depletion_gap": 0.054,
+        "treatments": {
+          "committed": {
+            "n_shared": 2759,
+            "rho_numerator": 0.275,
+            "rho_ratio": 0.51,
+            "delta_rho": 0.235,
+            "r2": 0.278
+          },
+          "variant_positive": {
+            "n_shared": 2766,
+            "rho_numerator": 0.276,
+            "rho_ratio": 0.509,
+            "delta_rho": 0.232,
+            "r2": 0.276
+          },
+          "pseudocount_1": {
+            "n_shared": 3709,
+            "rho_numerator": 0.248,
+            "rho_ratio": 0.344,
+            "delta_rho": 0.096,
+            "r2": 0.402
+          },
+          "pseudocount_half": {
+            "n_shared": 3709,
+            "rho_numerator": 0.248,
+            "rho_ratio": 0.329,
+            "delta_rho": 0.081,
+            "r2": 0.387
+          },
+          "counts_ge_10": {
+            "n_shared": 2217,
+            "rho_numerator": 0.284,
+            "rho_ratio": 0.717,
+            "delta_rho": 0.432,
+            "r2": 0.41
+          }
+        }
+      },
+      {
+        "dataset": "LASV Josiah GP Scripps mABs",
+        "condition": "240720-S43720-8",
+        "file_A": "LibA-240720-S43720-8-1_prob_escape.csv",
+        "file_B": "LibB-240720-S43720-8-1_prob_escape.csv",
+        "depleted_A": 0.427,
+        "depleted_B": 0.399,
+        "depletion_gap": 0.028,
+        "treatments": {
+          "committed": {
+            "n_shared": 2669,
+            "rho_numerator": 0.248,
+            "rho_ratio": 0.388,
+            "delta_rho": 0.139,
+            "r2": 0.246
+          },
+          "variant_positive": {
+            "n_shared": 2672,
+            "rho_numerator": 0.249,
+            "rho_ratio": 0.389,
+            "delta_rho": 0.14,
+            "r2": 0.243
+          },
+          "pseudocount_1": {
+            "n_shared": 3706,
+            "rho_numerator": 0.219,
+            "rho_ratio": 0.274,
+            "delta_rho": 0.055,
+            "r2": 0.383
+          },
+          "pseudocount_half": {
+            "n_shared": 3706,
+            "rho_numerator": 0.219,
+            "rho_ratio": 0.263,
+            "delta_rho": 0.044,
+            "r2": 0.376
+          },
+          "counts_ge_10": {
+            "n_shared": 1772,
+            "rho_numerator": 0.281,
+            "rho_ratio": 0.688,
+            "delta_rho": 0.407,
+            "r2": 0.337
+          }
+        }
+      },
+      {
+        "dataset": "Nipah Malaysia F",
+        "condition": "250415-NipahF-CHO-bEFNB3-12B2",
+        "file_A": "LibA-250415-NipahF-CHO-bEFNB3-12B2-2000_prob_escape.csv",
+        "file_B": "LibB-250415-NipahF-CHO-bEFNB3-12B2-2000_prob_escape.csv",
+        "depleted_A": 0.794,
+        "depleted_B": 0.503,
+        "depletion_gap": 0.291,
+        "treatments": {
+          "committed": {
+            "n_shared": 4598,
+            "rho_numerator": 0.271,
+            "rho_ratio": 0.299,
+            "delta_rho": 0.029,
+            "r2": 0.402
+          },
+          "variant_positive": {
+            "n_shared": 4665,
+            "rho_numerator": 0.269,
+            "rho_ratio": 0.135,
+            "delta_rho": -0.134,
+            "r2": 0.36
+          },
+          "pseudocount_1": {
+            "n_shared": 8302,
+            "rho_numerator": 0.293,
+            "rho_ratio": 0.072,
+            "delta_rho": -0.221,
+            "r2": 0.471
+          },
+          "pseudocount_half": {
+            "n_shared": 8302,
+            "rho_numerator": 0.293,
+            "rho_ratio": 0.072,
+            "delta_rho": -0.221,
+            "r2": 0.457
+          },
+          "counts_ge_10": {
+            "n_shared": 4549,
+            "rho_numerator": 0.276,
+            "rho_ratio": 0.139,
+            "delta_rho": -0.137,
+            "r2": 0.433
+          }
+        }
+      },
+      {
+        "dataset": "Nipah Malaysia F",
+        "condition": "250429-NipahF-CHO-bEFNB3-1F2",
+        "file_A": "LibA-250429-NipahF-CHO-bEFNB3-1F2-1100_prob_escape.csv",
+        "file_B": "LibB-250429-NipahF-CHO-bEFNB3-1F2-1500_prob_escape.csv",
+        "depleted_A": 0.344,
+        "depleted_B": 0.23,
+        "depletion_gap": 0.114,
+        "treatments": {
+          "committed": {
+            "n_shared": 7647,
+            "rho_numerator": 0.642,
+            "rho_ratio": 0.205,
+            "delta_rho": -0.437,
+            "r2": 0.833
+          },
+          "variant_positive": {
+            "n_shared": 7708,
+            "rho_numerator": 0.644,
+            "rho_ratio": 0.336,
+            "delta_rho": -0.308,
+            "r2": 0.823
+          },
+          "pseudocount_1": {
+            "n_shared": 8377,
+            "rho_numerator": 0.652,
+            "rho_ratio": 0.338,
+            "delta_rho": -0.314,
+            "r2": 0.796
+          },
+          "pseudocount_half": {
+            "n_shared": 8377,
+            "rho_numerator": 0.652,
+            "rho_ratio": 0.342,
+            "delta_rho": -0.31,
+            "r2": 0.763
+          },
+          "counts_ge_10": {
+            "n_shared": 7136,
+            "rho_numerator": 0.621,
+            "rho_ratio": 0.333,
+            "delta_rho": -0.288,
+            "r2": 0.855
+          }
+        }
+      },
+      {
+        "dataset": "Nipah Malaysia F",
+        "condition": "250605-NipahF-CHO-bEFNB3-1F2",
+        "file_A": "LibA-250605-NipahF-CHO-bEFNB3-1F2-1600_prob_escape.csv",
+        "file_B": "LibB-250605-NipahF-CHO-bEFNB3-1F2-1600_prob_escape.csv",
+        "depleted_A": 0.509,
+        "depleted_B": 0.432,
+        "depletion_gap": 0.077,
+        "treatments": {
+          "committed": {
+            "n_shared": 6608,
+            "rho_numerator": 0.594,
+            "rho_ratio": 0.303,
+            "delta_rho": -0.291,
+            "r2": 0.725
+          },
+          "variant_positive": {
+            "n_shared": 6624,
+            "rho_numerator": 0.594,
+            "rho_ratio": 0.438,
+            "delta_rho": -0.156,
+            "r2": 0.685
+          },
+          "pseudocount_1": {
+            "n_shared": 8414,
+            "rho_numerator": 0.647,
+            "rho_ratio": 0.469,
+            "delta_rho": -0.178,
+            "r2": 0.692
+          },
+          "pseudocount_half": {
+            "n_shared": 8414,
+            "rho_numerator": 0.647,
+            "rho_ratio": 0.469,
+            "delta_rho": -0.178,
+            "r2": 0.674
+          },
+          "counts_ge_10": {
+            "n_shared": 6562,
+            "rho_numerator": 0.592,
+            "rho_ratio": 0.44,
+            "delta_rho": -0.152,
+            "r2": 0.706
+          }
+        }
+      },
+      {
+        "dataset": "SARS-CoV-2 XBB.1.5 spike mAbs",
+        "condition": "230815-mAb-2E7_12.96_mediumACE2",
+        "file_A": "Lib1-230815-mAb-2E7_12.96_mediumACE2_prob_escape.csv",
+        "file_B": "Lib2-230815-mAb-2E7_12.96_mediumACE2_prob_escape.csv",
+        "depleted_A": 0.582,
+        "depleted_B": 0.513,
+        "depletion_gap": 0.069,
+        "treatments": {
+          "committed": {
+            "n_shared": 3494,
+            "rho_numerator": 0.281,
+            "rho_ratio": 0.224,
+            "delta_rho": -0.057,
+            "r2": 0.387
+          },
+          "variant_positive": {
+            "n_shared": 3567,
+            "rho_numerator": 0.289,
+            "rho_ratio": 0.242,
+            "delta_rho": -0.047,
+            "r2": 0.381
+          },
+          "pseudocount_1": {
+            "n_shared": 4674,
+            "rho_numerator": 0.357,
+            "rho_ratio": 0.184,
+            "delta_rho": -0.173,
+            "r2": 0.228
+          },
+          "pseudocount_half": {
+            "n_shared": 4674,
+            "rho_numerator": 0.357,
+            "rho_ratio": 0.183,
+            "delta_rho": -0.174,
+            "r2": 0.18
+          },
+          "counts_ge_10": {
+            "n_shared": 3355,
+            "rho_numerator": 0.273,
+            "rho_ratio": 0.263,
+            "delta_rho": -0.01,
+            "r2": 0.472
+          }
+        }
+      },
+      {
+        "dataset": "SARS-CoV-2 XBB.1.5 spike mAbs",
+        "condition": "230815-mAb-2E7_3.24_mediumACE2",
+        "file_A": "Lib1-230815-mAb-2E7_3.24_mediumACE2_prob_escape.csv",
+        "file_B": "Lib2-230815-mAb-2E7_3.24_mediumACE2_prob_escape.csv",
+        "depleted_A": 0.563,
+        "depleted_B": 0.502,
+        "depletion_gap": 0.06,
+        "treatments": {
+          "committed": {
+            "n_shared": 3576,
+            "rho_numerator": 0.272,
+            "rho_ratio": 0.231,
+            "delta_rho": -0.042,
+            "r2": 0.393
+          },
+          "variant_positive": {
+            "n_shared": 3641,
+            "rho_numerator": 0.28,
+            "rho_ratio": 0.238,
+            "delta_rho": -0.042,
+            "r2": 0.387
+          },
+          "pseudocount_1": {
+            "n_shared": 4668,
+            "rho_numerator": 0.371,
+            "rho_ratio": 0.185,
+            "delta_rho": -0.186,
+            "r2": 0.226
+          },
+          "pseudocount_half": {
+            "n_shared": 4668,
+            "rho_numerator": 0.371,
+            "rho_ratio": 0.184,
+            "delta_rho": -0.187,
+            "r2": 0.18
+          },
+          "counts_ge_10": {
+            "n_shared": 3470,
+            "rho_numerator": 0.268,
+            "rho_ratio": 0.252,
+            "delta_rho": -0.016,
+            "r2": 0.491
+          }
+        }
+      },
+      {
+        "dataset": "SARS-CoV-2 XBB.1.5 spike mAbs",
+        "condition": "230815-mAb-2E7_51.84_mediumACE2",
+        "file_A": "Lib1-230815-mAb-2E7_51.84_mediumACE2_prob_escape.csv",
+        "file_B": "Lib2-230815-mAb-2E7_51.84_mediumACE2_prob_escape.csv",
+        "depleted_A": 0.55,
+        "depleted_B": 0.51,
+        "depletion_gap": 0.04,
+        "treatments": {
+          "committed": {
+            "n_shared": 3601,
+            "rho_numerator": 0.307,
+            "rho_ratio": 0.221,
+            "delta_rho": -0.086,
+            "r2": 0.397
+          },
+          "variant_positive": {
+            "n_shared": 3678,
+            "rho_numerator": 0.319,
+            "rho_ratio": 0.244,
+            "delta_rho": -0.076,
+            "r2": 0.392
+          },
+          "pseudocount_1": {
+            "n_shared": 4675,
+            "rho_numerator": 0.38,
+            "rho_ratio": 0.186,
+            "delta_rho": -0.194,
+            "r2": 0.229
+          },
+          "pseudocount_half": {
+            "n_shared": 4675,
+            "rho_numerator": 0.38,
+            "rho_ratio": 0.185,
+            "delta_rho": -0.195,
+            "r2": 0.182
+          },
+          "counts_ge_10": {
+            "n_shared": 3492,
+            "rho_numerator": 0.31,
+            "rho_ratio": 0.263,
+            "delta_rho": -0.047,
+            "r2": 0.49
+          }
+        }
+      },
+      {
+        "dataset": "Nipah Malaysia RBP Minibinder",
+        "condition": "240723-CHO-C6-sol23-monomer",
+        "file_A": "LibA-240723-CHO-C6-sol23-monomer-250_prob_escape.csv",
+        "file_B": "LibB-240723-CHO-C6-sol23-monomer-250_prob_escape.csv",
+        "depleted_A": 0.75,
+        "depleted_B": 0.718,
+        "depletion_gap": 0.032,
+        "treatments": {
+          "committed": {
+            "n_shared": 5135,
+            "rho_numerator": 0.181,
+            "rho_ratio": 0.132,
+            "delta_rho": -0.049,
+            "r2": 0.14
+          },
+          "variant_positive": {
+            "n_shared": 5218,
+            "rho_numerator": 0.178,
+            "rho_ratio": 0.154,
+            "delta_rho": -0.024,
+            "r2": 0.114
+          },
+          "pseudocount_1": {
+            "n_shared": 9276,
+            "rho_numerator": 0.302,
+            "rho_ratio": 0.114,
+            "delta_rho": -0.188,
+            "r2": 0.347
+          },
+          "pseudocount_half": {
+            "n_shared": 9276,
+            "rho_numerator": 0.302,
+            "rho_ratio": 0.115,
+            "delta_rho": -0.187,
+            "r2": 0.346
+          },
+          "counts_ge_10": {
+            "n_shared": 2844,
+            "rho_numerator": 0.151,
+            "rho_ratio": 0.264,
+            "delta_rho": 0.113,
+            "r2": 0.157
+          }
+        }
+      },
+      {
+        "dataset": "SARS-CoV-2 XBB.1.5 RBD mAbs Kl",
+        "condition": "230705-antibody_A5",
+        "file_A": "Lib1-230705-antibody_A5_2.051684_prob_escape.csv",
+        "file_B": "Lib2-230705-antibody_A5_0.512921_prob_escape.csv",
+        "depleted_A": 0.729,
+        "depleted_B": 0.679,
+        "depletion_gap": 0.05,
+        "treatments": {
+          "committed": {
+            "n_shared": 1943,
+            "rho_numerator": 0.222,
+            "rho_ratio": 0.284,
+            "delta_rho": 0.063,
+            "r2": 0.148
+          },
+          "variant_positive": {
+            "n_shared": 1985,
+            "rho_numerator": 0.206,
+            "rho_ratio": 0.315,
+            "delta_rho": 0.109,
+            "r2": 0.143
+          },
+          "pseudocount_1": {
+            "n_shared": 3143,
+            "rho_numerator": 0.263,
+            "rho_ratio": 0.263,
+            "delta_rho": -0.0,
+            "r2": 0.153
+          },
+          "pseudocount_half": {
+            "n_shared": 3143,
+            "rho_numerator": 0.263,
+            "rho_ratio": 0.223,
+            "delta_rho": -0.04,
+            "r2": 0.131
+          },
+          "counts_ge_10": {
+            "n_shared": 1167,
+            "rho_numerator": 0.254,
+            "rho_ratio": 0.468,
+            "delta_rho": 0.214,
+            "r2": 0.207
+          }
+        }
+      },
+      {
+        "dataset": "SARS-CoV-2 XBB.1.5 RBD mAbs Kl",
+        "condition": "230705-antibody_E8",
+        "file_A": "Lib1-230705-antibody_E8_21.530736_prob_escape.csv",
+        "file_B": "Lib2-230705-antibody_E8_1.345671_prob_escape.csv",
+        "depleted_A": 0.714,
+        "depleted_B": 0.738,
+        "depletion_gap": 0.025,
+        "treatments": {
+          "committed": {
+            "n_shared": 1825,
+            "rho_numerator": 0.229,
+            "rho_ratio": 0.329,
+            "delta_rho": 0.1,
+            "r2": 0.069
+          },
+          "variant_positive": {
+            "n_shared": 1875,
+            "rho_numerator": 0.231,
+            "rho_ratio": 0.384,
+            "delta_rho": 0.153,
+            "r2": 0.065
+          },
+          "pseudocount_1": {
+            "n_shared": 3135,
+            "rho_numerator": 0.306,
+            "rho_ratio": 0.344,
+            "delta_rho": 0.038,
+            "r2": 0.082
+          },
+          "pseudocount_half": {
+            "n_shared": 3135,
+            "rho_numerator": 0.306,
+            "rho_ratio": 0.307,
+            "delta_rho": 0.002,
+            "r2": 0.068
+          },
+          "counts_ge_10": {
+            "n_shared": 1184,
+            "rho_numerator": 0.233,
+            "rho_ratio": 0.529,
+            "delta_rho": 0.296,
+            "r2": 0.119
+          }
+        }
+      },
+      {
+        "dataset": "SARS-CoV-2 XBB.1.5 spike Barne",
+        "condition": "240109-cocktailC952C1596",
+        "file_A": "Lib1-240109-cocktailC952C1596_300_prob_escape.csv",
+        "file_B": "Lib2-240109-cocktailC952C1596_300_prob_escape.csv",
+        "depleted_A": 0.36,
+        "depleted_B": 0.375,
+        "depletion_gap": 0.015,
+        "treatments": {
+          "committed": {
+            "n_shared": 4325,
+            "rho_numerator": 0.354,
+            "rho_ratio": 0.254,
+            "delta_rho": -0.1,
+            "r2": 0.4
+          },
+          "variant_positive": {
+            "n_shared": 4370,
+            "rho_numerator": 0.359,
+            "rho_ratio": 0.257,
+            "delta_rho": -0.103,
+            "r2": 0.398
+          },
+          "pseudocount_1": {
+            "n_shared": 5026,
+            "rho_numerator": 0.419,
+            "rho_ratio": 0.198,
+            "delta_rho": -0.221,
+            "r2": 0.371
+          },
+          "pseudocount_half": {
+            "n_shared": 5026,
+            "rho_numerator": 0.419,
+            "rho_ratio": 0.196,
+            "delta_rho": -0.222,
+            "r2": 0.33
+          },
+          "counts_ge_10": {
+            "n_shared": 4132,
+            "rho_numerator": 0.328,
+            "rho_ratio": 0.283,
+            "delta_rho": -0.045,
+            "r2": 0.526
+          }
+        }
+      },
+      {
+        "dataset": "SARS-CoV-2 XBB.1.5 spike Barne",
+        "condition": "240109-mAb-CoV-biRN-10",
+        "file_A": "Lib1-240109-mAb-CoV-biRN-10-1.5_prob_escape.csv",
+        "file_B": "Lib2-240109-mAb-CoV-biRN-10-1.5_prob_escape.csv",
+        "depleted_A": 0.496,
+        "depleted_B": 0.487,
+        "depletion_gap": 0.01,
+        "treatments": {
+          "committed": {
+            "n_shared": 3725,
+            "rho_numerator": 0.327,
+            "rho_ratio": 0.345,
+            "delta_rho": 0.017,
+            "r2": 0.08
+          },
+          "variant_positive": {
+            "n_shared": 3783,
+            "rho_numerator": 0.329,
+            "rho_ratio": 0.376,
+            "delta_rho": 0.046,
+            "r2": 0.077
+          },
+          "pseudocount_1": {
+            "n_shared": 5014,
+            "rho_numerator": 0.355,
+            "rho_ratio": 0.277,
+            "delta_rho": -0.078,
+            "r2": 0.14
+          },
+          "pseudocount_half": {
+            "n_shared": 5014,
+            "rho_numerator": 0.355,
+            "rho_ratio": 0.271,
+            "delta_rho": -0.084,
+            "r2": 0.124
+          },
+          "counts_ge_10": {
+            "n_shared": 3009,
+            "rho_numerator": 0.312,
+            "rho_ratio": 0.475,
+            "delta_rho": 0.163,
+            "r2": 0.181
+          }
+        }
+      },
+      {
+        "dataset": "Nipah Malaysia RBP mAb 8G3",
+        "condition": "240514-CHO-C6-8G3",
+        "file_A": "LibA-240514-CHO-C6-8G3-500_prob_escape.csv",
+        "file_B": "LibB-240514-CHO-C6-8G3-500_prob_escape.csv",
+        "depleted_A": 0.697,
+        "depleted_B": 0.54,
+        "depletion_gap": 0.157,
+        "treatments": {
+          "committed": {
+            "n_shared": 5792,
+            "rho_numerator": 0.24,
+            "rho_ratio": 0.205,
+            "delta_rho": -0.036,
+            "r2": 0.331
+          },
+          "variant_positive": {
+            "n_shared": 5950,
+            "rho_numerator": 0.261,
+            "rho_ratio": 0.235,
+            "delta_rho": -0.027,
+            "r2": 0.305
+          },
+          "pseudocount_1": {
+            "n_shared": 8783,
+            "rho_numerator": 0.421,
+            "rho_ratio": 0.193,
+            "delta_rho": -0.228,
+            "r2": 0.428
+          },
+          "pseudocount_half": {
+            "n_shared": 8783,
+            "rho_numerator": 0.421,
+            "rho_ratio": 0.193,
+            "delta_rho": -0.228,
+            "r2": 0.404
+          },
+          "counts_ge_10": {
+            "n_shared": 4767,
+            "rho_numerator": 0.179,
+            "rho_ratio": 0.3,
+            "delta_rho": 0.121,
+            "r2": 0.45
+          }
+        }
+      },
+      {
+        "dataset": "SARS-CoV-2 XBB.1.5 RBD mAB-52",
+        "condition": "240216-antibody_52",
+        "file_A": "Lib1-240216-antibody_52_5.3_prob_escape.csv",
+        "file_B": "Lib2-240216-antibody_52_5.3_prob_escape.csv",
+        "depleted_A": 0.85,
+        "depleted_B": 0.882,
+        "depletion_gap": 0.032,
+        "treatments": {
+          "committed": {
+            "n_shared": 1013,
+            "rho_numerator": 0.35,
+            "rho_ratio": 0.402,
+            "delta_rho": 0.053,
+            "r2": 0.035
+          },
+          "variant_positive": {
+            "n_shared": 1046,
+            "rho_numerator": 0.343,
+            "rho_ratio": 0.456,
+            "delta_rho": 0.113,
+            "r2": 0.041
+          },
+          "pseudocount_1": {
+            "n_shared": 3175,
+            "rho_numerator": 0.252,
+            "rho_ratio": 0.279,
+            "delta_rho": 0.027,
+            "r2": 0.007
+          },
+          "pseudocount_half": {
+            "n_shared": 3175,
+            "rho_numerator": 0.252,
+            "rho_ratio": 0.253,
+            "delta_rho": 0.002,
+            "r2": 0.005
+          },
+          "counts_ge_10": {
+            "n_shared": 415,
+            "rho_numerator": 0.51,
+            "rho_ratio": 0.792,
+            "delta_rho": 0.282,
+            "r2": 0.007
+          }
+        }
+      },
+      {
+        "dataset": "SARS-CoV-2 XBB.1.5 RBD SC27",
+        "condition": "230616-antibody_SC27",
+        "file_A": "Lib1-230616-antibody_SC27_143.2_prob_escape.csv",
+        "file_B": "Lib2-230616-antibody_SC27_35.8_prob_escape.csv",
+        "depleted_A": 0.581,
+        "depleted_B": 0.745,
+        "depletion_gap": 0.164,
+        "treatments": {
+          "committed": {
+            "n_shared": 2065,
+            "rho_numerator": 0.217,
+            "rho_ratio": 0.344,
+            "delta_rho": 0.127,
+            "r2": 0.002
+          },
+          "variant_positive": {
+            "n_shared": 2118,
+            "rho_numerator": 0.222,
+            "rho_ratio": 0.371,
+            "delta_rho": 0.149,
+            "r2": 0.003
+          },
+          "pseudocount_1": {
+            "n_shared": 3233,
+            "rho_numerator": 0.272,
+            "rho_ratio": 0.34,
+            "delta_rho": 0.068,
+            "r2": 0.029
+          },
+          "pseudocount_half": {
+            "n_shared": 3233,
+            "rho_numerator": 0.272,
+            "rho_ratio": 0.314,
+            "delta_rho": 0.042,
+            "r2": 0.026
+          },
+          "counts_ge_10": {
+            "n_shared": 1020,
+            "rho_numerator": 0.245,
+            "rho_ratio": 0.628,
+            "delta_rho": 0.383,
+            "r2": 0.028
+          }
+        }
+      }
+    ]
+  },
+  "aav2": {
+    "n_substitutions": 14649,
+    "frac_both_positive": 0.92,
+    "frac_denominator_zero": 0.004,
+    "frac_numerator_zero": 0.019,
+    "frac_both_zero": 0.0,
+    "treatments": {
+      "committed": {
+        "n": 13480,
+        "r2": 0.79,
+        "slope": 1.0507,
+        "var_removed_pct": 78.4,
+        "replicate_rho_numerator": 0.894,
+        "replicate_rho_ratio": 0.332
+      },
+      "pseudocount_1": {
+        "n": 14649,
+        "r2": 0.813,
+        "slope": 1.018,
+        "var_removed_pct": 80.7,
+        "replicate_rho_numerator": 0.908,
+        "replicate_rho_ratio": 0.336
+      }
+    }
+  },
+  "headline": {
+    "frac_not_both_positive_median": 0.422,
+    "crossing_r2_by_treatment": {
+      "committed": 0.38,
+      "variant_positive": 0.408,
+      "pseudocount_1": 0.277,
+      "pseudocount_half": 0.257,
+      "counts_ge_10": 0.558
+    },
+    "crossing_r2_span": [
+      0.257,
+      0.558
+    ],
+    "pooled_rho_span": [
+      -0.816,
+      -0.723
+    ],
+    "dataset_rho_span": [
+      -0.882,
+      -0.809
+    ],
+    "permutation_p_max": 0.0001,
+    "below_median_difference_span": [
+      -0.084,
+      0.248
+    ],
+    "above_median_difference_span": [
+      -0.319,
+      -0.165
+    ],
+    "n_treatments_below_median_difference_negative": 2,
+    "largest_r2_drop_under_pseudocount": {
+      "dataset": "RSV F",
+      "file": "RSV-F-LibB-250723-NirFab-1_prob_escape.csv",
+      "committed_r2": 0.719,
+      "pseudocount_r2": 0.244,
+      "median_count": 438.0
+    },
+    "largest_r2_rise_under_pseudocount": {
+      "dataset": "Rabies G",
+      "file": "A-240331-rescue_4-CR4098-2000-1_prob_escape.csv",
+      "committed_r2": 0.146,
+      "pseudocount_r2": 0.438,
+      "median_count": 3.0
+    }
+  },
+  "files_read_off_network": 0
+}

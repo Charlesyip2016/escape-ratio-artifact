@@ -1,0 +1,138 @@
+[
+  {
+    "antibody": "1A2-Fab",
+    "n": 4396,
+    "raw_ratio": 0.003,
+    "fitted": 0.092,
+    "numerator": 0.427,
+    "verdict": "partial"
+  },
+  {
+    "antibody": "1B6-Fab",
+    "n": 2400,
+    "raw_ratio": 0.358,
+    "fitted": 0.118,
+    "numerator": 0.326,
+    "verdict": "fitted no better"
+  },
+  {
+    "antibody": "Clesrovimab-Fab",
+    "n": 4291,
+    "raw_ratio": -0.028,
+    "fitted": 0.073,
+    "numerator": 0.397,
+    "verdict": "fitted recovers"
+  },
+  {
+    "antibody": "Clesrovimab-IgG",
+    "n": 6749,
+    "raw_ratio": 0.008,
+    "fitted": -0.008,
+    "numerator": 0.435,
+    "verdict": "fitted no better"
+  },
+  {
+    "antibody": "Nirsevimab-Fab",
+    "n": 5302,
+    "raw_ratio": 0.043,
+    "fitted": 0.151,
+    "numerator": 0.417,
+    "verdict": "fitted recovers"
+  },
+  {
+    "antibody": "Nirsevimab-IgG",
+    "n": 6227,
+    "raw_ratio": 0.016,
+    "fitted": 0.057,
+    "numerator": 0.525,
+    "verdict": "partial"
+  },
+  {
+    "antibody": "Palivizumab-Fab",
+    "n": 6405,
+    "raw_ratio": 0.018,
+    "fitted": 0.115,
+    "numerator": 0.437,
+    "verdict": "partial"
+  },
+  {
+    "antibody": "Palivizumab-IgG",
+    "n": 3800,
+    "raw_ratio": 0.257,
+    "fitted": 0.102,
+    "numerator": 0.349,
+    "verdict": "fitted no better"
+  },
+  {
+    "antibody": "RSM01-Fab",
+    "n": 5882,
+    "raw_ratio": 0.05,
+    "fitted": 0.194,
+    "numerator": 0.424,
+    "verdict": "fitted recovers"
+  },
+  {
+    "antibody": "RSM01-IgG",
+    "n": 3785,
+    "raw_ratio": 0.248,
+    "fitted": 0.111,
+    "numerator": 0.292,
+    "verdict": "fitted no better"
+  },
+  {
+    "antibody": "Suptavumab-Fab",
+    "n": 3200,
+    "raw_ratio": 0.112,
+    "fitted": 0.115,
+    "numerator": 0.301,
+    "verdict": "fitted no better"
+  },
+  {
+    "antibody": "Suptavumab-IgG",
+    "n": 5879,
+    "raw_ratio": 0.114,
+    "fitted": 0.133,
+    "numerator": 0.487,
+    "verdict": "fitted no better"
+  },
+  {
+    "antibody": "hSerum_1_hSera",
+    "n": 4740,
+    "raw_ratio": 0.06,
+    "fitted": 0.054,
+    "numerator": 0.388,
+    "verdict": "fitted no better"
+  },
+  {
+    "antibody": "hSerum_2_hSera",
+    "n": 5349,
+    "raw_ratio": 0.092,
+    "fitted": 0.114,
+    "numerator": 0.417,
+    "verdict": "fitted no better"
+  },
+  {
+    "antibody": "hSerum_3_hSera",
+    "n": 5809,
+    "raw_ratio": 0.081,
+    "fitted": 0.068,
+    "numerator": 0.442,
+    "verdict": "fitted no better"
+  },
+  {
+    "antibody": "hSerum_4_hSera",
+    "n": 2330,
+    "raw_ratio": 0.108,
+    "fitted": 0.137,
+    "numerator": 0.218,
+    "verdict": "fitted no better"
+  },
+  {
+    "antibody": "hSerum_5_hSera",
+    "n": 5163,
+    "raw_ratio": 0.119,
+    "fitted": 0.076,
+    "numerator": 0.411,
+    "verdict": "fitted no better"
+  }
+]

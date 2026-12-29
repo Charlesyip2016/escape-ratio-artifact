@@ -1,0 +1,5 @@
+estimator,replicate rho,confound rho,exposed positions
+ratio                    log A - log P,0.333,0.225,267
+ratio + real d           = log A - log F,0.786,0.160,267
+ratio + d shuffled,0.755,0.206,267
+"ratio + gaussian, matched variance",0.762,0.248,267

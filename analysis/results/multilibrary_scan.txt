@@ -1,0 +1,172 @@
+============================================================================================
+Which dms-vep datasets measure the same antibody in more than one library?
+============================================================================================
+
+repositories: 52
+
+[ 1/52] CHIKV-181-25-E-DMS                             files=  25 libraries=               shared=  0
+[ 2/52] 229E_spike_1984_DMS                            files=  84 libraries=               shared=  0
+[ 3/52] RSV_Long_F_DMS                                 files= 225 libraries=LibA,LibB      shared= 17  <-- MULTI-LIBRARY
+[ 4/52] LASV_Josiah_GP_DMS_Columbia_VRC_sera           files=  79 libraries=LibA,LibB      shared=  0
+[ 5/52] Tufted-duck-MHCII-DMS                          files=  10 libraries=Lib1,Lib2      shared=  1  <-- MULTI-LIBRARY
+[ 6/52] Flu-H7-Anhui13-MHCII-binding                   files=  24 libraries=               shared=  0
+[ 7/52] Flu-H5N1-American-Wigeon-2021-HA-tufted-duck   files=  24 libraries=Lib1,Lib2      shared=  2  <-- MULTI-LIBRARY
+[ 8/52] dms-vep-pipeline-3                             files=  21 libraries=LibA,LibB      shared=  0
+[ 9/52] LASV_Josiah_GP_DMS                             files= 104 libraries=LibA,LibB      shared= 27  <-- MULTI-LIBRARY
+[10/52] Nipah_Malaysia_RBP_Minibinder_DMS              files=   8 libraries=LibA,LibB      shared=  2  <-- MULTI-LIBRARY
+[11/52] RABV_Pasteur_G_DMS                             files=  84 libraries=               shared=  0
+[12/52] Flu_H3_Massachusetts2022_DMS                   files=  38 libraries=               shared=  0
+[13/52] Flu_H7_Anhui13_DMS                             files=  12 libraries=               shared=  0
+[14/52] Flu_H5N1_American-Wigeon_2021_HA_DMS_cattle_   files=  24 libraries=Lib1,Lib2      shared=  6  <-- MULTI-LIBRARY
+[15/52] Nipah_Malaysia_F_DMS                           files=  56 libraries=LibA,LibB      shared=  3  <-- MULTI-LIBRARY
+[16/52] SARS-CoV-2_Omicron_BA.2_spike_DMS_Crowe_mAbs   no prob_escape files
+[17/52] HIV_Envelope_BF520_DMS_04-A06                  files=  63 libraries=LibA,LibB      shared=  0
+[18/52] SARS-CoV-2_XBB.1.5_spike_DMS_NIH_Penn_mAbs     files=  25 libraries=Lib1,Lib2      shared=  5  <-- MULTI-LIBRARY
+[19/52] SARS-CoV-2_KP.3.1.1_spike_DMS                  files= 176 libraries=Lib1,Lib2      shared= 26  <-- MULTI-LIBRARY
+[20/52] Flu_H5_American-Wigeon_South-Carolina_2021-H   files= 306 libraries=Lib1,Lib2      shared= 46  <-- MULTI-LIBRARY
+[21/52] Nipah_Malaysia_RBP_DMS                         files=  90 libraries=LibA,LibB      shared=  0
+[22/52] Flu_H5_American-Wigeon_South-Carolina_2021-H   no prob_escape files
+[23/52] SARS-CoV-2_XBB.1.5_RBD_DMS_mAbs_Klein_Gruell   files=  12 libraries=Lib1,Lib2      shared=  2  <-- MULTI-LIBRARY
+[24/52] SARS-CoV-2_XBB.1.5_spike_DMS_mAbs              files=   6 libraries=Lib1,Lib2      shared=  3  <-- MULTI-LIBRARY
+[25/52] SARS-CoV-2_XBB.1.5_spike_DMS_VRC_A43-10.4      files=   4 libraries=Lib1,Lib2      shared=  1  <-- MULTI-LIBRARY
+[26/52] HIV_Envelope_BF520_DMS_3BNC117_10-1074         files=  19 libraries=               shared=  0
+[27/52] SARS-CoV-2_XBB.1.5_spike_DMS_VRC_mAbs          files=  16 libraries=Lib1,Lib2      shared=  4  <-- MULTI-LIBRARY
+[28/52] HIV_Envelope_TRO11_DMS_007                     files=  34 libraries=               shared=  0
+[29/52] HIV_Envelope_BF520_DMS_007                     files=  41 libraries=               shared=  0
+[30/52] SARS-CoV-2_XBB.1.5_RBD_DMS                     files=  50 libraries=Lib1,Lib2      shared= 17  <-- MULTI-LIBRARY
+[31/52] LASV_Josiah_GP_DMS_Scripps_mABs                files=  75 libraries=LibA,LibB      shared=  4  <-- MULTI-LIBRARY
+[32/52] dms-vep-pipeline                               no prob_escape files
+[33/52] SARS-CoV-2_Omicron_BA.1_spike_DMS_mAbs         files=  10 libraries=Lib            shared=  0
+[34/52] SARS-CoV-2_Omicron_BA.2_spike_DMS              no prob_escape files
+[35/52] SARS-CoV-2_Delta_spike_DMS_REGN10933           no prob_escape files
+[36/52] SARS-CoV-2_XBB.1.5_spike_DMS                   files=  94 libraries=Lib1,Lib2      shared= 40  <-- MULTI-LIBRARY
+[37/52] HIV_Envelope_TRO11_DMS_3BNC117_10-1074         files=  29 libraries=               shared=  0
+[38/52] Nipah_Malaysia_RBP_DMS_mAb_8G3                 files=   6 libraries=LibA,LibB      shared=  1  <-- MULTI-LIBRARY
+[39/52] SARS-CoV-2_XBB.1.5_spike_DMS_infant_sera       files=  82 libraries=Lib1,Lib2      shared= 14  <-- MULTI-LIBRARY
+[40/52] SARS-CoV-2_Omicron_BA.1_spike_DMS_COV2-2130    no prob_escape files
+[41/52] SARS-CoV-2_XBB.1.5_RBD_DMS_mAB-52              files=   4 libraries=Lib1,Lib2      shared=  1  <-- MULTI-LIBRARY
+[42/52] dms-vep.github.io                              no prob_escape files
+[43/52] flu_h3_hk19_dms                                no prob_escape files
+[44/52] SARS-CoV-2_Omicron_BA.2_spike_DMS_sera_and_m   no prob_escape files
+[45/52] SARS-CoV-2_Omicron_BA.2_spike_DMS_COV2-2130    no prob_escape files
+[46/52] SARS-CoV-2_XBB.1.5_spike_DMS_Barnes_mAbs       files=  12 libraries=Lib1,Lib2      shared=  2  <-- MULTI-LIBRARY
+[47/52] SARS-CoV-2_XBB.1.5_RBD_DMS_SC27                files=   6 libraries=Lib1,Lib2      shared=  1  <-- MULTI-LIBRARY
+[48/52] SARS-CoV-2_Omicron_BA.2_spike_ACE2_binding     files=  10 libraries=Lib1,Lib2      shared=  0
+[49/52] SARS-CoV-2_Omicron_BA.1_spike_DMS_12-19        no prob_escape files
+[50/52] spike_library_design                           no prob_escape files
+[51/52] HIV_Envelope_BF520_DMS_CD4bs_sera              no prob_escape files
+[52/52] SARS-CoV-2_Omicron_BA.1_spike_DMS_C68.59       no prob_escape files
+
+============================================================================================
+22 dataset(s) measure the same condition in two or more libraries:
+
+  Flu_H5_American-Wigeon_South-Carolina_2021-H5N1_DMS
+    libraries Lib1, Lib2;  46 shared conditions
+      e.g. 230613-sera-1-05
+      e.g. 230630-sera-1-01
+      e.g. 230630-sera-1-02
+      e.g. 230630-sera-1-03
+  SARS-CoV-2_XBB.1.5_spike_DMS
+    libraries Lib1, Lib2;  40 shared conditions
+      e.g. 230614-monomeric_ACE2
+      e.g. 230720-sera-493C_0.045_highACE2
+      e.g. 230720-sera-493C_0.091_highACE2
+      e.g. 230720-sera-493C_0.16_highACE2
+  LASV_Josiah_GP_DMS
+    libraries LibA, LibB;  27 shared conditions
+      e.g. 220706-377H-1.25
+      e.g. 220706-377H-20
+      e.g. 220706-377H-5
+      e.g. 220706-89F-20
+  SARS-CoV-2_KP.3.1.1_spike_DMS
+    libraries Lib1, Lib2;  26 shared conditions
+      e.g. 250301-monomeric_ACE2
+      e.g. 250302-sera-087C_CS
+      e.g. 250302-sera-087C_SR
+      e.g. 250302-sera-404C_CS
+  RSV_Long_F_DMS
+    libraries LibA, LibB;  17 shared conditions
+      e.g. RSV-F--1A2-Fab
+      e.g. RSV-F--1B6-Fab
+      e.g. RSV-F--Cles
+      e.g. RSV-F--ClesFab
+  SARS-CoV-2_XBB.1.5_RBD_DMS
+    libraries Lib1, Lib2;  17 shared conditions
+      e.g. 230613-antibody-dimeric-ACE2
+      e.g. 230615-antibody-monomeric-ACE2
+      e.g. 230815-sera-343C_0.013_mediumACE2
+      e.g. 230815-sera-343C_0.052_mediumACE2
+  SARS-CoV-2_XBB.1.5_spike_DMS_infant_sera
+    libraries Lib1, Lib2;  14 shared conditions
+      e.g. 230614-monomeric_ACE2
+      e.g. 240321-399
+      e.g. 240321-400
+      e.g. 240801-infant-1-born2022_exposure1
+  Flu_H5N1_American-Wigeon_2021_HA_DMS_cattle_Penn_sera
+    libraries Lib1, Lib2;  6 shared conditions
+      e.g. 230822-pH
+      e.g. 231002-pH
+      e.g. 250625-cattle-1100
+      e.g. 250625-cattle-1188
+  SARS-CoV-2_XBB.1.5_spike_DMS_NIH_Penn_mAbs
+    libraries Lib1, Lib2;  5 shared conditions
+      e.g. 250404-B09
+      e.g. 250404-B12
+      e.g. 250404-C09
+      e.g. 250404-C12
+  SARS-CoV-2_XBB.1.5_spike_DMS_VRC_mAbs
+    libraries Lib1, Lib2;  4 shared conditions
+      e.g. 240216-A18-448.1
+      e.g. 240216-A43-10.4
+      e.g. 240216-F768-104_B2
+      e.g. 240216-F769-E12
+  LASV_Josiah_GP_DMS_Scripps_mABs
+    libraries LibA, LibB;  4 shared conditions
+      e.g. 240720-S43720-1
+      e.g. 240720-S43720-16
+      e.g. 240720-S43720-4
+      e.g. 240720-S43720-8
+  Nipah_Malaysia_F_DMS
+    libraries LibA, LibB;  3 shared conditions
+      e.g. 250415-NipahF-CHO-bEFNB3-12B2
+      e.g. 250429-NipahF-CHO-bEFNB3-1F2
+      e.g. 250605-NipahF-CHO-bEFNB3-1F2
+  SARS-CoV-2_XBB.1.5_spike_DMS_mAbs
+    libraries Lib1, Lib2;  3 shared conditions
+      e.g. 230815-mAb-2E7_12.96_mediumACE2
+      e.g. 230815-mAb-2E7_3.24_mediumACE2
+      e.g. 230815-mAb-2E7_51.84_mediumACE2
+  Flu-H5N1-American-Wigeon-2021-HA-tufted-duck-MHCII-DMS
+    libraries Lib1, Lib2;  2 shared conditions
+      e.g. 251218-duck_MHCII
+      e.g. 260107-duck_MHCII
+  Nipah_Malaysia_RBP_Minibinder_DMS
+    libraries LibA, LibB;  2 shared conditions
+      e.g. 240723-CHO-C6-sol23-monomer
+      e.g. 240723-CHO-C6-sol23-oligomer
+  SARS-CoV-2_XBB.1.5_RBD_DMS_mAbs_Klein_Gruell
+    libraries Lib1, Lib2;  2 shared conditions
+      e.g. 230705-antibody_A5
+      e.g. 230705-antibody_E8
+  SARS-CoV-2_XBB.1.5_spike_DMS_Barnes_mAbs
+    libraries Lib1, Lib2;  2 shared conditions
+      e.g. 240109-cocktailC952C1596
+      e.g. 240109-mAb-CoV-biRN-10
+  Tufted-duck-MHCII-DMS
+    libraries Lib1, Lib2;  1 shared conditions
+      e.g. 260529-H5
+  SARS-CoV-2_XBB.1.5_spike_DMS_VRC_A43-10.4
+    libraries Lib1, Lib2;  1 shared conditions
+      e.g. 240216-A43-10.4
+  Nipah_Malaysia_RBP_DMS_mAb_8G3
+    libraries LibA, LibB;  1 shared conditions
+      e.g. 240514-CHO-C6-8G3
+  SARS-CoV-2_XBB.1.5_RBD_DMS_mAB-52
+    libraries Lib1, Lib2;  1 shared conditions
+      e.g. 240216-antibody_52
+  SARS-CoV-2_XBB.1.5_RBD_DMS_SC27
+    libraries Lib1, Lib2;  1 shared conditions
+      e.g. 230616-antibody_SC27
+
+  Next: run the replicate test against the top hit, matching selection
+  strength between its libraries the way replicate_test.py does.

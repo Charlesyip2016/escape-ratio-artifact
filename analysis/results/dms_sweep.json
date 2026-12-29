@@ -1,0 +1,650 @@
+[
+  {
+    "label": "RSV F",
+    "repo": "dms-vep/RSV_Long_F_DMS",
+    "selection": "results/antibody_escape/by_selection/RSV-F-LibB-250723-NirFab",
+    "curve": [
+      {
+        "n": 30098,
+        "r2": 0.745,
+        "slope": 0.854,
+        "spearman": 0.857,
+        "var_removed_pct": 72.3,
+        "median_antibody_count": 320.0,
+        "fraction_antibody_zero": 0.451,
+        "name_hint": 2.0,
+        "file": "results/antibody_escape/by_selection/RSV-F-LibB-250723-NirFab/RSV-F-LibB-250723-NirFab-2_prob_escape.csv"
+      },
+      {
+        "n": 27815,
+        "r2": 0.719,
+        "slope": 0.801,
+        "spearman": 0.844,
+        "var_removed_pct": 67.4,
+        "median_antibody_count": 438.0,
+        "fraction_antibody_zero": 0.507,
+        "name_hint": 1.0,
+        "file": "results/antibody_escape/by_selection/RSV-F-LibB-250723-NirFab/RSV-F-LibB-250723-NirFab-1_prob_escape.csv"
+      },
+      {
+        "n": 9523,
+        "r2": 0.076,
+        "slope": 0.275,
+        "spearman": 0.392,
+        "var_removed_pct": -45.2,
+        "median_antibody_count": 663.0,
+        "fraction_antibody_zero": 0.84,
+        "name_hint": 3.0,
+        "file": "results/antibody_escape/by_selection/RSV-F-LibB-250723-NirFab/RSV-F-LibB-250723-NirFab-3_prob_escape.csv"
+      },
+      {
+        "n": 5185,
+        "r2": 0.006,
+        "slope": -0.12,
+        "spearman": 0.018,
+        "var_removed_pct": -53.2,
+        "median_antibody_count": 1145.0,
+        "fraction_antibody_zero": 0.911,
+        "name_hint": 5.0,
+        "file": "results/antibody_escape/by_selection/RSV-F-LibB-250723-NirFab/RSV-F-LibB-250723-NirFab-5_prob_escape.csv"
+      },
+      {
+        "n": 4499,
+        "r2": 0.016,
+        "slope": -0.198,
+        "spearman": -0.035,
+        "var_removed_pct": -56.6,
+        "median_antibody_count": 1097.0,
+        "fraction_antibody_zero": 0.922,
+        "name_hint": 6.0,
+        "file": "results/antibody_escape/by_selection/RSV-F-LibB-250723-NirFab/RSV-F-LibB-250723-NirFab-6_prob_escape.csv"
+      }
+    ]
+  },
+  {
+    "label": "SARS-CoV-2 XBB.1.5 spike",
+    "repo": "dms-vep/SARS-CoV-2_XBB.1.5_spike_DMS",
+    "selection": "results/ACE2_binding/by_selection/Lib1-230614-monomeric_ACE2",
+    "curve": [
+      {
+        "n": 57958,
+        "r2": 0.716,
+        "slope": 0.842,
+        "spearman": 0.893,
+        "var_removed_pct": 69.1,
+        "median_antibody_count": 116.0,
+        "fraction_antibody_zero": 0.248,
+        "name_hint": 2.88,
+        "file": "results/ACE2_binding/by_selection/Lib1-230614-monomeric_ACE2/Lib1-230614-monomeric_ACE2_2.88_prob_escape.csv"
+      },
+      {
+        "n": 53548,
+        "r2": 0.526,
+        "slope": 0.73,
+        "spearman": 0.782,
+        "var_removed_pct": 45.4,
+        "median_antibody_count": 107.0,
+        "fraction_antibody_zero": 0.312,
+        "name_hint": 8.63,
+        "file": "results/ACE2_binding/by_selection/Lib1-230614-monomeric_ACE2/Lib1-230614-monomeric_ACE2_8.63_prob_escape.csv"
+      },
+      {
+        "n": 30602,
+        "r2": 0.019,
+        "slope": 0.206,
+        "spearman": 0.213,
+        "var_removed_pct": -25.8,
+        "median_antibody_count": 79.0,
+        "fraction_antibody_zero": 0.605,
+        "name_hint": 25.9,
+        "file": "results/ACE2_binding/by_selection/Lib1-230614-monomeric_ACE2/Lib1-230614-monomeric_ACE2_25.9_prob_escape.csv"
+      },
+      {
+        "n": 17739,
+        "r2": 0.019,
+        "slope": -0.251,
+        "spearman": -0.094,
+        "var_removed_pct": -45.9,
+        "median_antibody_count": 3.0,
+        "fraction_antibody_zero": 0.767,
+        "name_hint": 77.7,
+        "file": "results/ACE2_binding/by_selection/Lib1-230614-monomeric_ACE2/Lib1-230614-monomeric_ACE2_77.7_prob_escape.csv"
+      },
+      {
+        "n": 15518,
+        "r2": 0.037,
+        "slope": -0.336,
+        "spearman": -0.096,
+        "var_removed_pct": -54.8,
+        "median_antibody_count": 1.0,
+        "fraction_antibody_zero": 0.796,
+        "name_hint": 233.0,
+        "file": "results/ACE2_binding/by_selection/Lib1-230614-monomeric_ACE2/Lib1-230614-monomeric_ACE2_233_prob_escape.csv"
+      }
+    ]
+  },
+  {
+    "label": "SARS-CoV-2 Omicron BA.2 spike",
+    "repo": "dms-vep/SARS-CoV-2_Omicron_BA.2_spike_DMS",
+    "error": "no data"
+  },
+  {
+    "label": "SARS-CoV-2 Delta spike",
+    "repo": "dms-vep/SARS-CoV-2_Delta_spike_DMS_REGN10933",
+    "error": "no data"
+  },
+  {
+    "label": "HIV Env TRO11",
+    "repo": "dms-vep/HIV_Envelope_TRO11_DMS_007",
+    "selection": "results/antibody_escape/by_selection/A-240223-rescue_6-PGT121-1",
+    "curve": [
+      {
+        "n": 56365,
+        "r2": 0.26,
+        "slope": 0.553,
+        "spearman": 0.646,
+        "var_removed_pct": 9.1,
+        "median_antibody_count": 270.0,
+        "fraction_antibody_zero": 0.303,
+        "name_hint": 1.0,
+        "file": "results/antibody_escape/by_selection/A-240223-rescue_6-PGT121-1/A-240223-rescue_6_PGT121-3-1_prob_escape.csv"
+      },
+      {
+        "n": 55927,
+        "r2": 0.028,
+        "slope": 0.171,
+        "spearman": 0.351,
+        "var_removed_pct": -62.9,
+        "median_antibody_count": 6.0,
+        "fraction_antibody_zero": 0.308,
+        "name_hint": 1.0,
+        "file": "results/antibody_escape/by_selection/A-240223-rescue_6-PGT121-1/A-240223-rescue_6_PGT121-24-1_prob_escape.csv"
+      },
+      {
+        "n": 55512,
+        "r2": 0.064,
+        "slope": 0.266,
+        "spearman": 0.404,
+        "var_removed_pct": -42.2,
+        "median_antibody_count": 7.0,
+        "fraction_antibody_zero": 0.312,
+        "name_hint": 1.0,
+        "file": "results/antibody_escape/by_selection/A-240223-rescue_6-PGT121-1/A-240223-rescue_6_PGT121-6-1_prob_escape.csv"
+      },
+      {
+        "n": 54854,
+        "r2": 0.031,
+        "slope": 0.178,
+        "spearman": 0.378,
+        "var_removed_pct": -62.4,
+        "median_antibody_count": 5.0,
+        "fraction_antibody_zero": 0.322,
+        "name_hint": 1.0,
+        "file": "results/antibody_escape/by_selection/A-240223-rescue_6-PGT121-1/A-240223-rescue_6_PGT121-12-1_prob_escape.csv"
+      }
+    ]
+  },
+  {
+    "label": "HIV Env BF520 (04-A06)",
+    "repo": "dms-vep/HIV_Envelope_BF520_DMS_04-A06",
+    "selection": "results/antibody_escape/by_selection/A-230223-rescue_5-04-A06-1",
+    "curve": [
+      {
+        "n": 34588,
+        "r2": 0.007,
+        "slope": 0.092,
+        "spearman": 0.197,
+        "var_removed_pct": -67.3,
+        "median_antibody_count": 170.5,
+        "fraction_antibody_zero": 0.169,
+        "name_hint": 1.0,
+        "file": "results/antibody_escape/by_selection/A-230223-rescue_5-04-A06-1/A-230223-rescue_5-04-A06-5.0-1_prob_escape.csv"
+      },
+      {
+        "n": 34408,
+        "r2": 0.002,
+        "slope": 0.047,
+        "spearman": 0.16,
+        "var_removed_pct": -73.8,
+        "median_antibody_count": 156.5,
+        "fraction_antibody_zero": 0.176,
+        "name_hint": 1.0,
+        "file": "results/antibody_escape/by_selection/A-230223-rescue_5-04-A06-1/A-230223-rescue_5-04-A06-10.0-1_prob_escape.csv"
+      },
+      {
+        "n": 34341,
+        "r2": 0.005,
+        "slope": 0.084,
+        "spearman": 0.228,
+        "var_removed_pct": -64.6,
+        "median_antibody_count": 17.0,
+        "fraction_antibody_zero": 0.179,
+        "name_hint": 1.0,
+        "file": "results/antibody_escape/by_selection/A-230223-rescue_5-04-A06-1/A-230223-rescue_5-04-A06-20.0-1_prob_escape.csv"
+      },
+      {
+        "n": 34155,
+        "r2": 0.006,
+        "slope": 0.086,
+        "spearman": 0.246,
+        "var_removed_pct": -65.3,
+        "median_antibody_count": 14.0,
+        "fraction_antibody_zero": 0.186,
+        "name_hint": 1.0,
+        "file": "results/antibody_escape/by_selection/A-230223-rescue_5-04-A06-1/A-230223-rescue_5-04-A06-40.0-1_prob_escape.csv"
+      },
+      {
+        "n": 34109,
+        "r2": 0.545,
+        "slope": 0.764,
+        "spearman": 0.835,
+        "var_removed_pct": 49.3,
+        "median_antibody_count": 319.0,
+        "fraction_antibody_zero": 0.187,
+        "name_hint": 1.0,
+        "file": "results/antibody_escape/by_selection/A-230223-rescue_5-04-A06-1/A-230223-rescue_5-04-A06-1.0-1_prob_escape.csv"
+      }
+    ]
+  },
+  {
+    "label": "Influenza H3 (Massachusetts 2022)",
+    "repo": "dms-vep/Flu_H3_Massachusetts2022_DMS",
+    "selection": "results/stability/by_selection/LibA-240928-pH",
+    "curve": [
+      {
+        "n": 38928,
+        "r2": 0.405,
+        "slope": 0.397,
+        "spearman": 0.698,
+        "var_removed_pct": -52.9,
+        "median_antibody_count": 143.0,
+        "fraction_antibody_zero": 0.36,
+        "name_hint": 5.7,
+        "file": "results/stability/by_selection/LibA-240928-pH/A-240928-pH-5.7_prob_escape.csv"
+      },
+      {
+        "n": 39957,
+        "r2": 0.711,
+        "slope": 0.754,
+        "spearman": 0.887,
+        "var_removed_pct": 63.5,
+        "median_antibody_count": 198.0,
+        "fraction_antibody_zero": 0.361,
+        "name_hint": 5.9,
+        "file": "results/stability/by_selection/LibA-240928-pH/A-240928-pH-5.9_prob_escape.csv"
+      },
+      {
+        "n": 39137,
+        "r2": 0.773,
+        "slope": 0.877,
+        "spearman": 0.91,
+        "var_removed_pct": 75.8,
+        "median_antibody_count": 201.0,
+        "fraction_antibody_zero": 0.379,
+        "name_hint": 6.1,
+        "file": "results/stability/by_selection/LibA-240928-pH/A-240928-pH-6.1_prob_escape.csv"
+      },
+      {
+        "n": 25472,
+        "r2": 0.028,
+        "slope": 0.091,
+        "spearman": 0.251,
+        "var_removed_pct": -271.2,
+        "median_antibody_count": 226.0,
+        "fraction_antibody_zero": 0.58,
+        "name_hint": 5.5,
+        "file": "results/stability/by_selection/LibA-240928-pH/A-240928-pH-5.5_prob_escape.csv"
+      },
+      {
+        "n": 21627,
+        "r2": 0.01,
+        "slope": 0.054,
+        "spearman": 0.206,
+        "var_removed_pct": -299.9,
+        "median_antibody_count": 189.0,
+        "fraction_antibody_zero": 0.644,
+        "name_hint": 5.3,
+        "file": "results/stability/by_selection/LibA-240928-pH/A-240928-pH-5.3_prob_escape.csv"
+      }
+    ]
+  },
+  {
+    "label": "Influenza H7 (Anhui 2013)",
+    "repo": "dms-vep/Flu_H7_Anhui13_DMS",
+    "selection": "results/antibody_escape/by_selection/A-251009-H7-mix-1A8",
+    "curve": [
+      {
+        "n": 22868,
+        "r2": 0.659,
+        "slope": 0.758,
+        "spearman": 0.848,
+        "var_removed_pct": 59.2,
+        "median_antibody_count": 644.0,
+        "fraction_antibody_zero": 0.292,
+        "name_hint": 251009.0,
+        "file": "results/antibody_escape/by_selection/A-251009-H7-mix-1A8/A-251009-H7-mix-1A8-IC99_prob_escape.csv"
+      },
+      {
+        "n": 10083,
+        "r2": 0.001,
+        "slope": 0.031,
+        "spearman": 0.117,
+        "var_removed_pct": -59.1,
+        "median_antibody_count": 1252.0,
+        "fraction_antibody_zero": 0.673,
+        "name_hint": 251009.0,
+        "file": "results/antibody_escape/by_selection/A-251009-H7-mix-1A8/A-251009-H7-mix-1A8-IC99x12_prob_escape.csv"
+      },
+      {
+        "n": 10032,
+        "r2": 0.005,
+        "slope": 0.08,
+        "spearman": 0.151,
+        "var_removed_pct": -65.5,
+        "median_antibody_count": 742.0,
+        "fraction_antibody_zero": 0.678,
+        "name_hint": 251009.0,
+        "file": "results/antibody_escape/by_selection/A-251009-H7-mix-1A8/A-251009-H7-mix-1A8-IC99x3_prob_escape.csv"
+      }
+    ]
+  },
+  {
+    "label": "Lassa GP",
+    "repo": "dms-vep/LASV_Josiah_GP_DMS",
+    "selection": "results/antibody_escape/by_selection/LibA-220601-377H-1",
+    "curve": [
+      {
+        "n": 31193,
+        "r2": 0.08,
+        "slope": 0.3,
+        "spearman": 0.368,
+        "var_removed_pct": -35.3,
+        "median_antibody_count": 10.0,
+        "fraction_antibody_zero": 0.211,
+        "name_hint": 1.0,
+        "file": "results/antibody_escape/by_selection/LibA-220601-377H-1/LibA-220601-377H-5-1_prob_escape.csv"
+      },
+      {
+        "n": 30948,
+        "r2": 0.138,
+        "slope": 0.267,
+        "spearman": 0.496,
+        "var_removed_pct": -90.4,
+        "median_antibody_count": 7.0,
+        "fraction_antibody_zero": 0.221,
+        "name_hint": 1.0,
+        "file": "results/antibody_escape/by_selection/LibA-220601-377H-1/LibA-220601-377H-1.25-1_prob_escape.csv"
+      },
+      {
+        "n": 30712,
+        "r2": 0.086,
+        "slope": 0.302,
+        "spearman": 0.398,
+        "var_removed_pct": -37.5,
+        "median_antibody_count": 8.0,
+        "fraction_antibody_zero": 0.226,
+        "name_hint": 1.0,
+        "file": "results/antibody_escape/by_selection/LibA-220601-377H-1/LibA-220601-377H-2.5-1_prob_escape.csv"
+      },
+      {
+        "n": 30326,
+        "r2": 0.075,
+        "slope": 0.296,
+        "spearman": 0.323,
+        "var_removed_pct": -34.7,
+        "median_antibody_count": 12.0,
+        "fraction_antibody_zero": 0.239,
+        "name_hint": 1.0,
+        "file": "results/antibody_escape/by_selection/LibA-220601-377H-1/LibA-220601-377H-10-1_prob_escape.csv"
+      }
+    ]
+  },
+  {
+    "label": "Nipah RBP",
+    "repo": "dms-vep/Nipah_Malaysia_RBP_DMS",
+    "selection": "results/receptor_affinity/by_selection/LibA-230825-bEFNB3-dimeric",
+    "curve": [
+      {
+        "n": 61949,
+        "r2": 0.848,
+        "slope": 0.937,
+        "spearman": 0.952,
+        "var_removed_pct": 84.4,
+        "median_antibody_count": 141.0,
+        "fraction_antibody_zero": 0.162,
+        "name_hint": 0.05,
+        "file": "results/receptor_affinity/by_selection/LibA-230825-bEFNB3-dimeric/LibA-230825-CHO-C6-EFNB3-dimeric-0.05_prob_escape.csv"
+      },
+      {
+        "n": 61047,
+        "r2": 0.848,
+        "slope": 0.923,
+        "spearman": 0.95,
+        "var_removed_pct": 84.2,
+        "median_antibody_count": 105.0,
+        "fraction_antibody_zero": 0.181,
+        "name_hint": 0.2,
+        "file": "results/receptor_affinity/by_selection/LibA-230825-bEFNB3-dimeric/LibA-230825-CHO-C6-EFNB3-dimeric-0.2_prob_escape.csv"
+      },
+      {
+        "n": 59996,
+        "r2": 0.836,
+        "slope": 0.905,
+        "spearman": 0.943,
+        "var_removed_pct": 82.7,
+        "median_antibody_count": 85.0,
+        "fraction_antibody_zero": 0.199,
+        "name_hint": 0.5,
+        "file": "results/receptor_affinity/by_selection/LibA-230825-bEFNB3-dimeric/LibA-230825-CHO-C6-EFNB3-dimeric-0.5_prob_escape.csv"
+      },
+      {
+        "n": 54326,
+        "r2": 0.674,
+        "slope": 0.873,
+        "spearman": 0.889,
+        "var_removed_pct": 65.9,
+        "median_antibody_count": 134.0,
+        "fraction_antibody_zero": 0.284,
+        "name_hint": 2.0,
+        "file": "results/receptor_affinity/by_selection/LibA-230825-bEFNB3-dimeric/LibA-230825-CHO-C6-EFNB3-dimeric-2.0_prob_escape.csv"
+      },
+      {
+        "n": 37618,
+        "r2": 0.272,
+        "slope": 0.869,
+        "spearman": 0.623,
+        "var_removed_pct": 26.6,
+        "median_antibody_count": 3.0,
+        "fraction_antibody_zero": 0.51,
+        "name_hint": 5.0,
+        "file": "results/receptor_affinity/by_selection/LibA-230825-bEFNB3-dimeric/LibA-230825-CHO-C6-EFNB3-dimeric-5.0_prob_escape.csv"
+      }
+    ]
+  },
+  {
+    "label": "Rabies G",
+    "repo": "dms-vep/RABV_Pasteur_G_DMS",
+    "selection": "results/antibody_escape/by_selection/LibA-240331-CR57",
+    "curve": [
+      {
+        "n": 47858,
+        "r2": 0.65,
+        "slope": 0.861,
+        "spearman": 0.882,
+        "var_removed_pct": 63.3,
+        "median_antibody_count": 88.0,
+        "fraction_antibody_zero": 0.411,
+        "name_hint": 1.0,
+        "file": "results/antibody_escape/by_selection/LibA-240331-CR57/A-240331-rescue_4-CR4098-400-1_prob_escape.csv"
+      },
+      {
+        "n": 38175,
+        "r2": 0.104,
+        "slope": 0.329,
+        "spearman": 0.641,
+        "var_removed_pct": -33.1,
+        "median_antibody_count": 3.0,
+        "fraction_antibody_zero": 0.539,
+        "name_hint": 1.0,
+        "file": "results/antibody_escape/by_selection/LibA-240331-CR57/A-240331-rescue_4-CR4098-40000-1_prob_escape.csv"
+      },
+      {
+        "n": 36959,
+        "r2": 0.146,
+        "slope": 0.609,
+        "spearman": 0.551,
+        "var_removed_pct": 8.6,
+        "median_antibody_count": 3.0,
+        "fraction_antibody_zero": 0.553,
+        "name_hint": 1.0,
+        "file": "results/antibody_escape/by_selection/LibA-240331-CR57/A-240331-rescue_4-CR4098-2000-1_prob_escape.csv"
+      },
+      {
+        "n": 35637,
+        "r2": 0.071,
+        "slope": 0.252,
+        "spearman": 0.581,
+        "var_removed_pct": -55.2,
+        "median_antibody_count": 3.0,
+        "fraction_antibody_zero": 0.57,
+        "name_hint": 1.0,
+        "file": "results/antibody_escape/by_selection/LibA-240331-CR57/A-240331-rescue_4-CR4098-20000-1_prob_escape.csv"
+      },
+      {
+        "n": 34453,
+        "r2": 0.047,
+        "slope": 0.241,
+        "spearman": 0.579,
+        "var_removed_pct": -42.2,
+        "median_antibody_count": 2.0,
+        "fraction_antibody_zero": 0.585,
+        "name_hint": 1.0,
+        "file": "results/antibody_escape/by_selection/LibA-240331-CR57/A-240331-rescue_4-CR4098-8000-1_prob_escape.csv"
+      }
+    ]
+  },
+  {
+    "label": "Chikungunya E",
+    "repo": "dms-vep/CHIKV-181-25-E-DMS",
+    "selection": "results/receptor_affinity/by_selection/E_A-250128-mouse-Mxra8",
+    "curve": [
+      {
+        "n": 72992,
+        "r2": 0.773,
+        "slope": 0.82,
+        "spearman": 0.92,
+        "var_removed_pct": 73.6,
+        "median_antibody_count": 351.0,
+        "fraction_antibody_zero": 0.402,
+        "name_hint": 1.0,
+        "file": "results/receptor_affinity/by_selection/E_A-250128-mouse-Mxra8/E_A-250128-293T_Mxra8-sMxra8-IC95-1_prob_escape.csv"
+      },
+      {
+        "n": 70664,
+        "r2": 0.713,
+        "slope": 0.774,
+        "spearman": 0.885,
+        "var_removed_pct": 65.2,
+        "median_antibody_count": 490.0,
+        "fraction_antibody_zero": 0.428,
+        "name_hint": 1.0,
+        "file": "results/receptor_affinity/by_selection/E_A-250128-mouse-Mxra8/E_A-250128-293T_Mxra8-sMxra8-IC99-1_prob_escape.csv"
+      },
+      {
+        "n": 68423,
+        "r2": 0.662,
+        "slope": 0.723,
+        "spearman": 0.852,
+        "var_removed_pct": 56.5,
+        "median_antibody_count": 425.0,
+        "fraction_antibody_zero": 0.452,
+        "name_hint": 1.0,
+        "file": "results/receptor_affinity/by_selection/E_A-250128-mouse-Mxra8/E_A-250128-293T_Mxra8-sMxra8-3IC99-1_prob_escape.csv"
+      },
+      {
+        "n": 65006,
+        "r2": 0.44,
+        "slope": 0.743,
+        "spearman": 0.792,
+        "var_removed_pct": 38.8,
+        "median_antibody_count": 424.0,
+        "fraction_antibody_zero": 0.484,
+        "name_hint": 1.0,
+        "file": "results/receptor_affinity/by_selection/E_A-250128-mouse-Mxra8/E_A-250128-293T_Mxra8-sMxra8-9IC99-1_prob_escape.csv"
+      },
+      {
+        "n": 56526,
+        "r2": 0.248,
+        "slope": 0.68,
+        "spearman": 0.679,
+        "var_removed_pct": 19.3,
+        "median_antibody_count": 465.0,
+        "fraction_antibody_zero": 0.557,
+        "name_hint": 1.0,
+        "file": "results/receptor_affinity/by_selection/E_A-250128-mouse-Mxra8/E_A-250128-293T_Mxra8-sMxra8-27IC99-1_prob_escape.csv"
+      }
+    ]
+  },
+  {
+    "label": "Human 229E spike",
+    "repo": "dms-vep/229E_spike_1984_DMS",
+    "selection": "results/antibody_escape/by_selection/FS_A-85_3-sera",
+    "curve": [
+      {
+        "n": 72078,
+        "r2": 0.873,
+        "slope": 0.941,
+        "spearman": 0.967,
+        "var_removed_pct": 87.0,
+        "median_antibody_count": 317.0,
+        "fraction_antibody_zero": 0.2,
+        "name_hint": 3.0,
+        "file": "results/antibody_escape/by_selection/FS_A-85_3-sera/FS_B-250623-85_3-IC99_prob_escape.csv"
+      },
+      {
+        "n": 69755,
+        "r2": 0.911,
+        "slope": 0.991,
+        "spearman": 0.977,
+        "var_removed_pct": 91.1,
+        "median_antibody_count": 235.0,
+        "fraction_antibody_zero": 0.209,
+        "name_hint": 3.0,
+        "file": "results/antibody_escape/by_selection/FS_A-85_3-sera/FS_A-250520-85_3-2IC99_prob_escape.csv"
+      },
+      {
+        "n": 69823,
+        "r2": 0.864,
+        "slope": 0.937,
+        "spearman": 0.962,
+        "var_removed_pct": 86.0,
+        "median_antibody_count": 322.0,
+        "fraction_antibody_zero": 0.236,
+        "name_hint": 3.0,
+        "file": "results/antibody_escape/by_selection/FS_A-85_3-sera/FS_B-250623-85_3-2IC99_prob_escape.csv"
+      },
+      {
+        "n": 66723,
+        "r2": 0.856,
+        "slope": 0.891,
+        "spearman": 0.952,
+        "var_removed_pct": 84.3,
+        "median_antibody_count": 239.0,
+        "fraction_antibody_zero": 0.248,
+        "name_hint": 3.0,
+        "file": "results/antibody_escape/by_selection/FS_A-85_3-sera/FS_A-250520-85_3-8IC99_prob_escape.csv"
+      },
+      {
+        "n": 66160,
+        "r2": 0.798,
+        "slope": 0.876,
+        "spearman": 0.931,
+        "var_removed_pct": 78.3,
+        "median_antibody_count": 325.0,
+        "fraction_antibody_zero": 0.287,
+        "name_hint": 3.0,
+        "file": "results/antibody_escape/by_selection/FS_A-85_3-sera/FS_B-250623-85_3-10IC99_prob_escape.csv"
+      }
+    ]
+  }
+]

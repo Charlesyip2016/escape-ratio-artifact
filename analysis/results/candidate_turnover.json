@@ -1,0 +1,596 @@
+[
+  {
+    "dataset": "Flu H5 American-Wigeon South",
+    "file": "Lib1-230613-sera-1-05-0.000445_prob_escape.csv",
+    "variants": 11167,
+    "beta": 0.954,
+    "shared_numerator": 0,
+    "shared_exponent": 24,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "Flu H5 American-Wigeon South",
+    "file": "Lib1-250504-H5-FMLMI-foldon-mouse-2_0.03_prob_escape.csv",
+    "variants": 12024,
+    "beta": 0.82,
+    "shared_numerator": 0,
+    "shared_exponent": 24,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "Flu H5 American-Wigeon South",
+    "file": "Lib2-231002-pH-5.7_prob_escape.csv",
+    "variants": 9808,
+    "beta": 0.783,
+    "shared_numerator": 0,
+    "shared_exponent": 10,
+    "shared_filtered": 1
+  },
+  {
+    "dataset": "SARS-CoV-2 XBB.1.5 spike",
+    "file": "Lib1-230614-monomeric_ACE2_2.88_prob_escape.csv",
+    "variants": 32417,
+    "beta": 0.852,
+    "shared_numerator": 0,
+    "shared_exponent": 24,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "SARS-CoV-2 XBB.1.5 spike",
+    "file": "Lib1-230815-sera-497C_0.016_mediumACE2_prob_escape.csv",
+    "variants": 24812,
+    "beta": 0.787,
+    "shared_numerator": 0,
+    "shared_exponent": 24,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "SARS-CoV-2 XBB.1.5 spike",
+    "file": "Lib2-230815-sera-505C_0.253_mediumACE2_prob_escape.csv",
+    "variants": 6425,
+    "beta": -0.146,
+    "shared_numerator": 0,
+    "shared_exponent": 0,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "LASV Josiah GP",
+    "file": "LibA-220601-377H-1.25-1_prob_escape.csv",
+    "variants": 23488,
+    "beta": 0.318,
+    "shared_numerator": 0,
+    "shared_exponent": 8,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "LASV Josiah GP",
+    "file": "LibA-230819-121F-2.5-1_prob_escape.csv",
+    "variants": 17332,
+    "beta": 0.328,
+    "shared_numerator": 0,
+    "shared_exponent": 0,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "LASV Josiah GP",
+    "file": "LibB-230819-372D-2.75-1_prob_escape.csv",
+    "variants": 18984,
+    "beta": 0.143,
+    "shared_numerator": 0,
+    "shared_exponent": 1,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "SARS-CoV-2 KP.3.1.1 spike",
+    "file": "Lib1-250301-monomeric_ACE2_111.7_prob_escape.csv",
+    "variants": 16819,
+    "beta": 0.603,
+    "shared_numerator": 0,
+    "shared_exponent": 3,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "SARS-CoV-2 KP.3.1.1 spike",
+    "file": "Lib1-250531-VYD222_900_prob_escape.csv",
+    "variants": 8115,
+    "beta": 0.387,
+    "shared_numerator": 0,
+    "shared_exponent": 0,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "SARS-CoV-2 KP.3.1.1 spike",
+    "file": "Lib2-250625-507C_CS_0.13_prob_escape.csv",
+    "variants": 11680,
+    "beta": 0.711,
+    "shared_numerator": 0,
+    "shared_exponent": 18,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "RSV Long F",
+    "file": "RSV-F-LibA-250402-Nir-104_prob_escape.csv",
+    "variants": 12327,
+    "beta": 0.83,
+    "shared_numerator": 0,
+    "shared_exponent": 24,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "RSV Long F",
+    "file": "RSV-F-LibB-250530-Nir-1_prob_escape.csv",
+    "variants": 18574,
+    "beta": 0.887,
+    "shared_numerator": 0,
+    "shared_exponent": 24,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "RSV Long F",
+    "file": "RSV-F-LibB-260505-1B6-Fab-4_prob_escape.csv",
+    "variants": 5659,
+    "beta": 0.188,
+    "shared_numerator": 0,
+    "shared_exponent": 1,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "SARS-CoV-2 XBB.1.5 RBD",
+    "file": "Lib1-230613-antibody-dimeric-ACE2-0.21_prob_escape.csv",
+    "variants": 20840,
+    "beta": 0.838,
+    "shared_numerator": 0,
+    "shared_exponent": 23,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "SARS-CoV-2 XBB.1.5 RBD",
+    "file": "Lib1-230815-sera-493C_0.091_mediumACE2_prob_escape.csv",
+    "variants": 4977,
+    "beta": -0.057,
+    "shared_numerator": 0,
+    "shared_exponent": 0,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "SARS-CoV-2 XBB.1.5 RBD",
+    "file": "Lib2-230815-sera-503C_0.136_mediumACE2_prob_escape.csv",
+    "variants": 5236,
+    "beta": -0.151,
+    "shared_numerator": 0,
+    "shared_exponent": 0,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "SARS-CoV-2 XBB.1.5 spike inf",
+    "file": "Lib1-230614-monomeric_ACE2_2.88_prob_escape.csv",
+    "variants": 32417,
+    "beta": 0.852,
+    "shared_numerator": 0,
+    "shared_exponent": 24,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "SARS-CoV-2 XBB.1.5 spike inf",
+    "file": "Lib1-241004-child-2-born2021_0.053_prob_escape.csv",
+    "variants": 38239,
+    "beta": 0.933,
+    "shared_numerator": 0,
+    "shared_exponent": 24,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "SARS-CoV-2 XBB.1.5 spike inf",
+    "file": "Lib2-241004-child-3-born2021_1.333_prob_escape.csv",
+    "variants": 25192,
+    "beta": 0.446,
+    "shared_numerator": 0,
+    "shared_exponent": 2,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "Flu H5N1 American-Wigeon 202",
+    "file": "Lib1-250625-cattle-1100-0.03_prob_escape.csv",
+    "variants": 12928,
+    "beta": 0.919,
+    "shared_numerator": 0,
+    "shared_exponent": 25,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "Flu H5N1 American-Wigeon 202",
+    "file": "Lib2-250625-cattle-247-0.19_prob_escape.csv",
+    "variants": 12212,
+    "beta": 0.909,
+    "shared_numerator": 0,
+    "shared_exponent": 22,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "Flu H5N1 American-Wigeon 202",
+    "file": "Lib2-231002-pH-5.7_prob_escape.csv",
+    "variants": 9808,
+    "beta": 0.783,
+    "shared_numerator": 0,
+    "shared_exponent": 10,
+    "shared_filtered": 1
+  },
+  {
+    "dataset": "SARS-CoV-2 XBB.1.5 spike NIH",
+    "file": "Lib1-250404-B09_0.16_prob_escape.csv",
+    "variants": 36402,
+    "beta": 0.931,
+    "shared_numerator": 0,
+    "shared_exponent": 22,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "SARS-CoV-2 XBB.1.5 spike NIH",
+    "file": "Lib1-250404-D09_0.68_prob_escape.csv",
+    "variants": 25617,
+    "beta": 0.693,
+    "shared_numerator": 0,
+    "shared_exponent": 18,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "SARS-CoV-2 XBB.1.5 spike NIH",
+    "file": "Lib2-250404-D09_6.08_prob_escape.csv",
+    "variants": 8739,
+    "beta": 0.091,
+    "shared_numerator": 0,
+    "shared_exponent": 0,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "SARS-CoV-2 XBB.1.5 spike VRC",
+    "file": "Lib1-240216-A18-448.1_11.312_prob_escape.csv",
+    "variants": 16866,
+    "beta": -0.038,
+    "shared_numerator": 0,
+    "shared_exponent": 0,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "SARS-CoV-2 XBB.1.5 spike VRC",
+    "file": "Lib2-240216-A18-448.1_11.312_prob_escape.csv",
+    "variants": 15236,
+    "beta": -0.173,
+    "shared_numerator": 0,
+    "shared_exponent": 0,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "SARS-CoV-2 XBB.1.5 spike VRC",
+    "file": "Lib2-240216-F769-E12_3.648_prob_escape.csv",
+    "variants": 19444,
+    "beta": 0.354,
+    "shared_numerator": 0,
+    "shared_exponent": 0,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "LASV Josiah GP Scripps mABs",
+    "file": "LibA-240507-S43711-1.5-1_prob_escape.csv",
+    "variants": 18300,
+    "beta": 0.474,
+    "shared_numerator": 0,
+    "shared_exponent": 16,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "LASV Josiah GP Scripps mABs",
+    "file": "LibA-250409-S43752-16-1_prob_escape.csv",
+    "variants": 6136,
+    "beta": 0.775,
+    "shared_numerator": 0,
+    "shared_exponent": 24,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "LASV Josiah GP Scripps mABs",
+    "file": "LibB-240720-S43720-8-1_prob_escape.csv",
+    "variants": 24933,
+    "beta": 0.726,
+    "shared_numerator": 0,
+    "shared_exponent": 11,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "Nipah Malaysia F",
+    "file": "LibA-250310-NipahF-CHO-bEFNB3-1A9-1000_prob_escape.csv",
+    "variants": 2876,
+    "beta": 0.446,
+    "shared_numerator": 0,
+    "shared_exponent": 11,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "Nipah Malaysia F",
+    "file": "LibA-250605-NipahF-CHO-bEFNB3-1F2-1600_prob_escape.csv",
+    "variants": 10455,
+    "beta": 0.802,
+    "shared_numerator": 0,
+    "shared_exponent": 17,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "Nipah Malaysia F",
+    "file": "LibB-250605-NipahF-CHO-bEFNB3-1F2-700_prob_escape.csv",
+    "variants": 16738,
+    "beta": 1.015,
+    "shared_numerator": 0,
+    "shared_exponent": 25,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "SARS-CoV-2 XBB.1.5 spike mAb",
+    "file": "Lib1-230815-mAb-2E7_12.96_mediumACE2_prob_escape.csv",
+    "variants": 18681,
+    "beta": 0.602,
+    "shared_numerator": 0,
+    "shared_exponent": 21,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "SARS-CoV-2 XBB.1.5 spike mAb",
+    "file": "Lib1-230815-mAb-2E7_51.84_mediumACE2_prob_escape.csv",
+    "variants": 19814,
+    "beta": 0.643,
+    "shared_numerator": 0,
+    "shared_exponent": 24,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "SARS-CoV-2 XBB.1.5 spike mAb",
+    "file": "Lib2-230815-mAb-2E7_51.84_mediumACE2_prob_escape.csv",
+    "variants": 20323,
+    "beta": 0.639,
+    "shared_numerator": 0,
+    "shared_exponent": 22,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "Flu-H5N1-American-Wigeon-202",
+    "file": "Lib1-251218-duck_MHCII_006_prob_escape.csv",
+    "variants": 15800,
+    "beta": 0.975,
+    "shared_numerator": 0,
+    "shared_exponent": 24,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "Flu-H5N1-American-Wigeon-202",
+    "file": "Lib2-251218-duck_MHCII_006_prob_escape.csv",
+    "variants": 15540,
+    "beta": 0.964,
+    "shared_numerator": 0,
+    "shared_exponent": 22,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "Flu-H5N1-American-Wigeon-202",
+    "file": "Lib2-260107-duck_MHCII_4_prob_escape.csv",
+    "variants": 14702,
+    "beta": 0.971,
+    "shared_numerator": 0,
+    "shared_exponent": 25,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "Nipah Malaysia RBP Minibinde",
+    "file": "LibA-240723-CHO-C6-sol23-monomer-100_prob_escape.csv",
+    "variants": 17984,
+    "beta": 0.87,
+    "shared_numerator": 0,
+    "shared_exponent": 24,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "Nipah Malaysia RBP Minibinde",
+    "file": "LibB-240723-CHO-C6-sol23-monomer-100_prob_escape.csv",
+    "variants": 17223,
+    "beta": 0.854,
+    "shared_numerator": 0,
+    "shared_exponent": 24,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "Nipah Malaysia RBP Minibinde",
+    "file": "LibB-240723-CHO-C6-sol23-oligomer-75_prob_escape.csv",
+    "variants": 15738,
+    "beta": 0.831,
+    "shared_numerator": 0,
+    "shared_exponent": 24,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "SARS-CoV-2 XBB.1.5 RBD mAbs ",
+    "file": "Lib1-230705-antibody_A5_0.512921_prob_escape.csv",
+    "variants": 14321,
+    "beta": 0.509,
+    "shared_numerator": 0,
+    "shared_exponent": 19,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "SARS-CoV-2 XBB.1.5 RBD mAbs ",
+    "file": "Lib2-230705-antibody_A5_0.512921_prob_escape.csv",
+    "variants": 13484,
+    "beta": 0.524,
+    "shared_numerator": 0,
+    "shared_exponent": 17,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "SARS-CoV-2 XBB.1.5 RBD mAbs ",
+    "file": "Lib2-230705-antibody_E8_5.382684_prob_escape.csv",
+    "variants": 8294,
+    "beta": 0.046,
+    "shared_numerator": 0,
+    "shared_exponent": 0,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "SARS-CoV-2 XBB.1.5 spike Bar",
+    "file": "Lib1-240109-cocktailC952C1596_100_prob_escape.csv",
+    "variants": 30567,
+    "beta": 0.679,
+    "shared_numerator": 0,
+    "shared_exponent": 23,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "SARS-CoV-2 XBB.1.5 spike Bar",
+    "file": "Lib2-240109-cocktailC952C1596_100_prob_escape.csv",
+    "variants": 29094,
+    "beta": 0.714,
+    "shared_numerator": 0,
+    "shared_exponent": 21,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "SARS-CoV-2 XBB.1.5 spike Bar",
+    "file": "Lib2-240109-mAb-CoV-biRN-10-8.8_prob_escape.csv",
+    "variants": 20980,
+    "beta": 0.09,
+    "shared_numerator": 0,
+    "shared_exponent": 0,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "Tufted-duck-MHCII-DMS",
+    "file": "Lib1-260529-H5_16.12_prob_escape.csv",
+    "variants": 25301,
+    "beta": 0.959,
+    "shared_numerator": 0,
+    "shared_exponent": 24,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "Tufted-duck-MHCII-DMS",
+    "file": "Lib1-260529-H5_80.58_prob_escape.csv",
+    "variants": 24896,
+    "beta": 0.948,
+    "shared_numerator": 0,
+    "shared_exponent": 25,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "Tufted-duck-MHCII-DMS",
+    "file": "Lib2-260529-H5_80.58_prob_escape.csv",
+    "variants": 26984,
+    "beta": 0.947,
+    "shared_numerator": 0,
+    "shared_exponent": 24,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "SARS-CoV-2 XBB.1.5 spike VRC",
+    "file": "Lib1-240216-A43-10.4_288_prob_escape.csv",
+    "variants": 16759,
+    "beta": 0.142,
+    "shared_numerator": 0,
+    "shared_exponent": 0,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "SARS-CoV-2 XBB.1.5 spike VRC",
+    "file": "Lib2-240216-A43-10.4_288_prob_escape.csv",
+    "variants": 16509,
+    "beta": 0.134,
+    "shared_numerator": 0,
+    "shared_exponent": 0,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "SARS-CoV-2 XBB.1.5 spike VRC",
+    "file": "Lib2-240216-A43-10.4_72_prob_escape.csv",
+    "variants": 22305,
+    "beta": 0.578,
+    "shared_numerator": 0,
+    "shared_exponent": 10,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "Nipah Malaysia RBP mAb 8G3",
+    "file": "LibA-240514-CHO-C6-8G3-1200_prob_escape.csv",
+    "variants": 7524,
+    "beta": 0.074,
+    "shared_numerator": 0,
+    "shared_exponent": 0,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "Nipah Malaysia RBP mAb 8G3",
+    "file": "LibA-240514-CHO-C6-8G3-700_prob_escape.csv",
+    "variants": 8590,
+    "beta": 0.697,
+    "shared_numerator": 0,
+    "shared_exponent": 23,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "Nipah Malaysia RBP mAb 8G3",
+    "file": "LibB-240514-CHO-C6-8G3-700_prob_escape.csv",
+    "variants": 10310,
+    "beta": 0.892,
+    "shared_numerator": 0,
+    "shared_exponent": 24,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "SARS-CoV-2 XBB.1.5 RBD mAB-5",
+    "file": "Lib1-240216-antibody_52_21.3_prob_escape.csv",
+    "variants": 6640,
+    "beta": -0.182,
+    "shared_numerator": 0,
+    "shared_exponent": 0,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "SARS-CoV-2 XBB.1.5 RBD mAB-5",
+    "file": "Lib2-240216-antibody_52_21.3_prob_escape.csv",
+    "variants": 5037,
+    "beta": -0.368,
+    "shared_numerator": 0,
+    "shared_exponent": 0,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "SARS-CoV-2 XBB.1.5 RBD mAB-5",
+    "file": "Lib2-240216-antibody_52_5.3_prob_escape.csv",
+    "variants": 5990,
+    "beta": -0.267,
+    "shared_numerator": 0,
+    "shared_exponent": 0,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "SARS-CoV-2 XBB.1.5 RBD SC27",
+    "file": "Lib1-230616-antibody_SC27_143.2_prob_escape.csv",
+    "variants": 15534,
+    "beta": -0.022,
+    "shared_numerator": 0,
+    "shared_exponent": 0,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "SARS-CoV-2 XBB.1.5 RBD SC27",
+    "file": "Lib1-230616-antibody_SC27_8.95_prob_escape.csv",
+    "variants": 17233,
+    "beta": 0.345,
+    "shared_numerator": 0,
+    "shared_exponent": 1,
+    "shared_filtered": 0
+  },
+  {
+    "dataset": "SARS-CoV-2 XBB.1.5 RBD SC27",
+    "file": "Lib2-230616-antibody_SC27_8.95_prob_escape.csv",
+    "variants": 15990,
+    "beta": 0.298,
+    "shared_numerator": 0,
+    "shared_exponent": 0,
+    "shared_filtered": 0
+  }
+]

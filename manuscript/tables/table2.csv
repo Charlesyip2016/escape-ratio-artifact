@@ -1,0 +1,22 @@
+quantity,value
+substitutions analysed,"13,480"
+numerator–denominator R2,0.790
+log–log slope,1.051 ± 0.0047
+variance removed by the division,78.4 %
+"replicate ρ, numerator",0.894
+"replicate ρ, ratio",0.332
+"change from the division, Δρ",-0.562
+"disagreement share, numerator",15.8 %
+"disagreement share, ratio",73.0 %
+"top-25 overlap, fitted exponent",20/25
+"top-25 overlap, numerator alone",14/25
+"top-25 overlap, packaging-filtered",12/25
+"within-position ρ, ratio vs numerator",+0.433
+"packaging fitness, top 25 by the ratio",0.652 (2.51x exposed)
+"packaging fitness, top 25 by the numerator alone",1.435 (5.52x exposed)
+"packaging fitness, top 25 with the denominator above its median",0.076 (0.29x exposed)
+"packaging fitness, exposed positions (baseline)",0.260
+"packaging fitness, every mapped position (baseline)",0.131
+with a pseudocount of one: substitutions analysed,"14,649"
+with a pseudocount of one: R2,0.813
+"with a pseudocount of one: replicate ρ, ratio",0.336

@@ -1,0 +1,251 @@
+{
+  "rsv_panel": [
+    {
+      "antibody": "Clesrovimab-IgG",
+      "region": "region_IV",
+      "region_clean": false,
+      "region_vote": 4,
+      "n_single_a": 7708,
+      "n_single_b": 8290,
+      "n_variants_a": 7214,
+      "n_variants_b": 7699,
+      "n_positions": 503,
+      "variant_25": 0.0,
+      "numerator_25": 0.0,
+      "position_10": 5.03,
+      "position_25": 6.4384,
+      "numerator_position_10": 15.09,
+      "fitted_position_10": 10.06,
+      "epitope_positions": null,
+      "baseline": null,
+      "recall_position_A": null,
+      "recall_position_B": null,
+      "recall_variant_A": null,
+      "recall_variant_B": null,
+      "recall_published_A": null,
+      "recall_published_B": null
+    },
+    {
+      "antibody": "Nirsevimab-IgG",
+      "region": "region_0",
+      "region_clean": true,
+      "region_vote": 8,
+      "n_single_a": 7034,
+      "n_single_b": 8160,
+      "n_variants_a": 6533,
+      "n_variants_b": 7239,
+      "n_positions": 503,
+      "variant_25": 0.0,
+      "numerator_25": 0.0,
+      "position_10": 5.03,
+      "position_25": 2.4144,
+      "numerator_position_10": 10.06,
+      "fitted_position_10": 15.09,
+      "epitope_positions": 67.0,
+      "baseline": 0.1332,
+      "recall_position_A": 0.2,
+      "recall_position_B": 0.1,
+      "recall_variant_A": 0.0,
+      "recall_variant_B": 0.2,
+      "recall_published_A": 0.6,
+      "recall_published_B": 0.8
+    },
+    {
+      "antibody": "Palivizumab-IgG",
+      "region": "region_II",
+      "region_clean": true,
+      "region_vote": 10,
+      "n_single_a": 6777,
+      "n_single_b": 4757,
+      "n_variants_a": 6510,
+      "n_variants_b": 4643,
+      "n_positions": 476,
+      "variant_25": 6.08,
+      "numerator_25": 0.0,
+      "position_10": 0.0,
+      "position_25": 3.808,
+      "numerator_position_10": 19.04,
+      "fitted_position_10": 30.18,
+      "epitope_positions": 23.0,
+      "baseline": 0.0483,
+      "recall_position_A": 0.1,
+      "recall_position_B": 0.0,
+      "recall_variant_A": 0.1,
+      "recall_variant_B": 0.1,
+      "recall_published_A": 0.6,
+      "recall_published_B": 0.6
+    },
+    {
+      "antibody": "RSM01-IgG",
+      "region": "region_0",
+      "region_clean": true,
+      "region_vote": 10,
+      "n_single_a": 7846,
+      "n_single_b": 4287,
+      "n_variants_a": 7377,
+      "n_variants_b": 4147,
+      "n_positions": 460,
+      "variant_25": 0.0,
+      "numerator_25": 12.0512,
+      "position_10": 0.0,
+      "position_25": 3.68,
+      "numerator_position_10": 9.2,
+      "fitted_position_10": 25.15,
+      "epitope_positions": 65.0,
+      "baseline": 0.1413,
+      "recall_position_A": 0.0,
+      "recall_position_B": 0.0,
+      "recall_variant_A": 0.2,
+      "recall_variant_B": 0.2,
+      "recall_published_A": 0.4,
+      "recall_published_B": 0.7
+    },
+    {
+      "antibody": "Suptavumab-IgG",
+      "region": "region_V",
+      "region_clean": true,
+      "region_vote": 10,
+      "n_single_a": 8120,
+      "n_single_b": 6703,
+      "n_variants_a": 7660,
+      "n_variants_b": 6481,
+      "n_positions": 501,
+      "variant_25": 0.0,
+      "numerator_25": 0.0,
+      "position_10": 10.02,
+      "position_25": 5.6112,
+      "numerator_position_10": 10.02,
+      "fitted_position_10": 15.09,
+      "epitope_positions": 70.0,
+      "baseline": 0.1397,
+      "recall_position_A": 0.0,
+      "recall_position_B": 0.1,
+      "recall_variant_A": 0.1,
+      "recall_variant_B": 0.1,
+      "recall_published_A": 0.2,
+      "recall_published_B": 0.4
+    }
+  ],
+  "rsv_medians": {
+    "variant_25": 0.0,
+    "position_10": 5.03,
+    "position_25": 3.81,
+    "numerator_position_10": 10.06,
+    "fitted_position_10": 15.09
+  },
+  "cross_dataset": [
+    {
+      "dataset": "Flu_H5_American-Wigeon_South-Carolina_2021-H5N1_DMS",
+      "conditions": 2,
+      "variant_10": 27.23,
+      "position_10": 4.01
+    },
+    {
+      "dataset": "SARS-CoV-2_XBB.1.5_spike_DMS",
+      "conditions": 3,
+      "variant_10": 0.0,
+      "position_10": 1.04
+    },
+    {
+      "dataset": "LASV_Josiah_GP_DMS",
+      "conditions": 2,
+      "variant_10": 9.28,
+      "position_10": 6.185
+    },
+    {
+      "dataset": "SARS-CoV-2_KP.3.1.1_spike_DMS",
+      "conditions": 2,
+      "variant_10": 0.0,
+      "position_10": 9.18
+    },
+    {
+      "dataset": "SARS-CoV-2_XBB.1.5_RBD_DMS",
+      "conditions": 2,
+      "variant_10": 18.795,
+      "position_10": 5.725
+    },
+    {
+      "dataset": "SARS-CoV-2_XBB.1.5_spike_DMS_infant_sera",
+      "conditions": 3,
+      "variant_10": 0.0,
+      "position_10": 6.04
+    },
+    {
+      "dataset": "Flu_H5N1_American-Wigeon_2021_HA_DMS_cattle_Penn_sera",
+      "conditions": 2,
+      "variant_10": 24.485,
+      "position_10": 15.215
+    },
+    {
+      "dataset": "SARS-CoV-2_XBB.1.5_spike_DMS_NIH_Penn_mAbs",
+      "conditions": 2,
+      "variant_10": 0.0,
+      "position_10": 20.04
+    },
+    {
+      "dataset": "SARS-CoV-2_XBB.1.5_spike_DMS_VRC_mAbs",
+      "conditions": 3,
+      "variant_10": 51.52,
+      "position_10": 24.16
+    },
+    {
+      "dataset": "Nipah_Malaysia_F_DMS",
+      "conditions": 2,
+      "variant_10": 0.0,
+      "position_10": 18.12
+    },
+    {
+      "dataset": "Flu-H5N1-American-Wigeon-2021-HA-tufted-duck-MHCII-DMS",
+      "conditions": 1,
+      "variant_10": 0.0,
+      "position_10": 0.0
+    },
+    {
+      "dataset": "Nipah_Malaysia_RBP_Minibinder_DMS",
+      "conditions": 1,
+      "variant_10": 0.0,
+      "position_10": 5.07
+    },
+    {
+      "dataset": "SARS-CoV-2_XBB.1.5_RBD_DMS_mAbs_Klein_Gruell",
+      "conditions": 2,
+      "variant_10": 11.435,
+      "position_10": 7.545
+    },
+    {
+      "dataset": "SARS-CoV-2_XBB.1.5_spike_DMS_Barnes_mAbs",
+      "conditions": 2,
+      "variant_10": 0.0,
+      "position_10": 29.05
+    },
+    {
+      "dataset": "SARS-CoV-2_XBB.1.5_spike_DMS_VRC_A43-10.4",
+      "conditions": 1,
+      "variant_10": 26.76,
+      "position_10": 23.36
+    },
+    {
+      "dataset": "Nipah_Malaysia_RBP_DMS_mAb_8G3",
+      "conditions": 1,
+      "variant_10": 0.0,
+      "position_10": 19.68
+    },
+    {
+      "dataset": "SARS-CoV-2_XBB.1.5_RBD_DMS_mAB-52",
+      "conditions": 1,
+      "variant_10": 19.86,
+      "position_10": 9.84
+    },
+    {
+      "dataset": "SARS-CoV-2_XBB.1.5_RBD_DMS_SC27",
+      "conditions": 1,
+      "variant_10": 21.28,
+      "position_10": 11.46
+    }
+  ],
+  "cross_dataset_median": {
+    "variant_10": 4.64,
+    "position_10": 9.51
+  },
+  "note": "position-level scores are medians of single-substitution log ratios over positions with at least four measured single mutants; variant-level follows the manuscript's top-25 protocol; overlaps are multiples of the chance overlap k^2/n"
+}

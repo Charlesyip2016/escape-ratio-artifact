@@ -1,0 +1,42 @@
+==============================================================================
+The AAV2 A20 escape endpoint
+==============================================================================
+
+substitutions with both measurements : 13480
+positions                             : 735
+
+the ratio, taken apart
+  log(antibody) on log(packaging) : slope 1.0507 +/- 0.0047, R2 = 0.790
+  log(escape)   on log(packaging) : slope +0.0507
+  -> the definition forces slope 1, so escape is flat in packaging by construction
+
+what the division does to signal and to disagreement
+  var log(antibody)    3.598      var log(escape)    0.778   -> variance removed: 78%
+  var of the difference between the two replicate selections:
+    antibody   1.1362      escape   1.1362   -> identical: True
+  (exact: the denominator cancels in the difference, so the division
+   cannot reduce disagreement, whatever that disagreement represents)
+  Spearman between the replicates: antibody +0.894 -> escape +0.332
+  disagreement share of variance: antibody 15.8%  ->  escape 73.0%
+
+top-25 candidate positions, four selection rules
+  exponent estimated from the data          : 20/25 shared with the definition
+  denominator above its median              : 12/25 shared
+  numerator alone, no division              : 14/25 shared
+
+packaging fitness of the selected positions
+  definition             0.652   (n=22 of 25 sites mapped)
+  estimated exponent     0.305   (n=24 of 25 sites mapped)
+  packaging-filtered     0.076   (n=25 of 25 sites mapped)
+  antibody alone         1.435   (n=15 of 25 sites mapped)
+  for reference, every mapped position:
+  all positions          0.131   (n=519)
+  exposed positions      0.260   (n=267)
+
+within-site substitution ranking: the ratio's order vs the numerator's
+  mean Spearman(E, antibody frequency) = +0.433  over 735 positions
+
+against measured packaging fitness (exposed positions, n=267)
+  the escape ratio       rho +0.073  (p=2.4e-01)
+  antibody frequency     rho +0.825  (p=9.9e-68)
+

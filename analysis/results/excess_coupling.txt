@@ -1,0 +1,181 @@
+====================================================================================================
+Is the cost driven by coupling, or by sharing a library?
+====================================================================================================
+
+paired  R^2 = numerator vs its own library's control   (the diagnostic)
+cross   R^2 = numerator vs the other library's control
+excess  R^2 = paired - cross, the part attributable to sharing a library
+
+--- Flu H5 American-Wigeon South-C  (dms-vep/Flu_H5_American-Wigeon_South-Carolina_2021-H5N1_DMS) / 230613-sera-1-05 ---
+  230613-sera-1-05                   0.878         0.322    0.555  -0.103
+--- Flu H5 American-Wigeon South-C  (dms-vep/Flu_H5_American-Wigeon_South-Carolina_2021-H5N1_DMS) / 230822-ferret-sera-10 ---
+  230822-ferret-sera-10              0.955         0.523    0.433  -0.470
+--- Flu H5 American-Wigeon South-C  (dms-vep/Flu_H5_American-Wigeon_South-Carolina_2021-H5N1_DMS) / 241216-mAb12D03 ---
+  241216-mAb12D03                    0.203         0.012    0.190  +0.032
+--- Flu H5 American-Wigeon South-C  (dms-vep/Flu_H5_American-Wigeon_South-Carolina_2021-H5N1_DMS) / 250301-mouse_15_H5 ---
+  250301-mouse_15_H5                 0.931         0.458    0.474  -0.549
+--- Flu H5 American-Wigeon South-C  (dms-vep/Flu_H5_American-Wigeon_South-Carolina_2021-H5N1_DMS) / 250331-mAb232 ---
+  250331-mAb232                      0.340         0.063    0.277  +0.181
+--- Flu H5 American-Wigeon South-C  (dms-vep/Flu_H5_American-Wigeon_South-Carolina_2021-H5N1_DMS) / 250504-mucus-ALI_29 ---
+  250504-mucus-ALI_29                0.906         0.382    0.524  -0.365
+--- SARS-CoV-2 XBB.1.5 spike  (dms-vep/SARS-CoV-2_XBB.1.5_spike_DMS) / 230720-sera-500C_0.043_highACE2 ---
+  230720-sera-500C_0.043_h           0.061         0.000    0.061  +0.081
+--- SARS-CoV-2 XBB.1.5 spike  (dms-vep/SARS-CoV-2_XBB.1.5_spike_DMS) / 230805-sera-500C_0.002_mediumACE2 ---
+  230805-sera-500C_0.002_m           0.895         0.193    0.702  -0.350
+--- SARS-CoV-2 XBB.1.5 spike  (dms-vep/SARS-CoV-2_XBB.1.5_spike_DMS) / 230805-sera-503C_0.034_mediumACE2 ---
+  230805-sera-503C_0.034_m           0.789         0.132    0.657  -0.090
+--- SARS-CoV-2 XBB.1.5 spike  (dms-vep/SARS-CoV-2_XBB.1.5_spike_DMS) / 230815-sera-343C_0.009_mediumACE2 ---
+  230815-sera-343C_0.009_m           0.840         0.121    0.720  -0.335
+--- LASV Josiah GP  (dms-vep/LASV_Josiah_GP_DMS) / 220706-377H-1.25 ---
+  220706-377H-1.25                   0.076         0.002    0.074  +0.111
+--- LASV Josiah GP  (dms-vep/LASV_Josiah_GP_DMS) / 220706-89F-80 ---
+  220706-89F-80                      0.141         0.017    0.124  +0.039
+--- LASV Josiah GP  (dms-vep/LASV_Josiah_GP_DMS) / 220728-2510C-2 ---
+  220728-2510C-2                     0.100         0.006    0.095  +0.200
+--- LASV Josiah GP  (dms-vep/LASV_Josiah_GP_DMS) / 220823-372D-2.75 ---
+  220823-372D-2.75                   0.210         0.018    0.192  +0.073
+--- LASV Josiah GP  (dms-vep/LASV_Josiah_GP_DMS) / 230819-121F-0.156 ---
+  230819-121F-0.156                  0.581         0.144    0.437  -0.327
+--- LASV Josiah GP  (dms-vep/LASV_Josiah_GP_DMS) / 230819-372D-2.75 ---
+  230819-372D-2.75                   0.073         0.000    0.072  +0.180
+--- SARS-CoV-2 KP.3.1.1 spike  (dms-vep/SARS-CoV-2_KP.3.1.1_spike_DMS) / 250518-sera-183C_SR ---
+  250518-sera-183C_SR                0.968         0.327    0.641  -0.331
+--- SARS-CoV-2 KP.3.1.1 spike  (dms-vep/SARS-CoV-2_KP.3.1.1_spike_DMS) / 250529-087C_SR ---
+  250529-087C_SR                     0.907         0.159    0.748  +0.130
+--- SARS-CoV-2 KP.3.1.1 spike  (dms-vep/SARS-CoV-2_KP.3.1.1_spike_DMS) / 250531-527C_CS ---
+  250531-527C_CS                     0.972         0.293    0.679  -0.341
+--- SARS-CoV-2 KP.3.1.1 spike  (dms-vep/SARS-CoV-2_KP.3.1.1_spike_DMS) / 250625-507C_CS ---
+  250625-507C_CS                     0.836         0.072    0.764  -0.077
+--- RSV Long F  (dms-vep/RSV_Long_F_DMS) / RSV-F--1A2-Fab ---
+  RSV-F--1A2-Fab                     0.726         0.159    0.567  -0.425
+--- RSV Long F  (dms-vep/RSV_Long_F_DMS) / RSV-F--ClesFab ---
+  RSV-F--ClesFab                     0.798         0.143    0.655  -0.395
+--- RSV Long F  (dms-vep/RSV_Long_F_DMS) / RSV-F--Pal ---
+  RSV-F--Pal                         0.318         0.058    0.260  +0.327
+--- RSV Long F  (dms-vep/RSV_Long_F_DMS) / RSV-F--SuptFab ---
+  RSV-F--SuptFab                     0.574         0.056    0.518  -0.088
+--- RSV Long F  (dms-vep/RSV_Long_F_DMS) / RSV-F--hSerum_2 ---
+  RSV-F--hSerum_2                    0.814         0.171    0.643  -0.322
+--- RSV Long F  (dms-vep/RSV_Long_F_DMS) / RSV-F--hSerum_5 ---
+  RSV-F--hSerum_5                    0.548         0.092    0.456  +0.045
+--- SARS-CoV-2 XBB.1.5 RBD  (dms-vep/SARS-CoV-2_XBB.1.5_RBD_DMS) / 230815-sera-343C_0.052_mediumACE2 ---
+  230815-sera-343C_0.052_m           0.272         0.044    0.228  +0.102
+--- SARS-CoV-2 XBB.1.5 RBD  (dms-vep/SARS-CoV-2_XBB.1.5_RBD_DMS) / 230815-sera-493C_0.091_mediumACE2 ---
+  230815-sera-493C_0.091_m           0.042         0.000    0.042  +0.103
+--- SARS-CoV-2 XBB.1.5 RBD  (dms-vep/SARS-CoV-2_XBB.1.5_RBD_DMS) / 230815-sera-498C_0.197_mediumACE2 ---
+  230815-sera-498C_0.197_m           0.017         0.004    0.013  +0.066
+--- SARS-CoV-2 XBB.1.5 RBD  (dms-vep/SARS-CoV-2_XBB.1.5_RBD_DMS) / 230815-sera-503C_0.136_mediumACE2 ---
+  230815-sera-503C_0.136_m           0.023         0.002    0.022  +0.082
+--- SARS-CoV-2 XBB.1.5 spike infan  (dms-vep/SARS-CoV-2_XBB.1.5_spike_DMS_infant_sera) / 240801-infant-1-born2022_exposure1 ---
+  240801-infant-1-born2022           0.943         0.364    0.579  -0.498
+--- SARS-CoV-2 XBB.1.5 spike infan  (dms-vep/SARS-CoV-2_XBB.1.5_spike_DMS_infant_sera) / 240801-infant-3-born2022_exposure1 ---
+  240801-infant-3-born2022           0.936         0.338    0.598  -0.445
+--- SARS-CoV-2 XBB.1.5 spike infan  (dms-vep/SARS-CoV-2_XBB.1.5_spike_DMS_infant_sera) / 240903-infant-5-born2022_exposure2 ---
+  240903-infant-5-born2022           0.967         0.390    0.577  -0.279
+--- SARS-CoV-2 XBB.1.5 spike infan  (dms-vep/SARS-CoV-2_XBB.1.5_spike_DMS_infant_sera) / 240903-infant-6-born2023_exposure2 ---
+  240903-infant-6-born2023           0.965         0.394    0.571  -0.248
+--- SARS-CoV-2 XBB.1.5 spike infan  (dms-vep/SARS-CoV-2_XBB.1.5_spike_DMS_infant_sera) / 241004-child-3-born2021 ---
+  241004-child-3-born2021            0.963         0.374    0.590  -0.403
+--- Flu H5N1 American-Wigeon 2021   (dms-vep/Flu_H5N1_American-Wigeon_2021_HA_DMS_cattle_Penn_sera) / 250625-cattle-1100 ---
+  250625-cattle-1100                 0.889         0.297    0.591  -0.261
+--- Flu H5N1 American-Wigeon 2021   (dms-vep/Flu_H5N1_American-Wigeon_2021_HA_DMS_cattle_Penn_sera) / 250625-cattle-1188 ---
+  250625-cattle-1188                 0.937         0.433    0.504  -0.478
+--- Flu H5N1 American-Wigeon 2021   (dms-vep/Flu_H5N1_American-Wigeon_2021_HA_DMS_cattle_Penn_sera) / 250625-cattle-247 ---
+  250625-cattle-247                  0.784         0.193    0.591  -0.010
+--- Flu H5N1 American-Wigeon 2021   (dms-vep/Flu_H5N1_American-Wigeon_2021_HA_DMS_cattle_Penn_sera) / 250625-cattle-395 ---
+  250625-cattle-395                  0.882         0.323    0.558  -0.230
+--- SARS-CoV-2 XBB.1.5 spike NIH P  (dms-vep/SARS-CoV-2_XBB.1.5_spike_DMS_NIH_Penn_mAbs) / 250404-B09 ---
+  250404-B09                         0.894         0.283    0.612  -0.158
+--- SARS-CoV-2 XBB.1.5 spike NIH P  (dms-vep/SARS-CoV-2_XBB.1.5_spike_DMS_NIH_Penn_mAbs) / 250404-B12 ---
+  250404-B12                         0.913         0.279    0.635  -0.144
+--- SARS-CoV-2 XBB.1.5 spike NIH P  (dms-vep/SARS-CoV-2_XBB.1.5_spike_DMS_NIH_Penn_mAbs) / 250404-C09 ---
+  250404-C09                         0.900         0.267    0.633  -0.107
+--- SARS-CoV-2 XBB.1.5 spike NIH P  (dms-vep/SARS-CoV-2_XBB.1.5_spike_DMS_NIH_Penn_mAbs) / 250404-C12 ---
+  250404-C12                         0.399         0.041    0.358  +0.073
+--- SARS-CoV-2 XBB.1.5 spike NIH P  (dms-vep/SARS-CoV-2_XBB.1.5_spike_DMS_NIH_Penn_mAbs) / 250404-D09 ---
+  250404-D09                         0.367         0.054    0.313  +0.096
+--- SARS-CoV-2 XBB.1.5 spike VRC m  (dms-vep/SARS-CoV-2_XBB.1.5_spike_DMS_VRC_mAbs) / 240216-A18-448.1 ---
+  240216-A18-448.1                   0.046         0.002    0.045  +0.026
+--- SARS-CoV-2 XBB.1.5 spike VRC m  (dms-vep/SARS-CoV-2_XBB.1.5_spike_DMS_VRC_mAbs) / 240216-A43-10.4 ---
+  240216-A43-10.4                    0.082         0.001    0.082  +0.053
+--- SARS-CoV-2 XBB.1.5 spike VRC m  (dms-vep/SARS-CoV-2_XBB.1.5_spike_DMS_VRC_mAbs) / 240216-F768-104_B2 ---
+  240216-F768-104_B2                 0.618         0.133    0.485  -0.058
+--- SARS-CoV-2 XBB.1.5 spike VRC m  (dms-vep/SARS-CoV-2_XBB.1.5_spike_DMS_VRC_mAbs) / 240216-F769-E12 ---
+  240216-F769-E12                    0.272         0.035    0.237  +0.039
+--- LASV Josiah GP Scripps mABs  (dms-vep/LASV_Josiah_GP_DMS_Scripps_mABs) / 240720-S43720-1 ---
+  240720-S43720-1                    0.372         0.045    0.326  +0.080
+--- LASV Josiah GP Scripps mABs  (dms-vep/LASV_Josiah_GP_DMS_Scripps_mABs) / 240720-S43720-16 ---
+  240720-S43720-16                   0.369         0.041    0.328  +0.220
+--- LASV Josiah GP Scripps mABs  (dms-vep/LASV_Josiah_GP_DMS_Scripps_mABs) / 240720-S43720-4 ---
+  240720-S43720-4                    0.364         0.036    0.328  +0.235
+--- LASV Josiah GP Scripps mABs  (dms-vep/LASV_Josiah_GP_DMS_Scripps_mABs) / 240720-S43720-8 ---
+  240720-S43720-8                    0.329         0.032    0.297  +0.139
+--- Nipah Malaysia F  (dms-vep/Nipah_Malaysia_F_DMS) / 250415-NipahF-CHO-bEFNB3-12B2 ---
+  250415-NipahF-CHO-bEFNB3           0.457         0.111    0.346  +0.029
+--- Nipah Malaysia F  (dms-vep/Nipah_Malaysia_F_DMS) / 250429-NipahF-CHO-bEFNB3-1F2 ---
+  250429-NipahF-CHO-bEFNB3           0.879         0.347    0.533  -0.437
+--- Nipah Malaysia F  (dms-vep/Nipah_Malaysia_F_DMS) / 250605-NipahF-CHO-bEFNB3-1F2 ---
+  250605-NipahF-CHO-bEFNB3           0.768         0.290    0.478  -0.291
+--- SARS-CoV-2 XBB.1.5 spike mAbs  (dms-vep/SARS-CoV-2_XBB.1.5_spike_DMS_mAbs) / 230815-mAb-2E7_12.96_mediumACE2 ---
+  230815-mAb-2E7_12.96_med           0.605         0.060    0.545  -0.057
+--- SARS-CoV-2 XBB.1.5 spike mAbs  (dms-vep/SARS-CoV-2_XBB.1.5_spike_DMS_mAbs) / 230815-mAb-2E7_3.24_mediumACE2 ---
+  230815-mAb-2E7_3.24_medi           0.614         0.053    0.561  -0.042
+--- SARS-CoV-2 XBB.1.5 spike mAbs  (dms-vep/SARS-CoV-2_XBB.1.5_spike_DMS_mAbs) / 230815-mAb-2E7_51.84_mediumACE2 ---
+  230815-mAb-2E7_51.84_med           0.622         0.064    0.558  -0.086
+--- Nipah Malaysia RBP Minibinder  (dms-vep/Nipah_Malaysia_RBP_Minibinder_DMS) / 240723-CHO-C6-sol23-monomer ---
+  240723-CHO-C6-sol23-mono           0.233         0.017    0.216  -0.049
+--- SARS-CoV-2 XBB.1.5 RBD mAbs Kl  (dms-vep/SARS-CoV-2_XBB.1.5_RBD_DMS_mAbs_Klein_Gruell) / 230705-antibody_A5 ---
+  230705-antibody_A5                 0.326         0.056    0.270  +0.063
+--- SARS-CoV-2 XBB.1.5 RBD mAbs Kl  (dms-vep/SARS-CoV-2_XBB.1.5_RBD_DMS_mAbs_Klein_Gruell) / 230705-antibody_E8 ---
+  230705-antibody_E8                 0.191         0.027    0.165  +0.100
+--- SARS-CoV-2 XBB.1.5 spike Barne  (dms-vep/SARS-CoV-2_XBB.1.5_spike_DMS_Barnes_mAbs) / 240109-cocktailC952C1596 ---
+  240109-cocktailC952C1596           0.616         0.129    0.487  -0.100
+--- SARS-CoV-2 XBB.1.5 spike Barne  (dms-vep/SARS-CoV-2_XBB.1.5_spike_DMS_Barnes_mAbs) / 240109-mAb-CoV-biRN-10 ---
+  240109-mAb-CoV-biRN-10             0.245         0.033    0.212  +0.017
+--- Nipah Malaysia RBP mAb 8G3  (dms-vep/Nipah_Malaysia_RBP_DMS_mAb_8G3) / 240514-CHO-C6-8G3 ---
+  240514-CHO-C6-8G3                  0.378         0.047    0.331  -0.036
+--- SARS-CoV-2 XBB.1.5 RBD mAB-52  (dms-vep/SARS-CoV-2_XBB.1.5_RBD_DMS_mAB-52) / 240216-antibody_52 ---
+  240216-antibody_52                 0.006         0.003    0.003  +0.053
+--- SARS-CoV-2 XBB.1.5 RBD SC27  (dms-vep/SARS-CoV-2_XBB.1.5_RBD_DMS_SC27) / 230616-antibody_SC27 ---
+  230616-antibody_SC27               0.070         0.003    0.067  +0.127
+
+66 conditions across 19 datasets
+
+  paired coupling  median 0.593
+  cross coupling   median 0.068
+  excess           median 0.465
+  paired > cross in 66 of 66 conditions (paired Wilcoxon p = 1.6e-12)
+
+predicting the reproducibility cost (delta rho):
+  pooled: paired coupling    Spearman -0.786  (p = 5.4e-15)
+  pooled: cross coupling     Spearman -0.807  (p = 2.9e-16)
+  pooled: excess coupling    Spearman -0.669  (p = 7.9e-10)
+
+at the level the design supports:
+  paired coupling    dataset level rho -0.835 (perm p = 0.0001);  within dataset slope -0.660 (p = 9.8e-10)
+  cross coupling     dataset level rho -0.893 (perm p = 0.0000);  within dataset slope -1.513 (p = 4.7e-11)
+  excess coupling    dataset level rho -0.774 (perm p = 0.0003);  within dataset slope -0.795 (p = 8.6e-06)
+
+  excess as a share of paired coupling: median 0.83 (IQR 0.69-0.90)
+  -> the library-specific part is large in every condition, so its
+     presence is not what separates the costly conditions from the rest
+
+cluster bootstrap over datasets, differences in |rho|:
+  |rho_paired| - |rho_cross| : median -0.021, 95% CI -0.086 to +0.042
+  |rho_excess| - |rho_paired|: median -0.108, 95% CI -0.293 to -0.016
+
+  VERDICT
+  Same-library sharing is real and large: paired coupling exceeds
+  cross-library coupling in every condition, and accounts for the bulk
+  of it.  But it is not what drives the cost:
+  - paired and cross coupling predict delta rho indistinguishably,
+    so the coupling that matters is the part an independently
+    constructed library's control also captures -- shared biology --
+    not the part attributable to sharing a library.
+  - the library-specific excess is the *weakest* of the three
+    predictors, and it points the same way (more excess, worse
+    outcome), which is the opposite of what 'the division is
+    removing nuisance' would predict.
+  The excess-coupling estimator is therefore dropped, and the
+  manuscript's mechanism sentence is corrected to name the reproducible
+  component rather than the library-specific noise.

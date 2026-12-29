@@ -1,0 +1,12 @@
+{
+  "name": "escape-ratio-artifact",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Build the manuscript .docx from manuscript.md and the generated tables",
+  "scripts": {
+    "build": "node manuscript/build_paper.js"
+  },
+  "dependencies": {
+    "docx": "^9.7.1"
+  }
+}

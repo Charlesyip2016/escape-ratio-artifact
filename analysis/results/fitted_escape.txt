@@ -1,0 +1,35 @@
+================================================================================================
+Does the pipeline's fitted escape model recover what the raw ratio loses?
+================================================================================================
+
+antibodies with a fitted escape table: 19
+
+antibody        mutations   raw ratio    fitted   numerator  verdict
+1A2-Fab             4,396       0.003     0.092       0.427  partial
+1A2-IgG             8,353          --     0.033          --  no raw match
+1B6-Fab             2,400       0.358     0.118       0.326  fitted no better
+1B6-IgG             8,243          --    -0.017          --  no raw match
+Clesrovimab-Fab      4,291      -0.028     0.073       0.397  fitted recovers
+Clesrovimab-IgG      6,749       0.008    -0.008       0.435  fitted no better
+Nirsevimab-Fab      5,302       0.043     0.151       0.417  fitted recovers
+Nirsevimab-IgG      6,227       0.016     0.057       0.525  partial
+Palivizumab-Fab      6,405       0.018     0.115       0.437  partial
+Palivizumab-IgG      3,800       0.257     0.102       0.349  fitted no better
+RSM01-Fab           5,882       0.050     0.194       0.424  fitted recovers
+RSM01-IgG           3,785       0.248     0.111       0.292  fitted no better
+Suptavumab-Fab      3,200       0.112     0.115       0.301  fitted no better
+Suptavumab-IgG      5,879       0.114     0.133       0.487  fitted no better
+hSerum_1_hSera      4,740       0.060     0.054       0.388  fitted no better
+hSerum_2_hSera      5,349       0.092     0.114       0.417  fitted no better
+hSerum_3_hSera      5,809       0.081     0.068       0.442  fitted no better
+hSerum_4_hSera      2,330       0.108     0.137       0.218  fitted no better
+hSerum_5_hSera      5,163       0.119     0.076       0.411  fitted no better
+
+over 17 antibodies
+  raw ratio agreement   median +0.081
+  fitted escape agree.  median +0.111
+  numerator agreement   median +0.417
+  fitted minus raw      median +0.019  (paired Wilcoxon p = 6.1e-01)
+
+  If the fitted values agreed substantially better, the loss would be an
+  artefact of using raw ratios and the published estimates would be safe.

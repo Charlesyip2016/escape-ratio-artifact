@@ -1,0 +1,7 @@
+treatment,rule,conditions,R2 min,R2 median,R2 max,variance removed min,variance removed max,median slope,slopes within 0.1 of one,crossing R2,sign predicted,rho of R2 with variance removed,rho with the default R2,R2 at 1 to 10,R2 at 10 to 32,R2 at 32 to 100,R2 at 100 to 316,R2 above 316
+default,the default rule: barcodes with both counts positive,51,0.001,0.248,0.911,-299.9,91.1,0.553,6,0.380,46 of 51,0.938,1.000,0.068,0.041,0.650,0.674,0.659
+variant-positive,counts summed to the variant; variants with both sums positive,51,0.002,0.360,0.917,-365.3,91.7,0.620,9,0.408,48 of 51,0.920,0.976,0.124,0.064,0.765,0.753,0.729
+pseudocount 1,every variant with a read in either arm; 1 added to each count,51,0.000,0.315,0.890,-97.8,88.9,0.595,12,0.277,45 of 51,0.953,0.913,0.203,0.099,0.706,0.632,0.377
+pseudocount 0.5,every variant with a read in either arm; 0.5 added to each count,51,0.000,0.327,0.856,-79.8,85.4,0.570,10,0.257,45 of 51,0.950,0.899,0.208,0.103,0.657,0.564,0.334
+well-counted,variants with at least ten counts in both arms,51,0.007,0.244,0.950,-404.5,95.0,0.310,9,0.558,50 of 51,0.829,0.839,0.028,0.029,0.873,0.791,0.769
+conditions per bin,,,,,,,,,,,,,,12,4,3,15,17

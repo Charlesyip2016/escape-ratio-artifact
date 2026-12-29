@@ -1,0 +1,1204 @@
+{
+  "selection_type_source": "pinned trees",
+  "non_antibody_conditions": {
+    "230613-antibody-dimeric-ACE2": "ACE2_binding",
+    "230614-monomeric_ACE2": "ACE2_binding",
+    "230822-pH": "stability",
+    "231002-pH": "stability",
+    "250301-monomeric_ACE2": "ACE2_binding",
+    "250517-monomeric_ACE2": "ACE2_binding",
+    "251218-duck_MHCII": "MHCII_binding",
+    "260107-duck_MHCII": "MHCII_binding",
+    "260529-H5": "HA_binding"
+  },
+  "duplicates_removed": [
+    {
+      "dataset": "SARS-CoV-2 XBB.1.5 spike infan",
+      "condition": "230614-monomeric_ACE2"
+    },
+    {
+      "dataset": "SARS-CoV-2 XBB.1.5 spike VRC A",
+      "condition": "240216-A43-10.4"
+    }
+  ],
+  "library_pairs": {
+    "Influenza H5 American Wigeon": [
+      "Flu H5 American-Wigeon South-C",
+      "Flu H5N1 American-Wigeon 2021 ",
+      "Flu-H5N1-American-Wigeon-2021-"
+    ],
+    "SARS-CoV-2 XBB.1.5 spike": [
+      "SARS-CoV-2 XBB.1.5 spike",
+      "SARS-CoV-2 XBB.1.5 spike Barne",
+      "SARS-CoV-2 XBB.1.5 spike NIH P",
+      "SARS-CoV-2 XBB.1.5 spike VRC A",
+      "SARS-CoV-2 XBB.1.5 spike VRC m",
+      "SARS-CoV-2 XBB.1.5 spike infan",
+      "SARS-CoV-2 XBB.1.5 spike mAbs"
+    ],
+    "LASV Josiah GP": [
+      "LASV Josiah GP",
+      "LASV Josiah GP Scripps mABs"
+    ],
+    "SARS-CoV-2 KP.3.1.1 spike": [
+      "SARS-CoV-2 KP.3.1.1 spike"
+    ],
+    "RSV Long F": [
+      "RSV Long F"
+    ],
+    "SARS-CoV-2 XBB.1.5 RBD": [
+      "SARS-CoV-2 XBB.1.5 RBD",
+      "SARS-CoV-2 XBB.1.5 RBD SC27",
+      "SARS-CoV-2 XBB.1.5 RBD mAB-52",
+      "SARS-CoV-2 XBB.1.5 RBD mAbs Kl"
+    ],
+    "Nipah Malaysia F": [
+      "Nipah Malaysia F"
+    ],
+    "Nipah Malaysia RBP": [
+      "Nipah Malaysia RBP Minibinder",
+      "Nipah Malaysia RBP mAb 8G3"
+    ],
+    "Tufted-duck MHC-II": [
+      "Tufted-duck-MHCII-DMS"
+    ]
+  },
+  "library_identity": {
+    "repositories_compared": 22,
+    "within_pair_jaccard": {
+      "Influenza H5 American Wigeon": [
+        [
+          "Flu-H5N1-American-Wigeon-2021-HA-tufted-duck-MHCII-DMS",
+          "Flu_H5N1_American-Wigeon_2021_HA_DMS_cattle_Penn_sera",
+          1.0
+        ],
+        [
+          "Flu-H5N1-American-Wigeon-2021-HA-tufted-duck-MHCII-DMS",
+          "Flu_H5_American-Wigeon_South-Carolina_2021-H5N1_DMS",
+          1.0
+        ],
+        [
+          "Flu_H5N1_American-Wigeon_2021_HA_DMS_cattle_Penn_sera",
+          "Flu_H5_American-Wigeon_South-Carolina_2021-H5N1_DMS",
+          1.0
+        ]
+      ],
+      "LASV Josiah GP": [
+        [
+          "LASV_Josiah_GP_DMS",
+          "LASV_Josiah_GP_DMS_Scripps_mABs",
+          1.0
+        ]
+      ],
+      "Nipah Malaysia F": [],
+      "Nipah Malaysia RBP": [
+        [
+          "Nipah_Malaysia_RBP_DMS_mAb_8G3",
+          "Nipah_Malaysia_RBP_Minibinder_DMS",
+          0.907578387134097
+        ]
+      ],
+      "RSV Long F": [],
+      "SARS-CoV-2 KP.3.1.1 spike": [],
+      "SARS-CoV-2 XBB.1.5 RBD": [
+        [
+          "SARS-CoV-2_XBB.1.5_RBD_DMS",
+          "SARS-CoV-2_XBB.1.5_RBD_DMS_SC27",
+          1.0
+        ],
+        [
+          "SARS-CoV-2_XBB.1.5_RBD_DMS",
+          "SARS-CoV-2_XBB.1.5_RBD_DMS_mAB-52",
+          1.0
+        ],
+        [
+          "SARS-CoV-2_XBB.1.5_RBD_DMS",
+          "SARS-CoV-2_XBB.1.5_RBD_DMS_mAbs_Klein_Gruell",
+          1.0
+        ],
+        [
+          "SARS-CoV-2_XBB.1.5_RBD_DMS_SC27",
+          "SARS-CoV-2_XBB.1.5_RBD_DMS_mAB-52",
+          1.0
+        ],
+        [
+          "SARS-CoV-2_XBB.1.5_RBD_DMS_SC27",
+          "SARS-CoV-2_XBB.1.5_RBD_DMS_mAbs_Klein_Gruell",
+          1.0
+        ],
+        [
+          "SARS-CoV-2_XBB.1.5_RBD_DMS_mAB-52",
+          "SARS-CoV-2_XBB.1.5_RBD_DMS_mAbs_Klein_Gruell",
+          1.0
+        ]
+      ],
+      "SARS-CoV-2 XBB.1.5 spike": [
+        [
+          "SARS-CoV-2_XBB.1.5_spike_DMS",
+          "SARS-CoV-2_XBB.1.5_spike_DMS_Barnes_mAbs",
+          1.0
+        ],
+        [
+          "SARS-CoV-2_XBB.1.5_spike_DMS",
+          "SARS-CoV-2_XBB.1.5_spike_DMS_NIH_Penn_mAbs",
+          1.0
+        ],
+        [
+          "SARS-CoV-2_XBB.1.5_spike_DMS",
+          "SARS-CoV-2_XBB.1.5_spike_DMS_VRC_A43-10.4",
+          1.0
+        ],
+        [
+          "SARS-CoV-2_XBB.1.5_spike_DMS",
+          "SARS-CoV-2_XBB.1.5_spike_DMS_VRC_mAbs",
+          1.0
+        ],
+        [
+          "SARS-CoV-2_XBB.1.5_spike_DMS",
+          "SARS-CoV-2_XBB.1.5_spike_DMS_infant_sera",
+          1.0
+        ],
+        [
+          "SARS-CoV-2_XBB.1.5_spike_DMS",
+          "SARS-CoV-2_XBB.1.5_spike_DMS_mAbs",
+          1.0
+        ],
+        [
+          "SARS-CoV-2_XBB.1.5_spike_DMS_Barnes_mAbs",
+          "SARS-CoV-2_XBB.1.5_spike_DMS_NIH_Penn_mAbs",
+          1.0
+        ],
+        [
+          "SARS-CoV-2_XBB.1.5_spike_DMS_Barnes_mAbs",
+          "SARS-CoV-2_XBB.1.5_spike_DMS_VRC_A43-10.4",
+          1.0
+        ],
+        [
+          "SARS-CoV-2_XBB.1.5_spike_DMS_Barnes_mAbs",
+          "SARS-CoV-2_XBB.1.5_spike_DMS_VRC_mAbs",
+          1.0
+        ],
+        [
+          "SARS-CoV-2_XBB.1.5_spike_DMS_Barnes_mAbs",
+          "SARS-CoV-2_XBB.1.5_spike_DMS_infant_sera",
+          1.0
+        ],
+        [
+          "SARS-CoV-2_XBB.1.5_spike_DMS_Barnes_mAbs",
+          "SARS-CoV-2_XBB.1.5_spike_DMS_mAbs",
+          1.0
+        ],
+        [
+          "SARS-CoV-2_XBB.1.5_spike_DMS_NIH_Penn_mAbs",
+          "SARS-CoV-2_XBB.1.5_spike_DMS_VRC_A43-10.4",
+          1.0
+        ],
+        [
+          "SARS-CoV-2_XBB.1.5_spike_DMS_NIH_Penn_mAbs",
+          "SARS-CoV-2_XBB.1.5_spike_DMS_VRC_mAbs",
+          1.0
+        ],
+        [
+          "SARS-CoV-2_XBB.1.5_spike_DMS_NIH_Penn_mAbs",
+          "SARS-CoV-2_XBB.1.5_spike_DMS_infant_sera",
+          1.0
+        ],
+        [
+          "SARS-CoV-2_XBB.1.5_spike_DMS_NIH_Penn_mAbs",
+          "SARS-CoV-2_XBB.1.5_spike_DMS_mAbs",
+          1.0
+        ],
+        [
+          "SARS-CoV-2_XBB.1.5_spike_DMS_VRC_A43-10.4",
+          "SARS-CoV-2_XBB.1.5_spike_DMS_VRC_mAbs",
+          1.0
+        ],
+        [
+          "SARS-CoV-2_XBB.1.5_spike_DMS_VRC_A43-10.4",
+          "SARS-CoV-2_XBB.1.5_spike_DMS_infant_sera",
+          1.0
+        ],
+        [
+          "SARS-CoV-2_XBB.1.5_spike_DMS_VRC_A43-10.4",
+          "SARS-CoV-2_XBB.1.5_spike_DMS_mAbs",
+          1.0
+        ],
+        [
+          "SARS-CoV-2_XBB.1.5_spike_DMS_VRC_mAbs",
+          "SARS-CoV-2_XBB.1.5_spike_DMS_infant_sera",
+          1.0
+        ],
+        [
+          "SARS-CoV-2_XBB.1.5_spike_DMS_VRC_mAbs",
+          "SARS-CoV-2_XBB.1.5_spike_DMS_mAbs",
+          1.0
+        ],
+        [
+          "SARS-CoV-2_XBB.1.5_spike_DMS_infant_sera",
+          "SARS-CoV-2_XBB.1.5_spike_DMS_mAbs",
+          1.0
+        ]
+      ],
+      "Tufted-duck MHC-II": []
+    },
+    "across_pair_jaccard": [
+      [
+        "SARS-CoV-2_XBB.1.5_spike_DMS",
+        "Tufted-duck-MHCII-DMS",
+        5.0514972076445994e-05
+      ],
+      [
+        "SARS-CoV-2_XBB.1.5_spike_DMS_Barnes_mAbs",
+        "Tufted-duck-MHCII-DMS",
+        5.0514972076445994e-05
+      ],
+      [
+        "SARS-CoV-2_XBB.1.5_spike_DMS_NIH_Penn_mAbs",
+        "Tufted-duck-MHCII-DMS",
+        5.0514972076445994e-05
+      ],
+      [
+        "SARS-CoV-2_XBB.1.5_spike_DMS_VRC_A43-10.4",
+        "Tufted-duck-MHCII-DMS",
+        5.0514972076445994e-05
+      ],
+      [
+        "SARS-CoV-2_XBB.1.5_spike_DMS_VRC_mAbs",
+        "Tufted-duck-MHCII-DMS",
+        5.0514972076445994e-05
+      ],
+      [
+        "SARS-CoV-2_XBB.1.5_spike_DMS_infant_sera",
+        "Tufted-duck-MHCII-DMS",
+        5.0514972076445994e-05
+      ],
+      [
+        "SARS-CoV-2_XBB.1.5_spike_DMS_mAbs",
+        "Tufted-duck-MHCII-DMS",
+        5.0514972076445994e-05
+      ],
+      [
+        "SARS-CoV-2_KP.3.1.1_spike_DMS",
+        "SARS-CoV-2_XBB.1.5_spike_DMS",
+        4.502239864332505e-05
+      ],
+      [
+        "SARS-CoV-2_KP.3.1.1_spike_DMS",
+        "SARS-CoV-2_XBB.1.5_spike_DMS_Barnes_mAbs",
+        4.502239864332505e-05
+      ],
+      [
+        "SARS-CoV-2_KP.3.1.1_spike_DMS",
+        "SARS-CoV-2_XBB.1.5_spike_DMS_NIH_Penn_mAbs",
+        4.502239864332505e-05
+      ],
+      [
+        "SARS-CoV-2_KP.3.1.1_spike_DMS",
+        "SARS-CoV-2_XBB.1.5_spike_DMS_VRC_A43-10.4",
+        4.502239864332505e-05
+      ],
+      [
+        "SARS-CoV-2_KP.3.1.1_spike_DMS",
+        "SARS-CoV-2_XBB.1.5_spike_DMS_VRC_mAbs",
+        4.502239864332505e-05
+      ],
+      [
+        "SARS-CoV-2_KP.3.1.1_spike_DMS",
+        "SARS-CoV-2_XBB.1.5_spike_DMS_infant_sera",
+        4.502239864332505e-05
+      ],
+      [
+        "SARS-CoV-2_KP.3.1.1_spike_DMS",
+        "SARS-CoV-2_XBB.1.5_spike_DMS_mAbs",
+        4.502239864332505e-05
+      ],
+      [
+        "LASV_Josiah_GP_DMS",
+        "Nipah_Malaysia_F_DMS",
+        4.28027222531353e-05
+      ],
+      [
+        "LASV_Josiah_GP_DMS_Scripps_mABs",
+        "Nipah_Malaysia_F_DMS",
+        4.28027222531353e-05
+      ],
+      [
+        "SARS-CoV-2_KP.3.1.1_spike_DMS",
+        "SARS-CoV-2_XBB.1.5_RBD_DMS",
+        4.2508271401143476e-05
+      ],
+      [
+        "SARS-CoV-2_KP.3.1.1_spike_DMS",
+        "SARS-CoV-2_XBB.1.5_RBD_DMS_SC27",
+        4.2508271401143476e-05
+      ],
+      [
+        "SARS-CoV-2_KP.3.1.1_spike_DMS",
+        "SARS-CoV-2_XBB.1.5_RBD_DMS_mAB-52",
+        4.2508271401143476e-05
+      ],
+      [
+        "SARS-CoV-2_KP.3.1.1_spike_DMS",
+        "SARS-CoV-2_XBB.1.5_RBD_DMS_mAbs_Klein_Gruell",
+        4.2508271401143476e-05
+      ],
+      [
+        "Flu-H5N1-American-Wigeon-2021-HA-tufted-duck-MHCII-DMS",
+        "SARS-CoV-2_XBB.1.5_spike_DMS",
+        4.122657299989281e-05
+      ],
+      [
+        "Flu-H5N1-American-Wigeon-2021-HA-tufted-duck-MHCII-DMS",
+        "SARS-CoV-2_XBB.1.5_spike_DMS_Barnes_mAbs",
+        4.122657299989281e-05
+      ],
+      [
+        "Flu-H5N1-American-Wigeon-2021-HA-tufted-duck-MHCII-DMS",
+        "SARS-CoV-2_XBB.1.5_spike_DMS_NIH_Penn_mAbs",
+        4.122657299989281e-05
+      ],
+      [
+        "Flu-H5N1-American-Wigeon-2021-HA-tufted-duck-MHCII-DMS",
+        "SARS-CoV-2_XBB.1.5_spike_DMS_VRC_A43-10.4",
+        4.122657299989281e-05
+      ],
+      [
+        "Flu-H5N1-American-Wigeon-2021-HA-tufted-duck-MHCII-DMS",
+        "SARS-CoV-2_XBB.1.5_spike_DMS_VRC_mAbs",
+        4.122657299989281e-05
+      ],
+      [
+        "Flu-H5N1-American-Wigeon-2021-HA-tufted-duck-MHCII-DMS",
+        "SARS-CoV-2_XBB.1.5_spike_DMS_infant_sera",
+        4.122657299989281e-05
+      ],
+      [
+        "Flu-H5N1-American-Wigeon-2021-HA-tufted-duck-MHCII-DMS",
+        "SARS-CoV-2_XBB.1.5_spike_DMS_mAbs",
+        4.122657299989281e-05
+      ],
+      [
+        "Flu_H5N1_American-Wigeon_2021_HA_DMS_cattle_Penn_sera",
+        "SARS-CoV-2_XBB.1.5_spike_DMS",
+        4.122657299989281e-05
+      ],
+      [
+        "Flu_H5N1_American-Wigeon_2021_HA_DMS_cattle_Penn_sera",
+        "SARS-CoV-2_XBB.1.5_spike_DMS_Barnes_mAbs",
+        4.122657299989281e-05
+      ],
+      [
+        "Flu_H5N1_American-Wigeon_2021_HA_DMS_cattle_Penn_sera",
+        "SARS-CoV-2_XBB.1.5_spike_DMS_NIH_Penn_mAbs",
+        4.122657299989281e-05
+      ],
+      [
+        "Flu_H5N1_American-Wigeon_2021_HA_DMS_cattle_Penn_sera",
+        "SARS-CoV-2_XBB.1.5_spike_DMS_VRC_A43-10.4",
+        4.122657299989281e-05
+      ],
+      [
+        "Flu_H5N1_American-Wigeon_2021_HA_DMS_cattle_Penn_sera",
+        "SARS-CoV-2_XBB.1.5_spike_DMS_VRC_mAbs",
+        4.122657299989281e-05
+      ],
+      [
+        "Flu_H5N1_American-Wigeon_2021_HA_DMS_cattle_Penn_sera",
+        "SARS-CoV-2_XBB.1.5_spike_DMS_infant_sera",
+        4.122657299989281e-05
+      ],
+      [
+        "Flu_H5N1_American-Wigeon_2021_HA_DMS_cattle_Penn_sera",
+        "SARS-CoV-2_XBB.1.5_spike_DMS_mAbs",
+        4.122657299989281e-05
+      ],
+      [
+        "Flu_H5_American-Wigeon_South-Carolina_2021-H5N1_DMS",
+        "SARS-CoV-2_XBB.1.5_spike_DMS",
+        4.122657299989281e-05
+      ],
+      [
+        "Flu_H5_American-Wigeon_South-Carolina_2021-H5N1_DMS",
+        "SARS-CoV-2_XBB.1.5_spike_DMS_Barnes_mAbs",
+        4.122657299989281e-05
+      ],
+      [
+        "Flu_H5_American-Wigeon_South-Carolina_2021-H5N1_DMS",
+        "SARS-CoV-2_XBB.1.5_spike_DMS_NIH_Penn_mAbs",
+        4.122657299989281e-05
+      ],
+      [
+        "Flu_H5_American-Wigeon_South-Carolina_2021-H5N1_DMS",
+        "SARS-CoV-2_XBB.1.5_spike_DMS_VRC_A43-10.4",
+        4.122657299989281e-05
+      ],
+      [
+        "Flu_H5_American-Wigeon_South-Carolina_2021-H5N1_DMS",
+        "SARS-CoV-2_XBB.1.5_spike_DMS_VRC_mAbs",
+        4.122657299989281e-05
+      ],
+      [
+        "Flu_H5_American-Wigeon_South-Carolina_2021-H5N1_DMS",
+        "SARS-CoV-2_XBB.1.5_spike_DMS_infant_sera",
+        4.122657299989281e-05
+      ],
+      [
+        "Flu_H5_American-Wigeon_South-Carolina_2021-H5N1_DMS",
+        "SARS-CoV-2_XBB.1.5_spike_DMS_mAbs",
+        4.122657299989281e-05
+      ],
+      [
+        "SARS-CoV-2_XBB.1.5_RBD_DMS",
+        "SARS-CoV-2_XBB.1.5_spike_DMS",
+        3.733944040625311e-05
+      ],
+      [
+        "SARS-CoV-2_XBB.1.5_RBD_DMS",
+        "SARS-CoV-2_XBB.1.5_spike_DMS_Barnes_mAbs",
+        3.733944040625311e-05
+      ],
+      [
+        "SARS-CoV-2_XBB.1.5_RBD_DMS",
+        "SARS-CoV-2_XBB.1.5_spike_DMS_NIH_Penn_mAbs",
+        3.733944040625311e-05
+      ],
+      [
+        "SARS-CoV-2_XBB.1.5_RBD_DMS",
+        "SARS-CoV-2_XBB.1.5_spike_DMS_VRC_A43-10.4",
+        3.733944040625311e-05
+      ],
+      [
+        "SARS-CoV-2_XBB.1.5_RBD_DMS",
+        "SARS-CoV-2_XBB.1.5_spike_DMS_VRC_mAbs",
+        3.733944040625311e-05
+      ],
+      [
+        "SARS-CoV-2_XBB.1.5_RBD_DMS",
+        "SARS-CoV-2_XBB.1.5_spike_DMS_infant_sera",
+        3.733944040625311e-05
+      ],
+      [
+        "SARS-CoV-2_XBB.1.5_RBD_DMS",
+        "SARS-CoV-2_XBB.1.5_spike_DMS_mAbs",
+        3.733944040625311e-05
+      ],
+      [
+        "SARS-CoV-2_XBB.1.5_RBD_DMS_SC27",
+        "SARS-CoV-2_XBB.1.5_spike_DMS",
+        3.733944040625311e-05
+      ],
+      [
+        "SARS-CoV-2_XBB.1.5_RBD_DMS_SC27",
+        "SARS-CoV-2_XBB.1.5_spike_DMS_Barnes_mAbs",
+        3.733944040625311e-05
+      ],
+      [
+        "SARS-CoV-2_XBB.1.5_RBD_DMS_SC27",
+        "SARS-CoV-2_XBB.1.5_spike_DMS_NIH_Penn_mAbs",
+        3.733944040625311e-05
+      ],
+      [
+        "SARS-CoV-2_XBB.1.5_RBD_DMS_SC27",
+        "SARS-CoV-2_XBB.1.5_spike_DMS_VRC_A43-10.4",
+        3.733944040625311e-05
+      ],
+      [
+        "SARS-CoV-2_XBB.1.5_RBD_DMS_SC27",
+        "SARS-CoV-2_XBB.1.5_spike_DMS_VRC_mAbs",
+        3.733944040625311e-05
+      ],
+      [
+        "SARS-CoV-2_XBB.1.5_RBD_DMS_SC27",
+        "SARS-CoV-2_XBB.1.5_spike_DMS_infant_sera",
+        3.733944040625311e-05
+      ],
+      [
+        "SARS-CoV-2_XBB.1.5_RBD_DMS_SC27",
+        "SARS-CoV-2_XBB.1.5_spike_DMS_mAbs",
+        3.733944040625311e-05
+      ],
+      [
+        "SARS-CoV-2_XBB.1.5_RBD_DMS_mAB-52",
+        "SARS-CoV-2_XBB.1.5_spike_DMS",
+        3.733944040625311e-05
+      ],
+      [
+        "SARS-CoV-2_XBB.1.5_RBD_DMS_mAB-52",
+        "SARS-CoV-2_XBB.1.5_spike_DMS_Barnes_mAbs",
+        3.733944040625311e-05
+      ],
+      [
+        "SARS-CoV-2_XBB.1.5_RBD_DMS_mAB-52",
+        "SARS-CoV-2_XBB.1.5_spike_DMS_NIH_Penn_mAbs",
+        3.733944040625311e-05
+      ],
+      [
+        "SARS-CoV-2_XBB.1.5_RBD_DMS_mAB-52",
+        "SARS-CoV-2_XBB.1.5_spike_DMS_VRC_A43-10.4",
+        3.733944040625311e-05
+      ],
+      [
+        "SARS-CoV-2_XBB.1.5_RBD_DMS_mAB-52",
+        "SARS-CoV-2_XBB.1.5_spike_DMS_VRC_mAbs",
+        3.733944040625311e-05
+      ],
+      [
+        "SARS-CoV-2_XBB.1.5_RBD_DMS_mAB-52",
+        "SARS-CoV-2_XBB.1.5_spike_DMS_infant_sera",
+        3.733944040625311e-05
+      ],
+      [
+        "SARS-CoV-2_XBB.1.5_RBD_DMS_mAB-52",
+        "SARS-CoV-2_XBB.1.5_spike_DMS_mAbs",
+        3.733944040625311e-05
+      ],
+      [
+        "SARS-CoV-2_XBB.1.5_RBD_DMS_mAbs_Klein_Gruell",
+        "SARS-CoV-2_XBB.1.5_spike_DMS",
+        3.733944040625311e-05
+      ],
+      [
+        "SARS-CoV-2_XBB.1.5_RBD_DMS_mAbs_Klein_Gruell",
+        "SARS-CoV-2_XBB.1.5_spike_DMS_Barnes_mAbs",
+        3.733944040625311e-05
+      ],
+      [
+        "SARS-CoV-2_XBB.1.5_RBD_DMS_mAbs_Klein_Gruell",
+        "SARS-CoV-2_XBB.1.5_spike_DMS_NIH_Penn_mAbs",
+        3.733944040625311e-05
+      ],
+      [
+        "SARS-CoV-2_XBB.1.5_RBD_DMS_mAbs_Klein_Gruell",
+        "SARS-CoV-2_XBB.1.5_spike_DMS_VRC_A43-10.4",
+        3.733944040625311e-05
+      ],
+      [
+        "SARS-CoV-2_XBB.1.5_RBD_DMS_mAbs_Klein_Gruell",
+        "SARS-CoV-2_XBB.1.5_spike_DMS_VRC_mAbs",
+        3.733944040625311e-05
+      ],
+      [
+        "SARS-CoV-2_XBB.1.5_RBD_DMS_mAbs_Klein_Gruell",
+        "SARS-CoV-2_XBB.1.5_spike_DMS_infant_sera",
+        3.733944040625311e-05
+      ],
+      [
+        "SARS-CoV-2_XBB.1.5_RBD_DMS_mAbs_Klein_Gruell",
+        "SARS-CoV-2_XBB.1.5_spike_DMS_mAbs",
+        3.733944040625311e-05
+      ],
+      [
+        "Nipah_Malaysia_F_DMS",
+        "Nipah_Malaysia_RBP_Minibinder_DMS",
+        3.7250884708511824e-05
+      ],
+      [
+        "Flu-H5N1-American-Wigeon-2021-HA-tufted-duck-MHCII-DMS",
+        "Tufted-duck-MHCII-DMS",
+        3.627052004671643e-05
+      ],
+      [
+        "Flu_H5N1_American-Wigeon_2021_HA_DMS_cattle_Penn_sera",
+        "Tufted-duck-MHCII-DMS",
+        3.627052004671643e-05
+      ],
+      [
+        "Flu_H5_American-Wigeon_South-Carolina_2021-H5N1_DMS",
+        "Tufted-duck-MHCII-DMS",
+        3.627052004671643e-05
+      ],
+      [
+        "SARS-CoV-2_KP.3.1.1_spike_DMS",
+        "Tufted-duck-MHCII-DMS",
+        3.336892685531233e-05
+      ],
+      [
+        "Nipah_Malaysia_F_DMS",
+        "Nipah_Malaysia_RBP_DMS_mAb_8G3",
+        3.2460945425035505e-05
+      ],
+      [
+        "SARS-CoV-2_XBB.1.5_RBD_DMS",
+        "Tufted-duck-MHCII-DMS",
+        2.9612783246271752e-05
+      ],
+      [
+        "SARS-CoV-2_XBB.1.5_RBD_DMS_SC27",
+        "Tufted-duck-MHCII-DMS",
+        2.9612783246271752e-05
+      ],
+      [
+        "SARS-CoV-2_XBB.1.5_RBD_DMS_mAB-52",
+        "Tufted-duck-MHCII-DMS",
+        2.9612783246271752e-05
+      ],
+      [
+        "SARS-CoV-2_XBB.1.5_RBD_DMS_mAbs_Klein_Gruell",
+        "Tufted-duck-MHCII-DMS",
+        2.9612783246271752e-05
+      ],
+      [
+        "Nipah_Malaysia_F_DMS",
+        "RSV_Long_F_DMS",
+        2.6254758675009846e-05
+      ],
+      [
+        "LASV_Josiah_GP_DMS",
+        "Nipah_Malaysia_RBP_Minibinder_DMS",
+        2.384377558238422e-05
+      ],
+      [
+        "LASV_Josiah_GP_DMS_Scripps_mABs",
+        "Nipah_Malaysia_RBP_Minibinder_DMS",
+        2.384377558238422e-05
+      ],
+      [
+        "Flu-H5N1-American-Wigeon-2021-HA-tufted-duck-MHCII-DMS",
+        "SARS-CoV-2_KP.3.1.1_spike_DMS",
+        2.237411762073633e-05
+      ],
+      [
+        "Flu_H5N1_American-Wigeon_2021_HA_DMS_cattle_Penn_sera",
+        "SARS-CoV-2_KP.3.1.1_spike_DMS",
+        2.237411762073633e-05
+      ],
+      [
+        "Flu_H5_American-Wigeon_South-Carolina_2021-H5N1_DMS",
+        "SARS-CoV-2_KP.3.1.1_spike_DMS",
+        2.237411762073633e-05
+      ],
+      [
+        "Nipah_Malaysia_RBP_Minibinder_DMS",
+        "RSV_Long_F_DMS",
+        2.2105472578161268e-05
+      ],
+      [
+        "Nipah_Malaysia_RBP_DMS_mAb_8G3",
+        "RSV_Long_F_DMS",
+        2.2003975384886204e-05
+      ],
+      [
+        "LASV_Josiah_GP_DMS",
+        "RSV_Long_F_DMS",
+        1.9928655413619244e-05
+      ],
+      [
+        "LASV_Josiah_GP_DMS_Scripps_mABs",
+        "RSV_Long_F_DMS",
+        1.9928655413619244e-05
+      ],
+      [
+        "Flu-H5N1-American-Wigeon-2021-HA-tufted-duck-MHCII-DMS",
+        "SARS-CoV-2_XBB.1.5_RBD_DMS",
+        1.7863363135377496e-05
+      ],
+      [
+        "Flu-H5N1-American-Wigeon-2021-HA-tufted-duck-MHCII-DMS",
+        "SARS-CoV-2_XBB.1.5_RBD_DMS_SC27",
+        1.7863363135377496e-05
+      ],
+      [
+        "Flu-H5N1-American-Wigeon-2021-HA-tufted-duck-MHCII-DMS",
+        "SARS-CoV-2_XBB.1.5_RBD_DMS_mAB-52",
+        1.7863363135377496e-05
+      ],
+      [
+        "Flu-H5N1-American-Wigeon-2021-HA-tufted-duck-MHCII-DMS",
+        "SARS-CoV-2_XBB.1.5_RBD_DMS_mAbs_Klein_Gruell",
+        1.7863363135377496e-05
+      ],
+      [
+        "Flu_H5N1_American-Wigeon_2021_HA_DMS_cattle_Penn_sera",
+        "SARS-CoV-2_XBB.1.5_RBD_DMS",
+        1.7863363135377496e-05
+      ],
+      [
+        "Flu_H5N1_American-Wigeon_2021_HA_DMS_cattle_Penn_sera",
+        "SARS-CoV-2_XBB.1.5_RBD_DMS_SC27",
+        1.7863363135377496e-05
+      ],
+      [
+        "Flu_H5N1_American-Wigeon_2021_HA_DMS_cattle_Penn_sera",
+        "SARS-CoV-2_XBB.1.5_RBD_DMS_mAB-52",
+        1.7863363135377496e-05
+      ],
+      [
+        "Flu_H5N1_American-Wigeon_2021_HA_DMS_cattle_Penn_sera",
+        "SARS-CoV-2_XBB.1.5_RBD_DMS_mAbs_Klein_Gruell",
+        1.7863363135377496e-05
+      ],
+      [
+        "Flu_H5_American-Wigeon_South-Carolina_2021-H5N1_DMS",
+        "SARS-CoV-2_XBB.1.5_RBD_DMS",
+        1.7863363135377496e-05
+      ],
+      [
+        "Flu_H5_American-Wigeon_South-Carolina_2021-H5N1_DMS",
+        "SARS-CoV-2_XBB.1.5_RBD_DMS_SC27",
+        1.7863363135377496e-05
+      ],
+      [
+        "Flu_H5_American-Wigeon_South-Carolina_2021-H5N1_DMS",
+        "SARS-CoV-2_XBB.1.5_RBD_DMS_mAB-52",
+        1.7863363135377496e-05
+      ],
+      [
+        "Flu_H5_American-Wigeon_South-Carolina_2021-H5N1_DMS",
+        "SARS-CoV-2_XBB.1.5_RBD_DMS_mAbs_Klein_Gruell",
+        1.7863363135377496e-05
+      ],
+      [
+        "LASV_Josiah_GP_DMS",
+        "Nipah_Malaysia_RBP_DMS_mAb_8G3",
+        1.6542597187758478e-05
+      ],
+      [
+        "LASV_Josiah_GP_DMS_Scripps_mABs",
+        "Nipah_Malaysia_RBP_DMS_mAb_8G3",
+        1.6542597187758478e-05
+      ]
+    ],
+    "highest_across_pair_jaccard": [
+      "SARS-CoV-2_XBB.1.5_spike_DMS",
+      "Tufted-duck-MHCII-DMS",
+      5.0514972076445994e-05
+    ],
+    "pairs_not_fully_compared": [],
+    "consistent_with_LIBRARY_PAIRS": true
+  },
+  "n_library_pairs": 9,
+  "rosters": {
+    "as previously analysed: all selection types": {
+      "repository": {
+        "n_conditions": 77,
+        "n_groups": 22,
+        "pooled_rho": -0.729,
+        "pooled_p": 5.793002514161284e-14,
+        "group_rho": -0.82,
+        "group_p": 2.928553793842912e-06,
+        "group_permutation_p": 4.999750012499375e-05,
+        "pooled_rho_kept": -0.771,
+        "pooled_p_kept": 2.3085156674259276e-16,
+        "group_rho_kept": -0.791,
+        "group_p_kept": 1.168435764046449e-05,
+        "group_permutation_p_kept": 4.999750012499375e-05,
+        "within_group_slope": -0.6253,
+        "within_group_slope_se": 0.072,
+        "within_group_p": 7.718342344871378e-12,
+        "cluster_bootstrap_rho_ci": [
+          -0.85,
+          -0.588
+        ],
+        "cluster_bootstrap_slope_ci": [
+          -0.849,
+          -0.494
+        ],
+        "leave_one_group_out_rho": [
+          -0.779,
+          -0.7
+        ],
+        "median_r2": 0.402,
+        "low_half": {
+          "numerator_median": 0.221,
+          "ratio_median": 0.281,
+          "paired_p": 0.00019923823240053173
+        },
+        "high_half": {
+          "numerator_median": 0.492,
+          "ratio_median": 0.231,
+          "paired_p": 1.898664777399972e-06
+        },
+        "partial_rho": -0.341,
+        "partial_p": 0.002372317658610209,
+        "r2_above_0_60": {
+          "n": 31,
+          "kept_median": 0.307
+        },
+        "ratio_rho_below_0_05": {
+          "n": 5,
+          "numerator_rho_range": [
+            0.359,
+            0.702
+          ]
+        }
+      },
+      "library pair": {
+        "n_conditions": 77,
+        "n_groups": 9,
+        "pooled_rho": -0.729,
+        "pooled_p": 5.793002514161284e-14,
+        "group_rho": -0.65,
+        "group_p": 0.058073058017148654,
+        "group_permutation_p": 0.06774661266936653,
+        "pooled_rho_kept": -0.771,
+        "pooled_p_kept": 2.3085156674259276e-16,
+        "group_rho_kept": -0.567,
+        "group_p_kept": 0.1116329876114912,
+        "group_permutation_p_kept": 0.12404379781010949,
+        "within_group_slope": -0.5792,
+        "within_group_slope_se": 0.0679,
+        "within_group_p": 2.6591905027171744e-12,
+        "cluster_bootstrap_rho_ci": [
+          -0.844,
+          -0.519
+        ],
+        "cluster_bootstrap_slope_ci": [
+          -0.986,
+          -0.446
+        ],
+        "leave_one_group_out_rho": [
+          -0.779,
+          -0.68
+        ],
+        "median_r2": 0.402,
+        "low_half": {
+          "numerator_median": 0.221,
+          "ratio_median": 0.281,
+          "paired_p": 0.00019923823240053173
+        },
+        "high_half": {
+          "numerator_median": 0.492,
+          "ratio_median": 0.231,
+          "paired_p": 1.898664777399972e-06
+        },
+        "partial_rho": -0.341,
+        "partial_p": 0.002372317658610209,
+        "r2_above_0_60": {
+          "n": 31,
+          "kept_median": 0.307
+        },
+        "ratio_rho_below_0_05": {
+          "n": 5,
+          "numerator_rho_range": [
+            0.359,
+            0.702
+          ]
+        }
+      }
+    },
+    "de-duplicated: all selection types": {
+      "repository": {
+        "n_conditions": 75,
+        "n_groups": 21,
+        "pooled_rho": -0.736,
+        "pooled_p": 5.528239692326705e-14,
+        "group_rho": -0.818,
+        "group_p": 5.85315443355282e-06,
+        "group_permutation_p": 4.999750012499375e-05,
+        "pooled_rho_kept": -0.769,
+        "pooled_p_kept": 8.312030701522233e-16,
+        "group_rho_kept": -0.779,
+        "group_p_kept": 3.143559712886165e-05,
+        "group_permutation_p_kept": 9.99950002499875e-05,
+        "within_group_slope": -0.6507,
+        "within_group_slope_se": 0.0793,
+        "within_group_p": 5.287494372587099e-11,
+        "cluster_bootstrap_rho_ci": [
+          -0.856,
+          -0.596
+        ],
+        "cluster_bootstrap_slope_ci": [
+          -0.914,
+          -0.492
+        ],
+        "leave_one_group_out_rho": [
+          -0.787,
+          -0.705
+        ],
+        "median_r2": 0.408,
+        "low_half": {
+          "numerator_median": 0.229,
+          "ratio_median": 0.283,
+          "paired_p": 0.0003396135976203723
+        },
+        "high_half": {
+          "numerator_median": 0.493,
+          "ratio_median": 0.218,
+          "paired_p": 1.8788559827953577e-06
+        },
+        "partial_rho": -0.35,
+        "partial_p": 0.0020503113950613963,
+        "r2_above_0_60": {
+          "n": 31,
+          "kept_median": 0.307
+        },
+        "ratio_rho_below_0_05": {
+          "n": 5,
+          "numerator_rho_range": [
+            0.359,
+            0.702
+          ]
+        }
+      },
+      "library pair": {
+        "n_conditions": 75,
+        "n_groups": 9,
+        "pooled_rho": -0.736,
+        "pooled_p": 5.528239692326705e-14,
+        "group_rho": -0.65,
+        "group_p": 0.058073058017148654,
+        "group_permutation_p": 0.06774661266936653,
+        "pooled_rho_kept": -0.769,
+        "pooled_p_kept": 8.312030701522233e-16,
+        "group_rho_kept": -0.583,
+        "group_p_kept": 0.09918581647988327,
+        "group_permutation_p_kept": 0.11149442527873607,
+        "within_group_slope": -0.5964,
+        "within_group_slope_se": 0.0715,
+        "within_group_p": 7.0875033297050814e-12,
+        "cluster_bootstrap_rho_ci": [
+          -0.848,
+          -0.519
+        ],
+        "cluster_bootstrap_slope_ci": [
+          -0.986,
+          -0.453
+        ],
+        "leave_one_group_out_rho": [
+          -0.787,
+          -0.68
+        ],
+        "median_r2": 0.408,
+        "low_half": {
+          "numerator_median": 0.229,
+          "ratio_median": 0.283,
+          "paired_p": 0.0003396135976203723
+        },
+        "high_half": {
+          "numerator_median": 0.493,
+          "ratio_median": 0.218,
+          "paired_p": 1.8788559827953577e-06
+        },
+        "partial_rho": -0.35,
+        "partial_p": 0.0020503113950613963,
+        "r2_above_0_60": {
+          "n": 31,
+          "kept_median": 0.307
+        },
+        "ratio_rho_below_0_05": {
+          "n": 5,
+          "numerator_rho_range": [
+            0.359,
+            0.702
+          ]
+        }
+      }
+    },
+    "antibody/serum: duplicate retained": {
+      "repository": {
+        "n_conditions": 67,
+        "n_groups": 20,
+        "pooled_rho": -0.767,
+        "pooled_p": 3.913863526251096e-14,
+        "group_rho": -0.845,
+        "group_p": 2.7376438111929334e-06,
+        "group_permutation_p": 4.999750012499375e-05,
+        "pooled_rho_kept": -0.778,
+        "pooled_p_kept": 9.204994000142159e-15,
+        "group_rho_kept": -0.83,
+        "group_p_kept": 5.947594428814402e-06,
+        "group_permutation_p_kept": 9.99950002499875e-05,
+        "within_group_slope": -0.7247,
+        "within_group_slope_se": 0.0938,
+        "within_group_p": 7.460396299429652e-10,
+        "cluster_bootstrap_rho_ci": [
+          -0.863,
+          -0.62
+        ],
+        "cluster_bootstrap_slope_ci": [
+          -1.092,
+          -0.513
+        ],
+        "leave_one_group_out_rho": [
+          -0.811,
+          -0.742
+        ],
+        "median_r2": 0.397,
+        "low_half": {
+          "numerator_median": 0.22,
+          "ratio_median": 0.283,
+          "paired_p": 0.00010173848431367239
+        },
+        "high_half": {
+          "numerator_median": 0.46,
+          "ratio_median": 0.213,
+          "paired_p": 2.4097971618175507e-08
+        },
+        "partial_rho": -0.271,
+        "partial_p": 0.026360375696962614,
+        "r2_above_0_60": {
+          "n": 27,
+          "kept_median": 0.307
+        },
+        "ratio_rho_below_0_05": {
+          "n": 3,
+          "numerator_rho_range": [
+            0.359,
+            0.429
+          ]
+        }
+      },
+      "library pair": {
+        "n_conditions": 67,
+        "n_groups": 8,
+        "pooled_rho": -0.767,
+        "pooled_p": 3.913863526251096e-14,
+        "group_rho": -0.81,
+        "group_p": 0.014902667686230065,
+        "group_permutation_p": 0.024098795060246987,
+        "pooled_rho_kept": -0.778,
+        "pooled_p_kept": 9.204994000142159e-15,
+        "group_rho_kept": -0.81,
+        "group_p_kept": 0.014902667686230065,
+        "group_permutation_p_kept": 0.020498975051247436,
+        "within_group_slope": -0.5627,
+        "within_group_slope_se": 0.0696,
+        "within_group_p": 4.490530464059154e-11,
+        "cluster_bootstrap_rho_ci": [
+          -0.868,
+          -0.509
+        ],
+        "cluster_bootstrap_slope_ci": [
+          -1.145,
+          -0.457
+        ],
+        "leave_one_group_out_rho": [
+          -0.811,
+          -0.711
+        ],
+        "median_r2": 0.397,
+        "low_half": {
+          "numerator_median": 0.22,
+          "ratio_median": 0.283,
+          "paired_p": 0.00010173848431367239
+        },
+        "high_half": {
+          "numerator_median": 0.46,
+          "ratio_median": 0.213,
+          "paired_p": 2.4097971618175507e-08
+        },
+        "partial_rho": -0.271,
+        "partial_p": 0.026360375696962614,
+        "r2_above_0_60": {
+          "n": 27,
+          "kept_median": 0.307
+        },
+        "ratio_rho_below_0_05": {
+          "n": 3,
+          "numerator_rho_range": [
+            0.359,
+            0.429
+          ]
+        }
+      }
+    },
+    "PRIMARY: de-duplicated antibody/serum": {
+      "repository": {
+        "n_conditions": 66,
+        "n_groups": 19,
+        "pooled_rho": -0.77,
+        "pooled_p": 4.163935592233244e-14,
+        "group_rho": -0.851,
+        "group_p": 3.889959117183749e-06,
+        "group_permutation_p": 4.999750012499375e-05,
+        "pooled_rho_kept": -0.777,
+        "pooled_p_kept": 1.811574845218567e-14,
+        "group_rho_kept": -0.826,
+        "group_p_kept": 1.3015197363823486e-05,
+        "group_permutation_p_kept": 4.999750012499375e-05,
+        "within_group_slope": -0.7247,
+        "within_group_slope_se": 0.0938,
+        "within_group_p": 7.460396299429172e-10,
+        "cluster_bootstrap_rho_ci": [
+          -0.864,
+          -0.627
+        ],
+        "cluster_bootstrap_slope_ci": [
+          -1.076,
+          -0.51
+        ],
+        "leave_one_group_out_rho": [
+          -0.816,
+          -0.747
+        ],
+        "median_r2": 0.399,
+        "low_half": {
+          "numerator_median": 0.222,
+          "ratio_median": 0.283,
+          "paired_p": 0.000364268369974116
+        },
+        "high_half": {
+          "numerator_median": 0.49,
+          "ratio_median": 0.205,
+          "paired_p": 3.934837877750397e-08
+        },
+        "partial_rho": -0.276,
+        "partial_p": 0.025078242594396047,
+        "r2_above_0_60": {
+          "n": 27,
+          "kept_median": 0.307
+        },
+        "ratio_rho_below_0_05": {
+          "n": 3,
+          "numerator_rho_range": [
+            0.359,
+            0.429
+          ]
+        }
+      },
+      "library pair": {
+        "n_conditions": 66,
+        "n_groups": 8,
+        "pooled_rho": -0.77,
+        "pooled_p": 4.163935592233244e-14,
+        "group_rho": -0.81,
+        "group_p": 0.014902667686230065,
+        "group_permutation_p": 0.024098795060246987,
+        "pooled_rho_kept": -0.777,
+        "pooled_p_kept": 1.811574845218567e-14,
+        "group_rho_kept": -0.81,
+        "group_p_kept": 0.014902667686230065,
+        "group_permutation_p_kept": 0.020498975051247436,
+        "within_group_slope": -0.5763,
+        "within_group_slope_se": 0.0723,
+        "within_group_p": 7.671929537243162e-11,
+        "cluster_bootstrap_rho_ci": [
+          -0.869,
+          -0.509
+        ],
+        "cluster_bootstrap_slope_ci": [
+          -1.145,
+          -0.466
+        ],
+        "leave_one_group_out_rho": [
+          -0.816,
+          -0.711
+        ],
+        "median_r2": 0.399,
+        "low_half": {
+          "numerator_median": 0.222,
+          "ratio_median": 0.283,
+          "paired_p": 0.000364268369974116
+        },
+        "high_half": {
+          "numerator_median": 0.49,
+          "ratio_median": 0.205,
+          "paired_p": 3.934837877750397e-08
+        },
+        "partial_rho": -0.276,
+        "partial_p": 0.025078242594396047,
+        "r2_above_0_60": {
+          "n": 27,
+          "kept_median": 0.307
+        },
+        "ratio_rho_below_0_05": {
+          "n": 3,
+          "numerator_rho_range": [
+            0.359,
+            0.429
+          ]
+        }
+      }
+    }
+  }
+}

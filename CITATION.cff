@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the manuscript."
+title: "The numerator-denominator relationship diagnoses the reproducibility cost of ratio-defined antibody-escape measurements"
+abstract: >-
+  Analysis of how antibody-escape phenotypes are measured in deep mutational
+  scanning: escape is reported as a ratio of an antibody-selected condition to a
+  no-antibody control, and what that division costs is diagnosed by the
+  relationship between the two conditions. Their coupling varies by three orders
+  of magnitude across published datasets and is not reported; where it is
+  strong, the ratio's reproducibility between independently constructed
+  libraries falls, and the effect appears in the published fitted escape values
+  rather than only in raw ratios.
+type: software
+license: MIT
+# Add `date-released: YYYY-MM-DD` on release day; optional, absent is a warning.
+repository-code: "https://github.com/Charlesyip2016/escape-ratio-artifact"
+keywords:
+  - deep mutational scanning
+  - antibody escape
+  - reproducibility
+  - ratio variables
+  - adeno-associated virus
+authors:
+  - family-names: "Ye"
+    given-names: "Zheng"
+    affiliation: "Chengdu Origin Biotechnology Co., Ltd.; Chengdu Kanghong Pharmaceutical Group Co., Ltd."
+    email: "charles_ye@126.com"
+preferred-citation:
+  type: article
+  title: "The numerator-denominator relationship diagnoses the reproducibility cost of ratio-defined antibody-escape measurements"
+  year: 2026
+  journal: bioRxiv

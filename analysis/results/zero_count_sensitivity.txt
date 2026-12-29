@@ -1,0 +1,48 @@
+====================================================================================================
+Does the diagnostic survive the zero counts it drops?
+====================================================================================================
+
+--- the sweep: each treatment against the committed one ---
+  committed rule reproduced for 51 conditions; largest difference from the committed artifact 0.0
+  of each selection's variants: both counts positive in a median 0.578 (range 0.125 to 0.793); numerator zero in a median 0.135; denominator zero in a median 0.042 (at most 0.107)
+
+  treatment            n  R2 min  median    max  slope  b~1  cross    sign  rho(vr)   rank
+  committed           51   0.001   0.248  0.911  0.553    6   0.38  46/51    0.938    1.0
+  variant_positive    51   0.002    0.36  0.917   0.62    9  0.408  48/51     0.92  0.976
+  pseudocount_1       51     0.0   0.315   0.89  0.595   12  0.277  45/51    0.953  0.913
+  pseudocount_half    51     0.0   0.327  0.856   0.57   10  0.257  45/51     0.95  0.899
+  counts_ge_10        51   0.007   0.244   0.95   0.31    9  0.558  50/51    0.829  0.839
+  (b~1: slopes within 0.1 of one; cross: R2 where the variance change changes sign; sign: conditions whose sign the crossing predicts; rho(vr): Spearman of R2 against variance removed; rank: Spearman of R2 against the committed R2)
+
+  median R2 by count bin, committed median positive barcode count:
+    committed          0.068   0.041    0.65   0.674   0.659
+    variant_positive   0.124   0.064   0.765   0.753   0.729
+    pseudocount_1      0.203   0.099   0.706   0.632   0.377
+    pseudocount_half   0.208   0.103   0.657   0.564   0.334
+    counts_ge_10       0.028   0.029   0.873   0.791   0.769
+    n per bin             12       4       3      15      17
+
+--- the replicate test: the same conditions, each treatment ---
+  66 committed rows, 66 found and re-read, 66 analysed; largest difference 0.0
+
+  treatment           pooled         p  dataset   perm p  FE slope  low half  high half
+  committed            -0.77     4e-14   -0.851  5.0e-05   -0.7247    +0.073     -0.279
+  variant_positive    -0.804     4e-16   -0.882  5.0e-05   -0.7238    +0.109     -0.286
+  pseudocount_1       -0.747     6e-13   -0.825  5.0e-05   -0.6659    -0.078     -0.319
+  pseudocount_half    -0.723     7e-12   -0.809  1.0e-04   -0.6682    -0.084      -0.31
+  counts_ge_10        -0.816     7e-17   -0.846  1.0e-04   -0.6746    +0.248     -0.165
+  (low / high half: median of ratio agreement minus numerator agreement within the half, split at the treatment's own median R2)
+  depletion left between the paired files by the committed matching rule (closest median count): median gap 0.055, at most 0.377; 9 of 66 conditions with a gap above 0.15 and 2 above 0.25
+
+--- the AAV2 A20 endpoint ---
+  14,649 substitutions with a read in any arm; a share of 0.92 positive in all three; denominator zero 0.004, numerator zero 0.019, both zero 0.0
+  committed          n 13,480  R2 0.790  slope +1.051  removed 78%  replicate rho numerator +0.894 -> ratio +0.332
+  pseudocount_1      n 14,649  R2 0.813  slope +1.018  removed 81%  replicate rho numerator +0.908 -> ratio +0.336
+
+--- between treatments ---
+  crossing R2 by treatment: committed 0.38  variant_positive 0.408  pseudocount_1 0.277  pseudocount_half 0.257  counts_ge_10 0.558  (span 0.257 to 0.558)
+  replicate trend, pooled rho -0.816 to -0.723, dataset rho -0.882 to -0.809, permutation p at most 0.0001
+  low half, ratio minus numerator: -0.084 to 0.248, negative in 2 of 5 treatments; high half -0.319 to -0.165
+  largest_r2_drop_under_pseudocount: 0.719 to 0.244 (RSV F, RSV-F-LibB-250723-NirFab-1_prob_escape.csv, median count 438.0)
+  largest_r2_rise_under_pseudocount: 0.146 to 0.438 (Rabies G, A-240331-rescue_4-CR4098-2000-1_prob_escape.csv, median count 3.0)
+

@@ -1,0 +1,15 @@
+analysis,n,statistic,p,note
+"pooled, all conditions",66,-0.770,4.2e-14,conditions are not independent draws
+dataset level (medians),19,-0.851,5.0e-05,"one point per dataset, permutation null"
+within dataset (fixed effects),19,-0.725,7.5e-10,slope on R2 with a free intercept per dataset
+cluster bootstrap (datasets),10000,-0.770,--,95% CI -0.864 to -0.627
+partial correlation (numerator agreement),66,-0.276,2.5e-02,the same for the ratio-of-correlations version is -0.138 (p = 0.27)
+without SARS-CoV-2,31,-0.791,1.2e-07,"all other families; within-dataset slope -1.020 (p = 1.5e-07) on the same subset, so the trend is not a single-virus result"
+without Lassa,56,-0.782,--,10 condition(s) removed; one family removed at a time so the dependence on any single one is visible
+without Nipah,61,-0.760,--,5 condition(s) removed; one family removed at a time so the dependence on any single one is visible
+without RSV,60,-0.775,--,6 condition(s) removed; one family removed at a time so the dependence on any single one is visible
+without SARS-CoV-2,31,-0.791,--,35 condition(s) removed; one family removed at a time so the dependence on any single one is visible
+without influenza,56,-0.742,--,10 condition(s) removed; one family removed at a time so the dependence on any single one is visible
+paired files within 0.15 in depletion,57,-0.759,8.1e-12,of 17 repositories; repository-level rho -0.843 (permutation p = 1.5e-04); within-dataset slope -0.667 (p = 1.6e-07)
+paired files within 0.10 in depletion,50,-0.751,3.3e-10,of 17 repositories; repository-level rho -0.855 (permutation p = 5.0e-05); within-dataset slope -0.704 (p = 3.5e-06)
+R2 with the library's depletion removed,66,-0.581,3.2e-07,"partial correlation; the depletion with R2 removed gives -0.012 (p = 0.92), so R2 is not a stand-in for depletion"

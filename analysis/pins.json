@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "organisation": "dms-vep",
+  "recorded": "2026-09-27",
+  "note": "Commit pins for every dataset the analyses read. The code fetches at these revisions rather than at the default branch, so a re-run reads the same bytes the committed artifacts were produced from. Refresh deliberately with analysis/10_manage_pins.py --update, and only when the resulting changes to the artifacts have been reviewed.",
+  "repositories": {
+    "dms-vep/RSV_Long_F_DMS": {
+      "commit": "3ecdfaa661304e3c284acdbeacc9662d2baa1dd9",
+      "date": "2026-09-16"
+    },
+    "dms-vep/LASV_Josiah_GP_DMS": {
+      "commit": "d7d4b363cc1c9b0e1ad1028d435ada0bc256e8fb",
+      "date": "2024-07-17"
+    },
+    "dms-vep/LASV_Josiah_GP_DMS_Scripps_mABs": {
+      "commit": "9e7f997136d6dc325959447f61361a9a94c51894",
+      "date": "2025-04-16"
+    },
+    "dms-vep/Nipah_Malaysia_F_DMS": {
+      "commit": "c97df88b1dc570b10d3b62a020e348f390cf8667",
+      "date": "2026-02-20"
+    },
+    "dms-vep/Nipah_Malaysia_RBP_Minibinder_DMS": {
+      "commit": "e46c09a65c9ab40f78ee78b165961e02c8252957",
+      "date": "2026-07-15"
+    },
+    "dms-vep/Nipah_Malaysia_RBP_DMS_mAb_8G3": {
+      "commit": "13566ae196595152a518ea6bebb342abb1ed40af",
+      "date": "2025-02-06"
+    },
+    "dms-vep/SARS-CoV-2_KP.3.1.1_spike_DMS": {
+      "commit": "73200f4bc0b7203c0c79efe8d4f05e4ad93aacd1",
+      "date": "2025-10-14"
+    },
+    "dms-vep/SARS-CoV-2_XBB.1.5_RBD_DMS": {
+      "commit": "b4e40d16fd9ac772805cd56b7fdbfe026162ed7e",
+      "date": "2023-11-16"
+    },
+    "dms-vep/SARS-CoV-2_XBB.1.5_RBD_DMS_mAB-52": {
+      "commit": "c5a47e4269af370dd15c45843aed64f149078100",
+      "date": "2024-02-20"
+    },
+    "dms-vep/SARS-CoV-2_XBB.1.5_RBD_DMS_SC27": {
+      "commit": "cf0efa0e8cb0d4dece5c4b4d6bc9c0d2c45a0708",
+      "date": "2024-03-07"
+    },
+    "dms-vep/SARS-CoV-2_XBB.1.5_spike_DMS": {
+      "commit": "ef1e4a9b6cb816aa5137e181324159f7771fafb5",
+      "date": "2024-09-22"
+    },
+    "dms-vep/SARS-CoV-2_XBB.1.5_spike_DMS_Barnes_mAbs": {
+      "commit": "8c977b907a4975f9a7418336b60e85a6ffb7fcf8",
+      "date": "2024-01-20"
+    },
+    "dms-vep/SARS-CoV-2_XBB.1.5_spike_DMS_VRC_mAbs": {
+      "commit": "afdde43c8e39e1df563118734142bf3d1d70aae5",
+      "date": "2024-02-17"
+    },
+    "dms-vep/SARS-CoV-2_XBB.1.5_spike_DMS_infant_sera": {
+      "commit": "ead2d6c2111818740c86fc543b4c2e061cdc067f",
+      "date": "2025-01-21"
+    },
+    "dms-vep/Flu_H5_American-Wigeon_South-Carolina_2021-H5N1_DMS": {
+      "commit": "b37fe337eaf9a4748ab56c115996770e731a6285",
+      "date": "2025-09-22"
+    },
+    "dms-vep/229E_spike_1984_DMS": {
+      "commit": "2c0cc6ad4ede9cf34bc249fdd48d408819d9144c",
+      "date": "2026-09-17"
+    },
+    "dms-vep/CHIKV-181-25-E-DMS": {
+      "commit": "909c19d37c138e91e6660696e8f2463805510462",
+      "date": "2026-09-25"
+    },
+    "dms-vep/Flu_H3_Massachusetts2022_DMS": {
+      "commit": "3dc9d0c8957bb40a6e4a8462b66c6faad3a06a3b",
+      "date": "2025-12-02"
+    },
+    "dms-vep/Flu_H7_Anhui13_DMS": {
+      "commit": "dadddafa5ee94c8ec35b376be12d0a84a6eddfaa",
+      "date": "2026-02-26"
+    },
+    "dms-vep/HIV_Envelope_BF520_DMS_04-A06": {
+      "commit": "eca35f6020b27272606aa7549fa4b035b24e14e8",
+      "date": "2024-01-24"
+    },
+    "dms-vep/HIV_Envelope_TRO11_DMS_007": {
+      "commit": "78e06b9c31ccd49fa3f114ad5559330830cdaae4",
+      "date": "2025-04-22"
+    },
+    "dms-vep/Nipah_Malaysia_RBP_DMS": {
+      "commit": "e22293af102727b358bfde5fae0f2751e90c3238",
+      "date": "2025-04-08"
+    },
+    "dms-vep/RABV_Pasteur_G_DMS": {
+      "commit": "e33449c268e8f2c7e7c9485c8305a0b3cd6e08ca",
+      "date": "2024-12-19"
+    },
+    "dms-vep/SARS-CoV-2_Delta_spike_DMS_REGN10933": {
+      "commit": "717423f6dfdf5f44d04d9dc1cb08971da4dda8d1",
+      "date": "2023-01-02"
+    },
+    "dms-vep/SARS-CoV-2_Omicron_BA.2_spike_DMS": {
+      "commit": "f96e62d8d5699755853ac187976c73d892733514",
+      "date": "2023-08-22"
+    },
+    "dms-vep/Flu-H5N1-American-Wigeon-2021-HA-tufted-duck-MHCII-DMS": {
+      "commit": "4fe475858c8a7de4d2ad01571bedc8543c138d3a",
+      "date": "2026-07-22"
+    },
+    "dms-vep/Flu_H5N1_American-Wigeon_2021_HA_DMS_cattle_Penn_sera": {
+      "commit": "3935ce9fa0a17d7b9cfdb3149d1884a942e50a5d",
+      "date": "2025-10-31"
+    },
+    "dms-vep/SARS-CoV-2_XBB.1.5_RBD_DMS_mAbs_Klein_Gruell": {
+      "commit": "a0e3daa4dc33c1c0b389db10e8a9c0e218c12ed0",
+      "date": "2025-08-05"
+    },
+    "dms-vep/SARS-CoV-2_XBB.1.5_spike_DMS_NIH_Penn_mAbs": {
+      "commit": "48ee7e27f976f4f4d2e1d8ff3f0fa3e07fe746dc",
+      "date": "2025-11-29"
+    },
+    "dms-vep/SARS-CoV-2_XBB.1.5_spike_DMS_VRC_A43-10.4": {
+      "commit": "06b50e727a8d1db35cd26412adfa6598b9d0f47e",
+      "date": "2025-05-21"
+    },
+    "dms-vep/SARS-CoV-2_XBB.1.5_spike_DMS_mAbs": {
+      "commit": "1375bc7f6cf0572ac1b12f38f2200b7c6bc8d944",
+      "date": "2025-08-05"
+    },
+    "dms-vep/Tufted-duck-MHCII-DMS": {
+      "commit": "dade02be3b846df4d601a481135d0d9ecedeff2c",
+      "date": "2026-07-22"
+    }
+  }
+}

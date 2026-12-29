@@ -1,0 +1,181 @@
+======================================================================================================================
+The top of an escape map, re-checked: chance level, universe, ties, selection strength, zero counts
+======================================================================================================================
+
+--- Clesrovimab-IgG ---
+  first_file       RSV-F-LibA-250526-Cles-1           depleted 0.413 median   426  |  RSV-F-LibB-250709-Cles-1           depleted 0.375 median   157
+  matched_by_count RSV-F-LibA-250526-Cles-1           depleted 0.413 median   426  |  RSV-F-LibB-250709-Cles-3           depleted 0.512 median   333
+  matched          10 file pairs with depletion within 0.15: library A 0.413 to 0.536, library B 0.375 to 0.611
+  own universes 7,214 and 7,699; shared 6,617 (0.917 of A, 0.859 of B); with a read in either arm 7,996 and 8,102
+    first_file  own     rat   0 (exp 0.07, ties  1)   num   0 (exp 0.07, ties  1)   fit   0 (exp 0.07, ties  1)
+    first_file  shared  rat   0 (exp 0.09, ties  1)   num   0 (exp 0.09, ties  1)   fit   0 (exp 0.09, ties  1)
+    matched     own     rat   0 (exp 0.07, ties  1)   num   0 (exp 0.07, ties  1)   fit   0 (exp 0.07, ties  1)
+    matched     shared  rat   0 (exp 0.10, ties  1)   num   0 (exp 0.10, ties  1)   fit   0 (exp 0.10, ties  1)
+    matched pairs, median denominator of the ratio's top 25: own 11 against a universe median of 1129; shared 25 against 1240; with a pseudocount 25 of the top 25 have no control reads
+
+--- Nirsevimab-IgG ---
+  first_file       RSV-F-LibA-250402-Nir-104          depleted 0.444 median   425  |  RSV-F-LibB-250402-Nir-104          depleted 0.308 median   297
+  matched_by_count RSV-F-LibA-250402-Nir-26           depleted 0.444 median   341  |  RSV-F-LibB-250402-Nir-26           depleted 0.289 median   311
+  matched          9 file pairs with depletion within 0.15: library A 0.380 to 0.444, library B 0.289 to 0.567
+  own universes 6,533 and 7,239; shared 5,986 (0.916 of A, 0.827 of B); with a read in either arm 7,503 and 7,659
+    first_file  own     rat   0 (exp 0.08, ties  1)   num   0 (exp 0.08, ties  1)   fit   0 (exp 0.08, ties  1)
+    first_file  shared  rat   0 (exp 0.10, ties  1)   num   0 (exp 0.10, ties  1)   fit   0 (exp 0.10, ties  1)
+    matched     own     rat   0 (exp 0.08, ties  1)   num   0 (exp 0.08, ties  1)   fit   0 (exp 0.08, ties  1)
+    matched     shared  rat   0 (exp 0.10, ties  1)   num   0 (exp 0.10, ties  1)   fit   0 (exp 0.10, ties  1)
+    matched pairs, median denominator of the ratio's top 25: own 6 against a universe median of 980; shared 27 against 1083; with a pseudocount 25 of the top 25 have no control reads
+
+--- Palivizumab-IgG ---
+  first_file       RSV-F-LibA-250611-Pal-1            depleted 0.598 median   355  |  RSV-F-LibB-250716-Pal-1            depleted 0.795 median  1078
+  matched_by_count RSV-F-LibA-250611-Pal-3            depleted 0.857 median   602  |  RSV-F-LibB-250716-Pal-1            depleted 0.795 median  1078
+  matched          7 file pairs with depletion within 0.15: library A 0.780 to 0.857, library B 0.795 to 0.936
+  own universes 6,510 and 4,643; shared 3,800 (0.584 of A, 0.818 of B); with a read in either arm 8,353 and 7,883
+    first_file  own     rat   0 (exp 0.08, ties  1)   num   0 (exp 0.08, ties  1)   fit   4 (exp 0.08, ties  7)
+    first_file  shared  rat   1 (exp 0.16, ties  1)   num   0 (exp 0.16, ties  1)   fit   5 (exp 0.16, ties  1)
+    matched     own     rat   0 (exp 0.07, ties  1)   num  13 (exp 0.07, ties  1)   fit   4 (exp 0.07, ties  2)
+    matched     shared  rat   1 (exp 0.64, ties  1)   num  13 (exp 0.64, ties  1)   fit   5 (exp 0.64, ties  1)
+    matched pairs, median denominator of the ratio's top 25: own 20 against a universe median of 1564; shared 45 against 2332; with a pseudocount 5 of the top 25 have no control reads
+
+--- RSM01-IgG ---
+  first_file       RSV-F-LibA-250611-RSM01-1          depleted 0.434 median   245  |  RSV-F-LibB-250725-RSM01-1          depleted 0.828 median  1038
+  matched_by_count RSV-F-LibA-250611-RSM01-2          depleted 0.516 median   451  |  RSV-F-LibB-250725-RSM01-1          depleted 0.828 median  1038
+  matched          1 file pairs with depletion within 0.15: library A 0.741 to 0.741, library B 0.828 to 0.828
+  own universes 7,377 and 4,147; shared 3,766 (0.511 of A, 0.908 of B); with a read in either arm 8,166 and 7,701
+    first_file  own     rat   0 (exp 0.08, ties  1)   num   2 (exp 0.08, ties  1)   fit   8 (exp 0.08, ties  1)
+    first_file  shared  rat   0 (exp 0.17, ties  1)   num   2 (exp 0.17, ties  1)   fit  10 (exp 0.17, ties  1)
+    matched     own     rat   0 (exp 0.08, ties  1)   num   4 (exp 0.08, ties  1)   fit   8 (exp 0.08, ties  1)
+    matched     shared  rat   1 (exp 0.23, ties  1)   num   4 (exp 0.23, ties  1)   fit  10 (exp 0.23, ties  1)
+    matched pairs, median denominator of the ratio's top 25: own 20 against a universe median of 1957; shared 30 against 3814; with a pseudocount 3 of the top 25 have no control reads
+
+--- Suptavumab-IgG ---
+  first_file       RSV-F-LibA-250611-Suptav-1         depleted 0.370 median   238  |  RSV-F-LibB-250718-Suptav-1         depleted 0.614 median   337
+  matched_by_count RSV-F-LibA-250611-Suptav-2         depleted 0.387 median   235  |  RSV-F-LibB-250718-Suptav-2         depleted 0.752 median   236
+  matched          2 file pairs with depletion within 0.15: library A 0.668 to 0.668, library B 0.614 to 0.752
+  own universes 7,660 and 6,481; shared 5,879 (0.767 of A, 0.907 of B); with a read in either arm 8,251 and 8,079
+    first_file  own     rat   0 (exp 0.07, ties  1)   num   0 (exp 0.07, ties  1)   fit   1 (exp 0.07, ties  1)
+    first_file  shared  rat   0 (exp 0.11, ties  1)   num   0 (exp 0.11, ties  1)   fit   3 (exp 0.11, ties  1)
+    matched     own     rat   0 (exp 0.08, ties  1)   num   2 (exp 0.08, ties  1)   fit   1 (exp 0.08, ties  1)
+    matched     shared  rat   0 (exp 0.15, ties  1)   num   2 (exp 0.15, ties  1)   fit   5 (exp 0.15, ties  1)
+    matched pairs, median denominator of the ratio's top 25: own 19 against a universe median of 2422; shared 24 against 3850; with a pseudocount 2 of the top 25 have no control reads
+
+--- hSerum_1_hSera ---
+  first_file       RSV-F-LibA-260406-hSerum_1-1       depleted 0.678 median   358  |  RSV-F-LibB-260406-hSerum_1-1       depleted 0.506 median   244
+  matched_by_count RSV-F-LibA-260406-hSerum_1-3       depleted 0.825 median   544  |  RSV-F-LibB-260406-hSerum_1-3       depleted 0.716 median   590
+  matched          8 file pairs with depletion within 0.15: library A 0.678 to 0.848, library B 0.691 to 0.716
+  own universes 5,641 and 7,094; shared 4,740 (0.84 of A, 0.668 of B); with a read in either arm 7,940 and 8,217
+    first_file  own     rat   0 (exp 0.07, ties  1)   num   2 (exp 0.07, ties  1)   fit   0 (exp 0.07, ties  1)
+    first_file  shared  rat   0 (exp 0.13, ties  1)   num   4 (exp 0.13, ties  1)   fit   0 (exp 0.13, ties  1)
+    matched     own     rat   0 (exp 0.07, ties  1)   num   0 (exp 0.07, ties  1)   fit   0 (exp 0.07, ties  1)
+    matched     shared  rat   1 (exp 0.25, ties  1)   num   0 (exp 0.25, ties  1)   fit   0 (exp 0.25, ties  1)
+    matched pairs, median denominator of the ratio's top 25: own 20 against a universe median of 494; shared 26 against 561; with a pseudocount 25 of the top 25 have no control reads
+
+--- hSerum_2_hSera ---
+  first_file       RSV-F-LibA-260422-hSerum_2-1       depleted 0.498 median   567  |  RSV-F-LibB-260422-hSerum_2-1       depleted 0.615 median   556
+  matched_by_count RSV-F-LibA-260422-hSerum_2-1       depleted 0.498 median   567  |  RSV-F-LibB-260422-hSerum_2-1       depleted 0.615 median   556
+  matched          9 file pairs with depletion within 0.15: library A 0.498 to 0.851, library B 0.615 to 0.823
+  own universes 7,132 and 6,381; shared 5,349 (0.75 of A, 0.838 of B); with a read in either arm 8,330 and 8,351
+    first_file  own     rat   0 (exp 0.07, ties  1)   num   2 (exp 0.07, ties  1)   fit   0 (exp 0.07, ties  1)
+    first_file  shared  rat   0 (exp 0.12, ties  1)   num   2 (exp 0.12, ties  1)   fit   0 (exp 0.12, ties  1)
+    matched     own     rat   0 (exp 0.07, ties  1)   num   2 (exp 0.07, ties  1)   fit   0 (exp 0.07, ties  1)
+    matched     shared  rat   0 (exp 0.16, ties  1)   num   2 (exp 0.16, ties  1)   fit   0 (exp 0.16, ties  1)
+    matched pairs, median denominator of the ratio's top 25: own 29 against a universe median of 1000; shared 35 against 1374; with a pseudocount 25 of the top 25 have no control reads
+
+--- hSerum_3_hSera ---
+  first_file       RSV-F-LibA-260422-hSerum_3-1       depleted 0.473 median   420  |  RSV-F-LibB-260422-hSerum_3-1       depleted 0.528 median   464
+  matched_by_count RSV-F-LibA-260422-hSerum_3-1       depleted 0.473 median   420  |  RSV-F-LibB-260422-hSerum_3-1       depleted 0.528 median   464
+  matched          6 file pairs with depletion within 0.15: library A 0.473 to 0.871, library B 0.528 to 0.789
+  own universes 7,243 and 6,946; shared 5,809 (0.802 of A, 0.836 of B); with a read in either arm 8,346 and 8,401
+    first_file  own     rat   0 (exp 0.07, ties  1)   num   2 (exp 0.07, ties  1)   fit   0 (exp 0.07, ties  1)
+    first_file  shared  rat   0 (exp 0.11, ties  1)   num   2 (exp 0.11, ties  1)   fit   0 (exp 0.11, ties  1)
+    matched     own     rat   0 (exp 0.07, ties  1)   num   1 (exp 0.07, ties  1)   fit   0 (exp 0.07, ties  1)
+    matched     shared  rat   0 (exp 0.17, ties  1)   num   1 (exp 0.17, ties  1)   fit   0 (exp 0.17, ties  1)
+    matched pairs, median denominator of the ratio's top 25: own 30 against a universe median of 1065; shared 37 against 1347; with a pseudocount 25 of the top 25 have no control reads
+
+--- hSerum_4_hSera ---
+  first_file       RSV-F-LibA-260429-hSerum_4-1       depleted 0.831 median   820  |  RSV-F-LibB-260429-hSerum_4-1       depleted 0.761 median   475
+  matched_by_count RSV-F-LibA-260429-hSerum_4-3       depleted 0.970 median  1326  |  RSV-F-LibB-260429-hSerum_4-3       depleted 0.967 median  1296
+  matched          7 file pairs with depletion within 0.15: library A 0.831 to 0.970, library B 0.761 to 0.967
+  own universes 3,191 and 4,114; shared 2,330 (0.73 of A, 0.566 of B); with a read in either arm 5,892 and 6,478
+    first_file  own     rat   0 (exp 0.11, ties  1)   num   3 (exp 0.11, ties  1)   fit   0 (exp 0.11, ties  1)
+    first_file  shared  rat   1 (exp 0.27, ties  1)   num   5 (exp 0.27, ties  1)   fit   0 (exp 0.27, ties  1)
+    matched     own     rat   0 (exp 0.11, ties  1)   num   1 (exp 0.11, ties  1)   fit   0 (exp 0.11, ties  1)
+    matched     shared  rat   3 (exp 1.25, ties  1)   num   4 (exp 1.25, ties  1)   fit   1 (exp 1.25, ties  1)
+    matched pairs, median denominator of the ratio's top 25: own 90 against a universe median of 787; shared 134 against 1030; with a pseudocount 25 of the top 25 have no control reads
+
+--- hSerum_5_hSera ---
+  first_file       RSV-F-LibA-260422-hSerum_5-1       depleted 0.536 median   530  |  RSV-F-LibB-260422-hSerum_5-1       depleted 0.626 median   606
+  matched_by_count RSV-F-LibA-260422-hSerum_5-2       depleted 0.700 median   829  |  RSV-F-LibB-260422-hSerum_5-2       depleted 0.709 median   853
+  matched          9 file pairs with depletion within 0.15: library A 0.536 to 0.869, library B 0.626 to 0.875
+  own universes 6,911 and 6,374; shared 5,163 (0.747 of A, 0.81 of B); with a read in either arm 8,309 and 8,360
+    first_file  own     rat   0 (exp 0.07, ties  1)   num   2 (exp 0.07, ties  1)   fit   0 (exp 0.07, ties  1)
+    first_file  shared  rat   0 (exp 0.12, ties  1)   num   2 (exp 0.12, ties  1)   fit   1 (exp 0.12, ties  2)
+    matched     own     rat   0 (exp 0.07, ties  1)   num   0 (exp 0.07, ties  1)   fit   1 (exp 0.07, ties  1)
+    matched     shared  rat   0 (exp 0.26, ties  1)   num   2 (exp 0.26, ties  1)   fit   2 (exp 0.26, ties  1)
+    matched pairs, median denominator of the ratio's top 25: own 23 against a universe median of 976; shared 32 against 1125; with a pseudocount 23 of the top 25 have no control reads
+
+======================================================================================================================
+SUMMARY over 10 antibodies -- first_file pair
+  depletion gap, first_file       median 0.127, at most 0.394, 4 antibodies above 0.15
+  depletion gap, matched_by_count median 0.104, at most 0.365, 3 antibodies above 0.15
+  depletion gap, matched          median 0.083, at most 0.123, 0 antibodies above 0.15
+  own
+    top 25, ratio     median 0/25, at most 0, 0/10 with any overlap, expected median 0.07, pooled fold 0.0; strict 0, extended 0, largest tie block 1
+    top 25, numerator median 2/25, at most 3, 6/10 with any overlap, expected median 0.07, pooled fold 16.5; strict 12, extended 13, largest tie block 1
+    top 25, fitted    median 0/25, at most 8, 3/10 with any overlap, expected median 0.07, pooled fold 16.5; strict 12, extended 13, largest tie block 7
+    numerator against ratio, paired Wilcoxon p = 0.031
+    pooled fold over chance by depth: k=10: rat 0.0 num 31.2 fit 15.6   k=25: rat 0.0 num 16.5 fit 16.5   k=50: rat 1.0 num 11.1 fit 8.3   k=100: rat 1.0 num 7.1 fit 4.7
+    as published                               median 0, any 0/10, expected median 0.07, pooled fold 0.0
+    without the publication filter             median 0, any 0/10, expected median 0.02, pooled fold 0.0
+    denominator at or above its median         median 0, any 3/10, expected median 0.12, pooled fold 5.6
+    denominator at or above its 75th percentile median 0, any 4/10, expected median 0.17, pooled fold 9.4
+    top 100                                    median 1, any 9/10, expected median 1.19, pooled fold 1.0
+    pseudocount, zero counts included          median 0, any 2/10, expected median 0.07, pooled fold 2.7
+  shared
+    top 25, ratio     median 0/25, at most 1, 2/10 with any overlap, expected median 0.12, pooled fold 1.4; strict 2, extended 2, largest tie block 1
+    top 25, numerator median 2/25, at most 5, 6/10 with any overlap, expected median 0.12, pooled fold 12.3; strict 17, extended 17, largest tie block 1
+    top 25, fitted    median 0/25, at most 10, 4/10 with any overlap, expected median 0.12, pooled fold 13.8; strict 18, extended 19, largest tie block 2
+    numerator against ratio, paired Wilcoxon p = 0.031
+    pooled fold over chance by depth: k=10: rat 4.5 num 18.1 fit 18.1   k=25: rat 1.4 num 12.3 fit 13.8   k=50: rat 1.4 num 7.1 fit 8.1   k=100: rat 2.1 num 4.6 fit 4.3
+    as published                               median 0, any 2/10, expected median 0.12, pooled fold 1.4
+    without the publication filter             median 0, any 2/10, expected median 0.12, pooled fold 1.5
+    denominator at or above its median         median 1, any 7/10, expected median 0.30, pooled fold 5.8
+    denominator at or above its 75th percentile median 2, any 8/10, expected median 0.81, pooled fold 4.2
+    top 100                                    median 4, any 10/10, expected median 1.90, pooled fold 2.1
+    pseudocount, zero counts included          median 0, any 2/10, expected median 0.08, pooled fold 2.3
+
+SUMMARY over 10 antibodies -- matched pair
+  depletion gap, first_file       median 0.127, at most 0.394, 4 antibodies above 0.15
+  depletion gap, matched_by_count median 0.104, at most 0.365, 3 antibodies above 0.15
+  depletion gap, matched          median 0.083, at most 0.123, 0 antibodies above 0.15
+  own
+    top 25, ratio     median 0/25, at most 0, 0/10 with any overlap, expected median 0.07, pooled fold 0.0; strict 0, extended 0, largest tie block 1
+    top 25, numerator median 1/25, at most 13, 6/10 with any overlap, expected median 0.07, pooled fold 29.2; strict 23, extended 23, largest tie block 1
+    top 25, fitted    median 0/25, at most 8, 4/10 with any overlap, expected median 0.07, pooled fold 17.7; strict 13, extended 14, largest tie block 2
+    numerator against ratio, paired Wilcoxon p = 0.031
+    pooled fold over chance by depth: k=10: rat 0.0 num 46.5 fit 23.3   k=25: rat 0.0 num 29.2 fit 17.7   k=50: rat 1.3 num 20.0 fit 9.5   k=100: rat 2.0 num 8.5 fit 5.8
+    as published                               median 0, any 0/10, expected median 0.07, pooled fold 0.0
+    without the publication filter             median 0, any 0/10, expected median 0.03, pooled fold 0.0
+    denominator at or above its median         median 0, any 4/10, expected median 0.12, pooled fold 22.1
+    denominator at or above its 75th percentile median 0, any 4/10, expected median 0.18, pooled fold 14.8
+    top 100                                    median 2, any 10/10, expected median 1.20, pooled fold 2.0
+    pseudocount, zero counts included          median 0, any 0/10, expected median 0.07, pooled fold 0.0
+  shared
+    top 25, ratio     median 0/25, at most 3, 4/10 with any overlap, expected median 0.20, pooled fold 1.8; strict 6, extended 6, largest tie block 1
+    top 25, numerator median 2/25, at most 13, 7/10 with any overlap, expected median 0.20, pooled fold 8.4; strict 27, extended 28, largest tie block 1
+    top 25, fitted    median 0/25, at most 10, 5/10 with any overlap, expected median 0.20, pooled fold 6.9; strict 21, extended 23, largest tie block 1
+    numerator against ratio, paired Wilcoxon p = 0.031
+    pooled fold over chance by depth: k=10: rat 1.9 num 16.9 fit 11.3   k=25: rat 1.8 num 8.4 fit 6.9   k=50: rat 2.6 num 6.0 fit 5.2   k=100: rat 2.4 num 3.1 fit 3.0
+    as published                               median 0, any 4/10, expected median 0.20, pooled fold 1.8
+    without the publication filter             median 0, any 4/10, expected median 0.20, pooled fold 1.8
+    denominator at or above its median         median 3, any 9/10, expected median 0.48, pooled fold 8.3
+    denominator at or above its 75th percentile median 4, any 10/10, expected median 1.39, pooled fold 3.3
+    top 100                                    median 11, any 10/10, expected median 3.23, pooled fold 2.4
+    pseudocount, zero counts included          median 0, any 0/10, expected median 0.08, pooled fold 0.0
+
+HEADLINE, computed over the antibodies
+  ratio head 0 of 25 for every antibody, own universe: {'first_file': True, 'matched': True}; largest shared-universe overlap {'first_file': 1, 'matched': 3}
+  numerator, own universe: median {'first_file': 2.0, 'matched': 1.0}, at most {'first_file': 3, 'matched': 13}, with any overlap {'first_file': 6, 'matched': 6}
+  fitted, own universe, committed pair: median {'first_file': 0.0}, at most 8, with any overlap 3, largest tie block 7; ratio's largest tie block 1
+  denominator at or above its median, matched pairs, own universe: {'Clesrovimab-IgG': 0, 'Nirsevimab-IgG': 1, 'Palivizumab-IgG': 11, 'RSM01-IgG': 10, 'Suptavumab-IgG': 6, 'hSerum_1_hSera': 0, 'hSerum_2_hSera': 0, 'hSerum_3_hSera': 0, 'hSerum_4_hSera': 0, 'hSerum_5_hSera': 0}; recovered in 3 antibodies, at most 1 in the others
+  pseudocount: any overlap, own {'first_file': 2, 'matched': 0}, shared {'first_file': 2, 'matched': 0}; top 25 without control reads {'Clesrovimab-IgG': 25, 'Nirsevimab-IgG': 25, 'Palivizumab-IgG': 5, 'RSM01-IgG': 3, 'Suptavumab-IgG': 2, 'hSerum_1_hSera': 25, 'hSerum_2_hSera': 25, 'hSerum_3_hSera': 25, 'hSerum_4_hSera': 25, 'hSerum_5_hSera': 23}; all 25 in 6 antibodies
+  denominator of the ratio's top 25 as a share of the universe median, matched pairs: own [0.006, 0.1], shared [0.006, 0.128]
+

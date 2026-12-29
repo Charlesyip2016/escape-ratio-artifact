@@ -1,0 +1,10 @@
+{
+  "screened_rows": 80,
+  "screened_repositories": 22,
+  "rows_below_numerator_agreement": 3,
+  "rows_with_numerator_agreement": 77,
+  "non_antibody_rows": 10,
+  "duplicate_rows": 1,
+  "primary_rows": 66,
+  "primary_repositories": 19
+}

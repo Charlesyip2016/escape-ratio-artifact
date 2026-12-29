@@ -1,0 +1,124 @@
+{
+  "n_conditions": 66,
+  "n_excluded": 0,
+  "n_datasets": 19,
+  "conditions_per_dataset": {
+    "min": 1,
+    "max": 6
+  },
+  "pooled": {
+    "delta_rho": {
+      "rho": -0.77,
+      "p": 4.163935592233244e-14,
+      "n": 66
+    },
+    "kept": {
+      "rho": -0.777,
+      "p": 1.811574845218567e-14,
+      "n": 66
+    }
+  },
+  "dataset_level": {
+    "delta_rho": {
+      "rho": -0.851,
+      "p": 3.889959117183749e-06,
+      "permutation_p": 4.999750012499375e-05,
+      "n": 19
+    },
+    "kept": {
+      "rho": -0.826,
+      "p": 1.3015197363823486e-05,
+      "permutation_p": 4.999750012499375e-05,
+      "n": 19
+    }
+  },
+  "fixed_effects": {
+    "delta_rho": {
+      "slope": -0.7247,
+      "se": 0.0938,
+      "t": -7.728,
+      "p": 7.460396299429172e-10,
+      "n_datasets": 19,
+      "dof": 46
+    },
+    "kept": {
+      "slope": -2.9939,
+      "se": 0.6881,
+      "t": -4.351,
+      "p": 7.468458139566725e-05,
+      "n_datasets": 19,
+      "dof": 46
+    }
+  },
+  "partial_correlation": {
+    "delta_rho": {
+      "rho": -0.276,
+      "p": 0.025078242594396047
+    },
+    "kept": {
+      "rho": -0.138,
+      "p": 0.27003288253700025
+    }
+  },
+  "cluster_bootstrap": {
+    "delta_rho": {
+      "ci_low": -0.864,
+      "ci_high": -0.627,
+      "n_bootstrap": 10000
+    },
+    "kept": {
+      "ci_low": -0.845,
+      "ci_high": -0.668,
+      "n_bootstrap": 10000
+    },
+    "fixed_effects_slope": {
+      "ci_low": -1.076,
+      "ci_high": -0.51
+    }
+  },
+  "leave_one_dataset_out": {
+    "delta_rho": {
+      "min": -0.816,
+      "max": -0.747
+    },
+    "kept": {
+      "min": -0.801,
+      "max": -0.761
+    }
+  },
+  "without_sars_cov_2": {
+    "n_conditions": 31,
+    "n_datasets": 8,
+    "pooled_rho": -0.791,
+    "pooled_p": 1.190978618875914e-07,
+    "within_dataset_slope": -1.0198,
+    "within_dataset_p": 1.452934572375521e-07
+  },
+  "by_family": {
+    "Lassa": {
+      "removed": 10,
+      "n_remaining": 56,
+      "pooled_rho": -0.782
+    },
+    "Nipah": {
+      "removed": 5,
+      "n_remaining": 61,
+      "pooled_rho": -0.76
+    },
+    "RSV": {
+      "removed": 6,
+      "n_remaining": 60,
+      "pooled_rho": -0.775
+    },
+    "SARS-CoV-2": {
+      "removed": 35,
+      "n_remaining": 31,
+      "pooled_rho": -0.791
+    },
+    "influenza": {
+      "removed": 10,
+      "n_remaining": 56,
+      "pooled_rho": -0.742
+    }
+  }
+}

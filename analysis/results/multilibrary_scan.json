@@ -1,0 +1,285 @@
+[
+  {
+    "repo": "RSV_Long_F_DMS",
+    "libraries": [
+      "LibA",
+      "LibB"
+    ],
+    "n_shared_conditions": 17,
+    "examples": [
+      "RSV-F--1A2-Fab",
+      "RSV-F--1B6-Fab",
+      "RSV-F--Cles",
+      "RSV-F--ClesFab"
+    ]
+  },
+  {
+    "repo": "Tufted-duck-MHCII-DMS",
+    "libraries": [
+      "Lib1",
+      "Lib2"
+    ],
+    "n_shared_conditions": 1,
+    "examples": [
+      "260529-H5"
+    ]
+  },
+  {
+    "repo": "Flu-H5N1-American-Wigeon-2021-HA-tufted-duck-MHCII-DMS",
+    "libraries": [
+      "Lib1",
+      "Lib2"
+    ],
+    "n_shared_conditions": 2,
+    "examples": [
+      "251218-duck_MHCII",
+      "260107-duck_MHCII"
+    ]
+  },
+  {
+    "repo": "LASV_Josiah_GP_DMS",
+    "libraries": [
+      "LibA",
+      "LibB"
+    ],
+    "n_shared_conditions": 27,
+    "examples": [
+      "220706-377H-1.25",
+      "220706-377H-20",
+      "220706-377H-5",
+      "220706-89F-20"
+    ]
+  },
+  {
+    "repo": "Nipah_Malaysia_RBP_Minibinder_DMS",
+    "libraries": [
+      "LibA",
+      "LibB"
+    ],
+    "n_shared_conditions": 2,
+    "examples": [
+      "240723-CHO-C6-sol23-monomer",
+      "240723-CHO-C6-sol23-oligomer"
+    ]
+  },
+  {
+    "repo": "Flu_H5N1_American-Wigeon_2021_HA_DMS_cattle_Penn_sera",
+    "libraries": [
+      "Lib1",
+      "Lib2"
+    ],
+    "n_shared_conditions": 6,
+    "examples": [
+      "230822-pH",
+      "231002-pH",
+      "250625-cattle-1100",
+      "250625-cattle-1188"
+    ]
+  },
+  {
+    "repo": "Nipah_Malaysia_F_DMS",
+    "libraries": [
+      "LibA",
+      "LibB"
+    ],
+    "n_shared_conditions": 3,
+    "examples": [
+      "250415-NipahF-CHO-bEFNB3-12B2",
+      "250429-NipahF-CHO-bEFNB3-1F2",
+      "250605-NipahF-CHO-bEFNB3-1F2"
+    ]
+  },
+  {
+    "repo": "SARS-CoV-2_XBB.1.5_spike_DMS_NIH_Penn_mAbs",
+    "libraries": [
+      "Lib1",
+      "Lib2"
+    ],
+    "n_shared_conditions": 5,
+    "examples": [
+      "250404-B09",
+      "250404-B12",
+      "250404-C09",
+      "250404-C12"
+    ]
+  },
+  {
+    "repo": "SARS-CoV-2_KP.3.1.1_spike_DMS",
+    "libraries": [
+      "Lib1",
+      "Lib2"
+    ],
+    "n_shared_conditions": 26,
+    "examples": [
+      "250301-monomeric_ACE2",
+      "250302-sera-087C_CS",
+      "250302-sera-087C_SR",
+      "250302-sera-404C_CS"
+    ]
+  },
+  {
+    "repo": "Flu_H5_American-Wigeon_South-Carolina_2021-H5N1_DMS",
+    "libraries": [
+      "Lib1",
+      "Lib2"
+    ],
+    "n_shared_conditions": 46,
+    "examples": [
+      "230613-sera-1-05",
+      "230630-sera-1-01",
+      "230630-sera-1-02",
+      "230630-sera-1-03"
+    ]
+  },
+  {
+    "repo": "SARS-CoV-2_XBB.1.5_RBD_DMS_mAbs_Klein_Gruell",
+    "libraries": [
+      "Lib1",
+      "Lib2"
+    ],
+    "n_shared_conditions": 2,
+    "examples": [
+      "230705-antibody_A5",
+      "230705-antibody_E8"
+    ]
+  },
+  {
+    "repo": "SARS-CoV-2_XBB.1.5_spike_DMS_mAbs",
+    "libraries": [
+      "Lib1",
+      "Lib2"
+    ],
+    "n_shared_conditions": 3,
+    "examples": [
+      "230815-mAb-2E7_12.96_mediumACE2",
+      "230815-mAb-2E7_3.24_mediumACE2",
+      "230815-mAb-2E7_51.84_mediumACE2"
+    ]
+  },
+  {
+    "repo": "SARS-CoV-2_XBB.1.5_spike_DMS_VRC_A43-10.4",
+    "libraries": [
+      "Lib1",
+      "Lib2"
+    ],
+    "n_shared_conditions": 1,
+    "examples": [
+      "240216-A43-10.4"
+    ]
+  },
+  {
+    "repo": "SARS-CoV-2_XBB.1.5_spike_DMS_VRC_mAbs",
+    "libraries": [
+      "Lib1",
+      "Lib2"
+    ],
+    "n_shared_conditions": 4,
+    "examples": [
+      "240216-A18-448.1",
+      "240216-A43-10.4",
+      "240216-F768-104_B2",
+      "240216-F769-E12"
+    ]
+  },
+  {
+    "repo": "SARS-CoV-2_XBB.1.5_RBD_DMS",
+    "libraries": [
+      "Lib1",
+      "Lib2"
+    ],
+    "n_shared_conditions": 17,
+    "examples": [
+      "230613-antibody-dimeric-ACE2",
+      "230615-antibody-monomeric-ACE2",
+      "230815-sera-343C_0.013_mediumACE2",
+      "230815-sera-343C_0.052_mediumACE2"
+    ]
+  },
+  {
+    "repo": "LASV_Josiah_GP_DMS_Scripps_mABs",
+    "libraries": [
+      "LibA",
+      "LibB"
+    ],
+    "n_shared_conditions": 4,
+    "examples": [
+      "240720-S43720-1",
+      "240720-S43720-16",
+      "240720-S43720-4",
+      "240720-S43720-8"
+    ]
+  },
+  {
+    "repo": "SARS-CoV-2_XBB.1.5_spike_DMS",
+    "libraries": [
+      "Lib1",
+      "Lib2"
+    ],
+    "n_shared_conditions": 40,
+    "examples": [
+      "230614-monomeric_ACE2",
+      "230720-sera-493C_0.045_highACE2",
+      "230720-sera-493C_0.091_highACE2",
+      "230720-sera-493C_0.16_highACE2"
+    ]
+  },
+  {
+    "repo": "Nipah_Malaysia_RBP_DMS_mAb_8G3",
+    "libraries": [
+      "LibA",
+      "LibB"
+    ],
+    "n_shared_conditions": 1,
+    "examples": [
+      "240514-CHO-C6-8G3"
+    ]
+  },
+  {
+    "repo": "SARS-CoV-2_XBB.1.5_spike_DMS_infant_sera",
+    "libraries": [
+      "Lib1",
+      "Lib2"
+    ],
+    "n_shared_conditions": 14,
+    "examples": [
+      "230614-monomeric_ACE2",
+      "240321-399",
+      "240321-400",
+      "240801-infant-1-born2022_exposure1"
+    ]
+  },
+  {
+    "repo": "SARS-CoV-2_XBB.1.5_RBD_DMS_mAB-52",
+    "libraries": [
+      "Lib1",
+      "Lib2"
+    ],
+    "n_shared_conditions": 1,
+    "examples": [
+      "240216-antibody_52"
+    ]
+  },
+  {
+    "repo": "SARS-CoV-2_XBB.1.5_spike_DMS_Barnes_mAbs",
+    "libraries": [
+      "Lib1",
+      "Lib2"
+    ],
+    "n_shared_conditions": 2,
+    "examples": [
+      "240109-cocktailC952C1596",
+      "240109-mAb-CoV-biRN-10"
+    ]
+  },
+  {
+    "repo": "SARS-CoV-2_XBB.1.5_RBD_DMS_SC27",
+    "libraries": [
+      "Lib1",
+      "Lib2"
+    ],
+    "n_shared_conditions": 1,
+    "examples": [
+      "230616-antibody_SC27"
+    ]
+  }
+]
