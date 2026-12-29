@@ -64,8 +64,8 @@ keywords line under the abstract and refuses any file name or path in the
 prose: a reader cannot open `results/summaries/all_antibodies.csv`, which was a
 path into another group's repository. Column names of a public table
 (`fitness_cmv`) pass, because they identify a variable rather than a file. It
-currently reports one item, the repository URL. That is the author's to fill;
-the point of the check is that it cannot reach a submission unnoticed.
+now reports nothing outstanding: the repository URL, the last placeholder, was
+filled on 2026-12-29 with https://github.com/Charlesyip2016/escape-ratio-artifact.
 
 ## The graphical abstract
 
