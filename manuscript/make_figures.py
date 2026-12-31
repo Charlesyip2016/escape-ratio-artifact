@@ -41,6 +41,7 @@ plt.rcParams.update({
     "legend.fontsize": 8,
     "axes.linewidth": 0.8,
     "figure.dpi": 300,
+    "pdf.fonttype": 42,     # embed TrueType rather than Type 3 in the vector PDFs
 })
 
 BLUE, ORANGE, GREEN, YELLOW, RED = "#2A78D6", "#EB6834", "#1BAF7A", "#EDA100", "#B03A2E"
@@ -95,6 +96,12 @@ def bare(axes) -> None:
 def panel_label(axes, letter: str) -> None:
     axes.text(-0.16, 1.06, letter, transform=axes.transAxes,
               fontsize=11, fontweight="bold", va="top", ha="left")
+
+
+def save(figure, name: str) -> None:
+    """PNG for the manuscript build; vector PDF (TrueType-embedded) for submission."""
+    figure.savefig(FIGS / f"{name}.png", bbox_inches="tight")
+    figure.savefig(FIGS / f"{name}.pdf", bbox_inches="tight")
 
 
 # --------------------------------------------------------------- figure 1
@@ -152,7 +159,7 @@ def figure1() -> None:
     panel_label(right, "b")
 
     figure.tight_layout()
-    figure.savefig(FIGS / "figure1.png", bbox_inches="tight")
+    save(figure, "figure1")
     plt.close(figure)
 
 
@@ -227,7 +234,7 @@ def figure2() -> None:
     panel_label(right, "b")
 
     figure.tight_layout()
-    figure.savefig(FIGS / "figure2.png", bbox_inches="tight")
+    save(figure, "figure2")
     plt.close(figure)
 
 
@@ -287,7 +294,7 @@ def figure3() -> None:
     panel_label(right, "b")
 
     figure.tight_layout()
-    figure.savefig(FIGS / "figure3.png", bbox_inches="tight")
+    save(figure, "figure3")
     plt.close(figure)
 
 
@@ -328,7 +335,7 @@ def figure_s1() -> None:
     figure.supxlabel("Median count of the numerator, per barcode", fontsize=8, y=0.012)
     for index in range(0, len(records), columns):
         axes[index].set_ylabel("$R^2$")
-    figure.savefig(FIGS / "figureS1.png", bbox_inches="tight")
+    save(figure, "figureS1")
     plt.close(figure)
 
 
@@ -394,7 +401,7 @@ def figure_s2() -> None:
     panel_label(right, "b")
 
     figure.tight_layout()
-    figure.savefig(FIGS / "figureS2.png", bbox_inches="tight")
+    save(figure, "figureS2")
     plt.close(figure)
 
 
@@ -428,7 +435,7 @@ def figure_s3() -> None:
     axes.set_title("Red bar: median per dataset")
     bare(axes)
     figure.tight_layout()
-    figure.savefig(FIGS / "figureS3.png", bbox_inches="tight")
+    save(figure, "figureS3")
     plt.close(figure)
 
 
